@@ -1,0 +1,1135 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1920
+PlayResY: 1080
+WrapStyle: 2
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Cap,Inter ExtraBold,84,&H00FFFFFF,&H00FFFFFF,&H00000000,&H90000000,-1,0,0,0,100,100,0,0,1,6,3,2,80,80,90,1
+Style: Note,Inter,40,&H00FFFFFF,&H00FFFFFF,&H003D77D9,&H003D77D9,-1,0,0,0,100,100,0,0,3,14,0,7,60,60,60,1
+Style: Clock,JetBrains Mono ExtraBold,46,&H00FFFFFF,&H00FFFFFF,&H00000000,&H80000000,-1,0,0,0,100,100,0,0,3,10,0,9,50,50,50,1
+Style: Count,Inter ExtraBold,38,&H00FFFFFF,&H00FFFFFF,&H00000000,&H90000000,-1,0,0,0,100,100,0,0,3,12,0,9,50,50,130,1
+Style: Big,Inter ExtraBold,150,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,2,0,1,0,0,5,80,80,0,1
+Style: Sub,Inter,52,&H00C8C8C8,&H00FFFFFF,&H00000000,&H00000000,0,0,0,0,100,100,1,0,1,0,0,5,80,80,0,1
+Style: Chap,Inter ExtraBold,64,&H00FFFFFF,&H00FFFFFF,&H00000000,&HB0000000,-1,0,0,0,100,100,1,0,3,22,0,7,60,60,60,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 2,0:00:00.00,0:00:00.14,Cap,,0,0,0,,{\c&H00E5FF&\fscx108\fscy108}HOURS{\c&HFFFFFF&\fscx100\fscy100} CRYING FOR NO
+Dialogue: 2,0:00:00.14,0:00:00.62,Cap,,0,0,0,,HOURS {\c&H00E5FF&\fscx108\fscy108}CRYING{\c&HFFFFFF&\fscx100\fscy100} FOR NO
+Dialogue: 2,0:00:00.62,0:00:00.82,Cap,,0,0,0,,HOURS CRYING {\c&H00E5FF&\fscx108\fscy108}FOR{\c&HFFFFFF&\fscx100\fscy100} NO
+Dialogue: 2,0:00:00.82,0:00:01.00,Cap,,0,0,0,,HOURS CRYING FOR {\c&H00E5FF&\fscx108\fscy108}NO{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 2,0:00:01.00,0:00:01.26,Cap,,0,0,0,,{\c&H00E5FF&\fscx108\fscy108}FUCKING{\c&HFFFFFF&\fscx100\fscy100} REASON
+Dialogue: 2,0:00:01.26,0:00:01.77,Cap,,0,0,0,,FUCKING {\c&H00E5FF&\fscx108\fscy108}REASON{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 2,0:00:04.25,0:00:04.91,Cap,,0,0,0,,{\c&H00E5FF&\fscx108\fscy108}HEY,{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 2,0:00:04.91,0:00:05.11,Cap,,0,0,0,,{\c&H00E5FF&\fscx108\fscy108}WHAT'S{\c&HFFFFFF&\fscx100\fscy100} UP GUYS?
+Dialogue: 2,0:00:05.11,0:00:05.23,Cap,,0,0,0,,WHAT'S {\c&H00E5FF&\fscx108\fscy108}UP{\c&HFFFFFF&\fscx100\fscy100} GUYS?
+Dialogue: 2,0:00:05.23,0:00:05.70,Cap,,0,0,0,,WHAT'S UP {\c&H00E5FF&\fscx108\fscy108}GUYS?{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 2,0:00:05.85,0:00:05.89,Cap,,0,0,0,,{\c&H00E5FF&\fscx108\fscy108}SO{\c&HFFFFFF&\fscx100\fscy100} IT'S PROBABLY ONLY
+Dialogue: 2,0:00:05.89,0:00:06.83,Cap,,0,0,0,,SO {\c&H00E5FF&\fscx108\fscy108}IT'S{\c&HFFFFFF&\fscx100\fscy100} PROBABLY ONLY
+Dialogue: 2,0:00:06.83,0:00:06.99,Cap,,0,0,0,,SO IT'S {\c&H00E5FF&\fscx108\fscy108}PROBABLY{\c&HFFFFFF&\fscx100\fscy100} ONLY
+Dialogue: 2,0:00:06.99,0:00:07.21,Cap,,0,0,0,,SO IT'S PROBABLY {\c&H00E5FF&\fscx108\fscy108}ONLY{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 2,0:00:07.21,0:00:07.51,Cap,,0,0,0,,{\c&H00E5FF&\fscx108\fscy108}FOUR{\c&HFFFFFF&\fscx100\fscy100} IN THE MORNING
+Dialogue: 2,0:00:07.51,0:00:07.61,Cap,,0,0,0,,FOUR {\c&H00E5FF&\fscx108\fscy108}IN{\c&HFFFFFF&\fscx100\fscy100} THE MORNING
+Dialogue: 2,0:00:07.61,0:00:07.69,Cap,,0,0,0,,FOUR IN {\c&H00E5FF&\fscx108\fscy108}THE{\c&HFFFFFF&\fscx100\fscy100} MORNING
+Dialogue: 2,0:00:07.69,0:00:07.93,Cap,,0,0,0,,FOUR IN THE {\c&H00E5FF&\fscx108\fscy108}MORNING{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 2,0:00:07.93,0:00:08.65,Cap,,0,0,0,,{\c&H00E5FF&\fscx108\fscy108}AND{\c&HFFFFFF&\fscx100\fscy100} I KNOW EVERY
+Dialogue: 2,0:00:08.65,0:00:08.93,Cap,,0,0,0,,AND {\c&H00E5FF&\fscx108\fscy108}I{\c&HFFFFFF&\fscx100\fscy100} KNOW EVERY
+Dialogue: 2,0:00:08.93,0:00:09.07,Cap,,0,0,0,,AND I {\c&H00E5FF&\fscx108\fscy108}KNOW{\c&HFFFFFF&\fscx100\fscy100} EVERY
+Dialogue: 2,0:00:09.07,0:00:09.27,Cap,,0,0,0,,AND I KNOW {\c&H00E5FF&\fscx108\fscy108}EVERY{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 2,0:00:09.27,0:00:09.47,Cap,,0,0,0,,{\c&H00E5FF&\fscx108\fscy108}TIME{\c&HFFFFFF&\fscx100\fscy100} I SIT DOWN
+Dialogue: 2,0:00:09.47,0:00:09.57,Cap,,0,0,0,,TIME {\c&H00E5FF&\fscx108\fscy108}I{\c&HFFFFFF&\fscx100\fscy100} SIT DOWN
+Dialogue: 2,0:00:09.57,0:00:09.77,Cap,,0,0,0,,TIME I {\c&H00E5FF&\fscx108\fscy108}SIT{\c&HFFFFFF&\fscx100\fscy100} DOWN
+Dialogue: 2,0:00:09.77,0:00:10.11,Cap,,0,0,0,,TIME I SIT {\c&H00E5FF&\fscx108\fscy108}DOWN{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 2,0:00:10.11,0:00:10.29,Cap,,0,0,0,,{\c&H00E5FF&\fscx108\fscy108}TO{\c&HFFFFFF&\fscx100\fscy100} RECORD A VIDEO
+Dialogue: 2,0:00:10.29,0:00:10.49,Cap,,0,0,0,,TO {\c&H00E5FF&\fscx108\fscy108}RECORD{\c&HFFFFFF&\fscx100\fscy100} A VIDEO
+Dialogue: 2,0:00:10.49,0:00:10.61,Cap,,0,0,0,,TO RECORD {\c&H00E5FF&\fscx108\fscy108}A{\c&HFFFFFF&\fscx100\fscy100} VIDEO
+Dialogue: 2,0:00:10.61,0:00:10.73,Cap,,0,0,0,,TO RECORD A {\c&H00E5FF&\fscx108\fscy108}VIDEO{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 2,0:00:10.73,0:00:10.95,Cap,,0,0,0,,{\c&H00E5FF&\fscx108\fscy108}FOR{\c&HFFFFFF&\fscx100\fscy100} MY CHANNELS IT'S
+Dialogue: 2,0:00:10.95,0:00:11.09,Cap,,0,0,0,,FOR {\c&H00E5FF&\fscx108\fscy108}MY{\c&HFFFFFF&\fscx100\fscy100} CHANNELS IT'S
+Dialogue: 2,0:00:11.09,0:00:11.59,Cap,,0,0,0,,FOR MY {\c&H00E5FF&\fscx108\fscy108}CHANNELS{\c&HFFFFFF&\fscx100\fscy100} IT'S
+Dialogue: 2,0:00:11.59,0:00:12.35,Cap,,0,0,0,,FOR MY CHANNELS {\c&H00E5FF&\fscx108\fscy108}IT'S{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 2,0:00:12.35,0:00:12.71,Cap,,0,0,0,,{\c&H00E5FF&\fscx108\fscy108}EITHER{\c&HFFFFFF&\fscx100\fscy100} FOUR IN THE
+Dialogue: 2,0:00:12.71,0:00:13.19,Cap,,0,0,0,,EITHER {\c&H00E5FF&\fscx108\fscy108}FOUR{\c&HFFFFFF&\fscx100\fscy100} IN THE
+Dialogue: 2,0:00:13.19,0:00:13.31,Cap,,0,0,0,,EITHER FOUR {\c&H00E5FF&\fscx108\fscy108}IN{\c&HFFFFFF&\fscx100\fscy100} THE
+Dialogue: 2,0:00:13.31,0:00:13.39,Cap,,0,0,0,,EITHER FOUR IN {\c&H00E5FF&\fscx108\fscy108}THE{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 2,0:00:13.39,0:00:13.67,Cap,,0,0,0,,{\c&H00E5FF&\fscx108\fscy108}MORNING{\c&HFFFFFF&\fscx100\fscy100} OR IT'S LIKE
+Dialogue: 2,0:00:13.67,0:00:13.97,Cap,,0,0,0,,MORNING {\c&H00E5FF&\fscx108\fscy108}OR{\c&HFFFFFF&\fscx100\fscy100} IT'S LIKE
+Dialogue: 2,0:00:13.97,0:00:14.65,Cap,,0,0,0,,MORNING OR {\c&H00E5FF&\fscx108\fscy108}IT'S{\c&HFFFFFF&\fscx100\fscy100} LIKE
+Dialogue: 2,0:00:14.65,0:00:14.81,Cap,,0,0,0,,MORNING OR IT'S {\c&H00E5FF&\fscx108\fscy108}LIKE{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 2,0:00:14.81,0:00:15.01,Cap,,0,0,0,,{\c&H00E5FF&\fscx108\fscy108}I'M{\c&HFFFFFF&\fscx100\fscy100} EITHER GONNA GO
+Dialogue: 2,0:00:15.01,0:00:15.27,Cap,,0,0,0,,I'M {\c&H00E5FF&\fscx108\fscy108}EITHER{\c&HFFFFFF&\fscx100\fscy100} GONNA GO
+Dialogue: 2,0:00:15.27,0:00:15.77,Cap,,0,0,0,,I'M EITHER {\c&H00E5FF&\fscx108\fscy108}GONNA{\c&HFFFFFF&\fscx100\fscy100} GO
+Dialogue: 2,0:00:15.77,0:00:15.99,Cap,,0,0,0,,I'M EITHER GONNA {\c&H00E5FF&\fscx108\fscy108}GO{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 2,0:00:15.99,0:00:16.11,Cap,,0,0,0,,{\c&H00E5FF&\fscx108\fscy108}TO{\c&HFFFFFF&\fscx100\fscy100} SLEEP OR I'M
+Dialogue: 2,0:00:16.11,0:00:16.35,Cap,,0,0,0,,TO {\c&H00E5FF&\fscx108\fscy108}SLEEP{\c&HFFFFFF&\fscx100\fscy100} OR I'M
+Dialogue: 2,0:00:16.35,0:00:16.59,Cap,,0,0,0,,TO SLEEP {\c&H00E5FF&\fscx108\fscy108}OR{\c&HFFFFFF&\fscx100\fscy100} I'M
+Dialogue: 2,0:00:16.59,0:00:16.93,Cap,,0,0,0,,TO SLEEP OR {\c&H00E5FF&\fscx108\fscy108}I'M{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 2,0:00:16.93,0:00:17.13,Cap,,0,0,0,,{\c&H00E5FF&\fscx108\fscy108}EITHER{\c&HFFFFFF&\fscx100\fscy100} PUTTING A NIGHT
+Dialogue: 2,0:00:17.13,0:00:17.41,Cap,,0,0,0,,EITHER {\c&H00E5FF&\fscx108\fscy108}PUTTING{\c&HFFFFFF&\fscx100\fscy100} A NIGHT
+Dialogue: 2,0:00:17.41,0:00:17.59,Cap,,0,0,0,,EITHER PUTTING {\c&H00E5FF&\fscx108\fscy108}A{\c&HFFFFFF&\fscx100\fscy100} NIGHT
+Dialogue: 2,0:00:17.59,0:00:17.85,Cap,,0,0,0,,EITHER PUTTING A {\c&H00E5FF&\fscx108\fscy108}NIGHT{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 2,0:00:17.85,0:00:18.21,Cap,,0,0,0,,{\c&H00E5FF&\fscx108\fscy108}LIKE{\c&HFFFFFF&\fscx100\fscy100} ALL NIGHTER I
+Dialogue: 2,0:00:18.21,0:00:18.49,Cap,,0,0,0,,LIKE {\c&H00E5FF&\fscx108\fscy108}ALL{\c&HFFFFFF&\fscx100\fscy100} NIGHTER I
+Dialogue: 2,0:00:18.49,0:00:18.89,Cap,,0,0,0,,LIKE ALL {\c&H00E5FF&\fscx108\fscy108}NIGHTER{\c&HFFFFFF&\fscx100\fscy100} I
+Dialogue: 2,0:00:18.89,0:00:19.25,Cap,,0,0,0,,LIKE ALL NIGHTER {\c&H00E5FF&\fscx108\fscy108}I{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 2,0:00:19.25,0:00:20.17,Cap,,0,0,0,,{\c&H00E5FF&\fscx108\fscy108}DON'T{\c&HFFFFFF&\fscx100\fscy100} GUESS THE THING
+Dialogue: 2,0:00:20.17,0:00:20.33,Cap,,0,0,0,,DON'T {\c&H00E5FF&\fscx108\fscy108}GUESS{\c&HFFFFFF&\fscx100\fscy100} THE THING
+Dialogue: 2,0:00:20.33,0:00:20.79,Cap,,0,0,0,,DON'T GUESS {\c&H00E5FF&\fscx108\fscy108}THE{\c&HFFFFFF&\fscx100\fscy100} THING
+Dialogue: 2,0:00:20.79,0:00:21.05,Cap,,0,0,0,,DON'T GUESS THE {\c&H00E5FF&\fscx108\fscy108}THING{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 2,0:00:21.05,0:00:21.25,Cap,,0,0,0,,{\c&H00E5FF&\fscx108\fscy108}IS{\c&HFFFFFF&\fscx100\fscy100} THAT LIKE EVEN
+Dialogue: 2,0:00:21.25,0:00:21.57,Cap,,0,0,0,,IS {\c&H00E5FF&\fscx108\fscy108}THAT{\c&HFFFFFF&\fscx100\fscy100} LIKE EVEN
+Dialogue: 2,0:00:21.57,0:00:21.87,Cap,,0,0,0,,IS THAT {\c&H00E5FF&\fscx108\fscy108}LIKE{\c&HFFFFFF&\fscx100\fscy100} EVEN
+Dialogue: 2,0:00:21.87,0:00:22.25,Cap,,0,0,0,,IS THAT LIKE {\c&H00E5FF&\fscx108\fscy108}EVEN{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 2,0:00:22.25,0:00:22.47,Cap,,0,0,0,,{\c&H00E5FF&\fscx108\fscy108}THOUGH{\c&HFFFFFF&\fscx100\fscy100} I SHOULD BE
+Dialogue: 2,0:00:22.47,0:00:22.57,Cap,,0,0,0,,THOUGH {\c&H00E5FF&\fscx108\fscy108}I{\c&HFFFFFF&\fscx100\fscy100} SHOULD BE
+Dialogue: 2,0:00:22.57,0:00:22.71,Cap,,0,0,0,,THOUGH I {\c&H00E5FF&\fscx108\fscy108}SHOULD{\c&HFFFFFF&\fscx100\fscy100} BE
+Dialogue: 2,0:00:22.71,0:00:22.87,Cap,,0,0,0,,THOUGH I SHOULD {\c&H00E5FF&\fscx108\fscy108}BE{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 2,0:00:22.87,0:00:23.09,Cap,,0,0,0,,{\c&H00E5FF&\fscx108\fscy108}MAKING{\c&HFFFFFF&\fscx100\fscy100} MORE VIDEOS.
+Dialogue: 2,0:00:23.09,0:00:23.31,Cap,,0,0,0,,MAKING {\c&H00E5FF&\fscx108\fscy108}MORE{\c&HFFFFFF&\fscx100\fscy100} VIDEOS.
+Dialogue: 2,0:00:23.31,0:00:23.73,Cap,,0,0,0,,MAKING MORE {\c&H00E5FF&\fscx108\fscy108}VIDEOS.{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 2,0:00:23.73,0:00:23.91,Cap,,0,0,0,,{\c&H00E5FF&\fscx108\fscy108}I'M{\c&HFFFFFF&\fscx100\fscy100} NOT REALLY MAKING
+Dialogue: 2,0:00:23.91,0:00:24.13,Cap,,0,0,0,,I'M {\c&H00E5FF&\fscx108\fscy108}NOT{\c&HFFFFFF&\fscx100\fscy100} REALLY MAKING
+Dialogue: 2,0:00:24.13,0:00:24.33,Cap,,0,0,0,,I'M NOT {\c&H00E5FF&\fscx108\fscy108}REALLY{\c&HFFFFFF&\fscx100\fscy100} MAKING
+Dialogue: 2,0:00:24.33,0:00:24.67,Cap,,0,0,0,,I'M NOT REALLY {\c&H00E5FF&\fscx108\fscy108}MAKING{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 2,0:00:24.67,0:00:24.99,Cap,,0,0,0,,{\c&H00E5FF&\fscx108\fscy108}THEM{\c&HFFFFFF&\fscx100\fscy100} I MEAN I
+Dialogue: 2,0:00:24.99,0:00:25.63,Cap,,0,0,0,,THEM {\c&H00E5FF&\fscx108\fscy108}I{\c&HFFFFFF&\fscx100\fscy100} MEAN I
+Dialogue: 2,0:00:25.63,0:00:25.75,Cap,,0,0,0,,THEM I {\c&H00E5FF&\fscx108\fscy108}MEAN{\c&HFFFFFF&\fscx100\fscy100} I
+Dialogue: 2,0:00:25.75,0:00:26.17,Cap,,0,0,0,,THEM I MEAN {\c&H00E5FF&\fscx108\fscy108}I{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 2,0:00:26.17,0:00:26.49,Cap,,0,0,0,,{\c&H00E5FF&\fscx108\fscy108}HAVE{\c&HFFFFFF&\fscx100\fscy100} QUITE A LOT
+Dialogue: 2,0:00:26.49,0:00:26.63,Cap,,0,0,0,,HAVE {\c&H00E5FF&\fscx108\fscy108}QUITE{\c&HFFFFFF&\fscx100\fscy100} A LOT
+Dialogue: 2,0:00:26.63,0:00:26.73,Cap,,0,0,0,,HAVE QUITE {\c&H00E5FF&\fscx108\fscy108}A{\c&HFFFFFF&\fscx100\fscy100} LOT
+Dialogue: 2,0:00:26.73,0:00:26.83,Cap,,0,0,0,,HAVE QUITE A {\c&H00E5FF&\fscx108\fscy108}LOT{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 2,0:00:26.83,0:00:26.93,Cap,,0,0,0,,{\c&H00E5FF&\fscx108\fscy108}OF{\c&HFFFFFF&\fscx100\fscy100} RESPONSIBILITIES IN MY
+Dialogue: 2,0:00:26.93,0:00:27.53,Cap,,0,0,0,,OF {\c&H00E5FF&\fscx108\fscy108}RESPONSIBILITIES{\c&HFFFFFF&\fscx100\fscy100} IN MY
+Dialogue: 2,0:00:27.53,0:00:28.15,Cap,,0,0,0,,OF RESPONSIBILITIES {\c&H00E5FF&\fscx108\fscy108}IN{\c&HFFFFFF&\fscx100\fscy100} MY
+Dialogue: 2,0:00:28.15,0:00:28.29,Cap,,0,0,0,,OF RESPONSIBILITIES IN {\c&H00E5FF&\fscx108\fscy108}MY{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 2,0:00:28.29,0:00:28.55,Cap,,0,0,0,,{\c&H00E5FF&\fscx108\fscy108}HEAD{\c&HFFFFFF&\fscx100\fscy100} YOU GUYS KNOW
+Dialogue: 2,0:00:28.55,0:00:29.11,Cap,,0,0,0,,HEAD {\c&H00E5FF&\fscx108\fscy108}YOU{\c&HFFFFFF&\fscx100\fscy100} GUYS KNOW
+Dialogue: 2,0:00:29.11,0:00:29.29,Cap,,0,0,0,,HEAD YOU {\c&H00E5FF&\fscx108\fscy108}GUYS{\c&HFFFFFF&\fscx100\fscy100} KNOW
+Dialogue: 2,0:00:29.29,0:00:29.51,Cap,,0,0,0,,HEAD YOU GUYS {\c&H00E5FF&\fscx108\fscy108}KNOW{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 2,0:00:29.51,0:00:29.67,Cap,,0,0,0,,{\c&H00E5FF&\fscx108\fscy108}THAT{\c&HFFFFFF&\fscx100\fscy100} I'M DOING A
+Dialogue: 2,0:00:29.67,0:00:29.83,Cap,,0,0,0,,THAT {\c&H00E5FF&\fscx108\fscy108}I'M{\c&HFFFFFF&\fscx100\fscy100} DOING A
+Dialogue: 2,0:00:29.83,0:00:30.01,Cap,,0,0,0,,THAT I'M {\c&H00E5FF&\fscx108\fscy108}DOING{\c&HFFFFFF&\fscx100\fscy100} A
+Dialogue: 2,0:00:30.01,0:00:30.21,Cap,,0,0,0,,THAT I'M DOING {\c&H00E5FF&\fscx108\fscy108}A{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 2,0:00:30.21,0:00:30.49,Cap,,0,0,0,,{\c&H00E5FF&\fscx108\fscy108}BATCH{\c&HFFFFFF&\fscx100\fscy100} PERSONAL BATCH FOR
+Dialogue: 2,0:00:30.49,0:00:30.87,Cap,,0,0,0,,BATCH {\c&H00E5FF&\fscx108\fscy108}PERSONAL{\c&HFFFFFF&\fscx100\fscy100} BATCH FOR
+Dialogue: 2,0:00:30.87,0:00:31.07,Cap,,0,0,0,,BATCH PERSONAL {\c&H00E5FF&\fscx108\fscy108}BATCH{\c&HFFFFFF&\fscx100\fscy100} FOR
+Dialogue: 2,0:00:31.07,0:00:31.25,Cap,,0,0,0,,BATCH PERSONAL BATCH {\c&H00E5FF&\fscx108\fscy108}FOR{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 2,0:00:31.25,0:00:31.39,Cap,,0,0,0,,{\c&H00E5FF&\fscx108\fscy108}MY{\c&HFFFFFF&\fscx100\fscy100} IBSE STUDENTS I'M
+Dialogue: 2,0:00:31.39,0:00:31.85,Cap,,0,0,0,,MY {\c&H00E5FF&\fscx108\fscy108}IBSE{\c&HFFFFFF&\fscx100\fscy100} STUDENTS I'M
+Dialogue: 2,0:00:31.85,0:00:32.45,Cap,,0,0,0,,MY IBSE {\c&H00E5FF&\fscx108\fscy108}STUDENTS{\c&HFFFFFF&\fscx100\fscy100} I'M
+Dialogue: 2,0:00:32.45,0:00:33.47,Cap,,0,0,0,,MY IBSE STUDENTS {\c&H00E5FF&\fscx108\fscy108}I'M{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 2,0:00:33.47,0:00:33.71,Cap,,0,0,0,,{\c&H00E5FF&\fscx108\fscy108}ALSO{\c&HFFFFFF&\fscx100\fscy100} DOING RECENTLY FOR
+Dialogue: 2,0:00:33.71,0:00:34.41,Cap,,0,0,0,,ALSO {\c&H00E5FF&\fscx108\fscy108}DOING{\c&HFFFFFF&\fscx100\fscy100} RECENTLY FOR
+Dialogue: 2,0:00:34.41,0:00:34.93,Cap,,0,0,0,,ALSO DOING {\c&H00E5FF&\fscx108\fscy108}RECENTLY{\c&HFFFFFF&\fscx100\fscy100} FOR
+Dialogue: 2,0:00:34.93,0:00:35.45,Cap,,0,0,0,,ALSO DOING RECENTLY {\c&H00E5FF&\fscx108\fscy108}FOR{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 2,0:00:35.45,0:00:35.57,Cap,,0,0,0,,{\c&H00E5FF&\fscx108\fscy108}THE{\c&HFFFFFF&\fscx100\fscy100} PAST TWO DAYS
+Dialogue: 2,0:00:35.57,0:00:35.75,Cap,,0,0,0,,THE {\c&H00E5FF&\fscx108\fscy108}PAST{\c&HFFFFFF&\fscx100\fscy100} TWO DAYS
+Dialogue: 2,0:00:35.75,0:00:35.93,Cap,,0,0,0,,THE PAST {\c&H00E5FF&\fscx108\fscy108}TWO{\c&HFFFFFF&\fscx100\fscy100} DAYS
+Dialogue: 2,0:00:35.93,0:00:36.13,Cap,,0,0,0,,THE PAST TWO {\c&H00E5FF&\fscx108\fscy108}DAYS{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 2,0:00:36.13,0:00:36.51,Cap,,0,0,0,,{\c&H00E5FF&\fscx108\fscy108}I'VE{\c&HFFFFFF&\fscx100\fscy100} BEEN BUSY WITH
+Dialogue: 2,0:00:36.51,0:00:36.61,Cap,,0,0,0,,I'VE {\c&H00E5FF&\fscx108\fscy108}BEEN{\c&HFFFFFF&\fscx100\fscy100} BUSY WITH
+Dialogue: 2,0:00:36.61,0:00:36.85,Cap,,0,0,0,,I'VE BEEN {\c&H00E5FF&\fscx108\fscy108}BUSY{\c&HFFFFFF&\fscx100\fscy100} WITH
+Dialogue: 2,0:00:36.85,0:00:37.11,Cap,,0,0,0,,I'VE BEEN BUSY {\c&H00E5FF&\fscx108\fscy108}WITH{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 2,0:00:37.11,0:00:37.33,Cap,,0,0,0,,{\c&H00E5FF&\fscx108\fscy108}A{\c&HFFFFFF&\fscx100\fscy100} MASTERCLASS FOR ENGLISH
+Dialogue: 2,0:00:37.33,0:00:37.99,Cap,,0,0,0,,A {\c&H00E5FF&\fscx108\fscy108}MASTERCLASS{\c&HFFFFFF&\fscx100\fscy100} FOR ENGLISH
+Dialogue: 2,0:00:37.99,0:00:38.19,Cap,,0,0,0,,A MASTERCLASS {\c&H00E5FF&\fscx108\fscy108}FOR{\c&HFFFFFF&\fscx100\fscy100} ENGLISH
+Dialogue: 2,0:00:38.19,0:00:38.47,Cap,,0,0,0,,A MASTERCLASS FOR {\c&H00E5FF&\fscx108\fscy108}ENGLISH{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 2,0:00:38.47,0:00:38.77,Cap,,0,0,0,,{\c&H00E5FF&\fscx108\fscy108}AND{\c&HFFFFFF&\fscx100\fscy100} WRITING WHERE I'M
+Dialogue: 2,0:00:38.77,0:00:39.09,Cap,,0,0,0,,AND {\c&H00E5FF&\fscx108\fscy108}WRITING{\c&HFFFFFF&\fscx100\fscy100} WHERE I'M
+Dialogue: 2,0:00:39.09,0:00:39.87,Cap,,0,0,0,,AND WRITING {\c&H00E5FF&\fscx108\fscy108}WHERE{\c&HFFFFFF&\fscx100\fscy100} I'M
+Dialogue: 2,0:00:39.87,0:00:39.97,Cap,,0,0,0,,AND WRITING WHERE {\c&H00E5FF&\fscx108\fscy108}I'M{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 2,0:00:39.97,0:00:40.13,Cap,,0,0,0,,{\c&H00E5FF&\fscx108\fscy108}TEACHING{\c&HFFFFFF&\fscx100\fscy100} THEM HOW TO
+Dialogue: 2,0:00:40.13,0:00:40.39,Cap,,0,0,0,,TEACHING {\c&H00E5FF&\fscx108\fscy108}THEM{\c&HFFFFFF&\fscx100\fscy100} HOW TO
+Dialogue: 2,0:00:40.39,0:00:40.75,Cap,,0,0,0,,TEACHING THEM {\c&H00E5FF&\fscx108\fscy108}HOW{\c&HFFFFFF&\fscx100\fscy100} TO
+Dialogue: 2,0:00:40.75,0:00:40.97,Cap,,0,0,0,,TEACHING THEM HOW {\c&H00E5FF&\fscx108\fscy108}TO{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 2,0:00:40.97,0:00:41.39,Cap,,0,0,0,,{\c&H00E5FF&\fscx108\fscy108}LIKE{\c&HFFFFFF&\fscx100\fscy100} BE PROPER HOW
+Dialogue: 2,0:00:41.39,0:00:41.63,Cap,,0,0,0,,LIKE {\c&H00E5FF&\fscx108\fscy108}BE{\c&HFFFFFF&\fscx100\fscy100} PROPER HOW
+Dialogue: 2,0:00:41.63,0:00:42.27,Cap,,0,0,0,,LIKE BE {\c&H00E5FF&\fscx108\fscy108}PROPER{\c&HFFFFFF&\fscx100\fscy100} HOW
+Dialogue: 2,0:00:42.27,0:00:42.61,Cap,,0,0,0,,LIKE BE PROPER {\c&H00E5FF&\fscx108\fscy108}HOW{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 2,0:00:42.61,0:00:42.69,Cap,,0,0,0,,{\c&H00E5FF&\fscx108\fscy108}TO{\c&HFFFFFF&\fscx100\fscy100} LIKE HOW TO
+Dialogue: 2,0:00:42.69,0:00:43.23,Cap,,0,0,0,,TO {\c&H00E5FF&\fscx108\fscy108}LIKE{\c&HFFFFFF&\fscx100\fscy100} HOW TO
+Dialogue: 2,0:00:43.23,0:00:43.75,Cap,,0,0,0,,TO LIKE {\c&H00E5FF&\fscx108\fscy108}HOW{\c&HFFFFFF&\fscx100\fscy100} TO
+Dialogue: 2,0:00:43.75,0:00:44.27,Cap,,0,0,0,,TO LIKE HOW {\c&H00E5FF&\fscx108\fscy108}TO{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 2,0:00:44.27,0:00:44.37,Cap,,0,0,0,,{\c&H00E5FF&\fscx108\fscy108}BE{\c&HFFFFFF&\fscx100\fscy100} GOOD AT ENGLISH
+Dialogue: 2,0:00:44.37,0:00:44.53,Cap,,0,0,0,,BE {\c&H00E5FF&\fscx108\fscy108}GOOD{\c&HFFFFFF&\fscx100\fscy100} AT ENGLISH
+Dialogue: 2,0:00:44.53,0:00:44.65,Cap,,0,0,0,,BE GOOD {\c&H00E5FF&\fscx108\fscy108}AT{\c&HFFFFFF&\fscx100\fscy100} ENGLISH
+Dialogue: 2,0:00:44.65,0:00:44.93,Cap,,0,0,0,,BE GOOD AT {\c&H00E5FF&\fscx108\fscy108}ENGLISH{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 2,0:00:44.93,0:00:45.11,Cap,,0,0,0,,{\c&H00E5FF&\fscx108\fscy108}AND{\c&HFFFFFF&\fscx100\fscy100} WRITING BASICALLY RIGHT
+Dialogue: 2,0:00:45.11,0:00:45.31,Cap,,0,0,0,,AND {\c&H00E5FF&\fscx108\fscy108}WRITING{\c&HFFFFFF&\fscx100\fscy100} BASICALLY RIGHT
+Dialogue: 2,0:00:45.31,0:00:45.77,Cap,,0,0,0,,AND WRITING {\c&H00E5FF&\fscx108\fscy108}BASICALLY{\c&HFFFFFF&\fscx100\fscy100} RIGHT
+Dialogue: 2,0:00:45.77,0:00:46.03,Cap,,0,0,0,,AND WRITING BASICALLY {\c&H00E5FF&\fscx108\fscy108}RIGHT{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 2,0:00:46.03,0:00:46.51,Cap,,0,0,0,,{\c&H00E5FF&\fscx108\fscy108}AND{\c&HFFFFFF&\fscx100\fscy100} ON TOP OF
+Dialogue: 2,0:00:46.51,0:00:46.77,Cap,,0,0,0,,AND {\c&H00E5FF&\fscx108\fscy108}ON{\c&HFFFFFF&\fscx100\fscy100} TOP OF
+Dialogue: 2,0:00:46.77,0:00:46.93,Cap,,0,0,0,,AND ON {\c&H00E5FF&\fscx108\fscy108}TOP{\c&HFFFFFF&\fscx100\fscy100} OF
+Dialogue: 2,0:00:46.93,0:00:47.05,Cap,,0,0,0,,AND ON TOP {\c&H00E5FF&\fscx108\fscy108}OF{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 2,0:00:47.05,0:00:47.21,Cap,,0,0,0,,{\c&H00E5FF&\fscx108\fscy108}THAT{\c&HFFFFFF&\fscx100\fscy100} I'VE BEEN WRITING
+Dialogue: 2,0:00:47.21,0:00:47.43,Cap,,0,0,0,,THAT {\c&H00E5FF&\fscx108\fscy108}I'VE{\c&HFFFFFF&\fscx100\fscy100} BEEN WRITING
+Dialogue: 2,0:00:47.43,0:00:47.73,Cap,,0,0,0,,THAT I'VE {\c&H00E5FF&\fscx108\fscy108}BEEN{\c&HFFFFFF&\fscx100\fscy100} WRITING
+Dialogue: 2,0:00:47.73,0:00:47.91,Cap,,0,0,0,,THAT I'VE BEEN {\c&H00E5FF&\fscx108\fscy108}WRITING{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 2,0:00:47.91,0:00:48.61,Cap,,0,0,0,,{\c&H00E5FF&\fscx108\fscy108}FACEBOOK{\c&HFFFFFF&\fscx100\fscy100} ADS I'VE ALSO
+Dialogue: 2,0:00:48.61,0:00:48.99,Cap,,0,0,0,,FACEBOOK {\c&H00E5FF&\fscx108\fscy108}ADS{\c&HFFFFFF&\fscx100\fscy100} I'VE ALSO
+Dialogue: 2,0:00:48.99,0:00:49.35,Cap,,0,0,0,,FACEBOOK ADS {\c&H00E5FF&\fscx108\fscy108}I'VE{\c&HFFFFFF&\fscx100\fscy100} ALSO
+Dialogue: 2,0:00:49.35,0:00:49.49,Cap,,0,0,0,,FACEBOOK ADS I'VE {\c&H00E5FF&\fscx108\fscy108}ALSO{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 2,0:00:49.49,0:00:49.83,Cap,,0,0,0,,{\c&H00E5FF&\fscx108\fscy108}LEARNED{\c&HFFFFFF&\fscx100\fscy100} HOW TO MAKE
+Dialogue: 2,0:00:49.83,0:00:50.03,Cap,,0,0,0,,LEARNED {\c&H00E5FF&\fscx108\fscy108}HOW{\c&HFFFFFF&\fscx100\fscy100} TO MAKE
+Dialogue: 2,0:00:50.03,0:00:50.21,Cap,,0,0,0,,LEARNED HOW {\c&H00E5FF&\fscx108\fscy108}TO{\c&HFFFFFF&\fscx100\fscy100} MAKE
+Dialogue: 2,0:00:50.21,0:00:50.55,Cap,,0,0,0,,LEARNED HOW TO {\c&H00E5FF&\fscx108\fscy108}MAKE{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 2,0:00:50.55,0:00:50.65,Cap,,0,0,0,,{\c&H00E5FF&\fscx108\fscy108}A{\c&HFFFFFF&\fscx100\fscy100} WEBSITE HOW TO
+Dialogue: 2,0:00:50.65,0:00:50.95,Cap,,0,0,0,,A {\c&H00E5FF&\fscx108\fscy108}WEBSITE{\c&HFFFFFF&\fscx100\fscy100} HOW TO
+Dialogue: 2,0:00:50.95,0:00:51.65,Cap,,0,0,0,,A WEBSITE {\c&H00E5FF&\fscx108\fscy108}HOW{\c&HFFFFFF&\fscx100\fscy100} TO
+Dialogue: 2,0:00:51.65,0:00:51.79,Cap,,0,0,0,,A WEBSITE HOW {\c&H00E5FF&\fscx108\fscy108}TO{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 2,0:00:51.79,0:00:51.91,Cap,,0,0,0,,{\c&H00E5FF&\fscx108\fscy108}DO{\c&HFFFFFF&\fscx100\fscy100} FIRE HOW DO
+Dialogue: 2,0:00:51.91,0:00:52.15,Cap,,0,0,0,,DO {\c&H00E5FF&\fscx108\fscy108}FIRE{\c&HFFFFFF&\fscx100\fscy100} HOW DO
+Dialogue: 2,0:00:52.15,0:00:52.41,Cap,,0,0,0,,DO FIRE {\c&H00E5FF&\fscx108\fscy108}HOW{\c&HFFFFFF&\fscx100\fscy100} DO
+Dialogue: 2,0:00:52.41,0:00:52.53,Cap,,0,0,0,,DO FIRE HOW {\c&H00E5FF&\fscx108\fscy108}DO{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 2,0:00:52.53,0:00:52.59,Cap,,0,0,0,,{\c&H00E5FF&\fscx108\fscy108}YOU{\c&HFFFFFF&\fscx100\fscy100} ASPIRE BASE AS
+Dialogue: 2,0:00:52.59,0:00:52.79,Cap,,0,0,0,,YOU {\c&H00E5FF&\fscx108\fscy108}ASPIRE{\c&HFFFFFF&\fscx100\fscy100} BASE AS
+Dialogue: 2,0:00:52.79,0:00:53.27,Cap,,0,0,0,,YOU ASPIRE {\c&H00E5FF&\fscx108\fscy108}BASE{\c&HFFFFFF&\fscx100\fscy100} AS
+Dialogue: 2,0:00:53.27,0:00:53.73,Cap,,0,0,0,,YOU ASPIRE BASE {\c&H00E5FF&\fscx108\fscy108}AS{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 2,0:00:53.73,0:00:55.03,Cap,,0,0,0,,{\c&H00E5FF&\fscx108\fscy108}A{\c&HFFFFFF&\fscx100\fscy100} AS A DATABASE
+Dialogue: 2,0:00:55.03,0:00:55.55,Cap,,0,0,0,,A {\c&H00E5FF&\fscx108\fscy108}AS{\c&HFFFFFF&\fscx100\fscy100} A DATABASE
+Dialogue: 2,0:00:55.55,0:00:55.63,Cap,,0,0,0,,A AS {\c&H00E5FF&\fscx108\fscy108}A{\c&HFFFFFF&\fscx100\fscy100} DATABASE
+Dialogue: 2,0:00:55.63,0:00:55.89,Cap,,0,0,0,,A AS A {\c&H00E5FF&\fscx108\fscy108}DATABASE{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 2,0:00:55.89,0:00:56.39,Cap,,0,0,0,,{\c&H00E5FF&\fscx108\fscy108}BASICALLY{\c&HFFFFFF&\fscx100\fscy100} AND STUFF LIKE
+Dialogue: 2,0:00:56.39,0:00:56.89,Cap,,0,0,0,,BASICALLY {\c&H00E5FF&\fscx108\fscy108}AND{\c&HFFFFFF&\fscx100\fscy100} STUFF LIKE
+Dialogue: 2,0:00:56.89,0:00:57.17,Cap,,0,0,0,,BASICALLY AND {\c&H00E5FF&\fscx108\fscy108}STUFF{\c&HFFFFFF&\fscx100\fscy100} LIKE
+Dialogue: 2,0:00:57.17,0:00:57.35,Cap,,0,0,0,,BASICALLY AND STUFF {\c&H00E5FF&\fscx108\fscy108}LIKE{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 2,0:00:57.35,0:00:57.57,Cap,,0,0,0,,{\c&H00E5FF&\fscx108\fscy108}THAT{\c&HFFFFFF&\fscx100\fscy100} SO I'VE HONESTLY
+Dialogue: 2,0:00:57.57,0:00:57.93,Cap,,0,0,0,,THAT {\c&H00E5FF&\fscx108\fscy108}SO{\c&HFFFFFF&\fscx100\fscy100} I'VE HONESTLY
+Dialogue: 2,0:00:57.93,0:00:58.31,Cap,,0,0,0,,THAT SO {\c&H00E5FF&\fscx108\fscy108}I'VE{\c&HFFFFFF&\fscx100\fscy100} HONESTLY
+Dialogue: 2,0:00:58.31,0:00:58.75,Cap,,0,0,0,,THAT SO I'VE {\c&H00E5FF&\fscx108\fscy108}HONESTLY{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 2,0:00:58.75,0:00:59.03,Cap,,0,0,0,,{\c&H00E5FF&\fscx108\fscy108}LEARNED{\c&HFFFFFF&\fscx100\fscy100} QUITE A LOT
+Dialogue: 2,0:00:59.03,0:00:59.27,Cap,,0,0,0,,LEARNED {\c&H00E5FF&\fscx108\fscy108}QUITE{\c&HFFFFFF&\fscx100\fscy100} A LOT
+Dialogue: 2,0:00:59.27,0:00:59.35,Cap,,0,0,0,,LEARNED QUITE {\c&H00E5FF&\fscx108\fscy108}A{\c&HFFFFFF&\fscx100\fscy100} LOT
+Dialogue: 2,0:00:59.35,0:00:59.49,Cap,,0,0,0,,LEARNED QUITE A {\c&H00E5FF&\fscx108\fscy108}LOT{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 2,0:00:59.49,0:00:59.61,Cap,,0,0,0,,{\c&H00E5FF&\fscx108\fscy108}OF{\c&HFFFFFF&\fscx100\fscy100} THINGS IN THE
+Dialogue: 2,0:00:59.61,0:00:59.77,Cap,,0,0,0,,OF {\c&H00E5FF&\fscx108\fscy108}THINGS{\c&HFFFFFF&\fscx100\fscy100} IN THE
+Dialogue: 2,0:00:59.77,0:00:59.93,Cap,,0,0,0,,OF THINGS {\c&H00E5FF&\fscx108\fscy108}IN{\c&HFFFFFF&\fscx100\fscy100} THE
+Dialogue: 2,0:00:59.93,0:01:00.01,Cap,,0,0,0,,OF THINGS IN {\c&H00E5FF&\fscx108\fscy108}THE{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 2,0:01:00.01,0:01:00.21,Cap,,0,0,0,,{\c&H00E5FF&\fscx108\fscy108}PAST{\c&HFFFFFF&\fscx100\fscy100} TWO DAYS.
+Dialogue: 2,0:01:00.21,0:01:00.33,Cap,,0,0,0,,PAST {\c&H00E5FF&\fscx108\fscy108}TWO{\c&HFFFFFF&\fscx100\fscy100} DAYS.
+Dialogue: 2,0:01:00.33,0:01:00.63,Cap,,0,0,0,,PAST TWO {\c&H00E5FF&\fscx108\fscy108}DAYS.{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 2,0:01:00.63,0:01:00.89,Cap,,0,0,0,,{\c&H00E5FF&\fscx108\fscy108}I'VE{\c&HFFFFFF&\fscx100\fscy100} LEARNED HOW TO
+Dialogue: 2,0:01:00.89,0:01:01.05,Cap,,0,0,0,,I'VE {\c&H00E5FF&\fscx108\fscy108}LEARNED{\c&HFFFFFF&\fscx100\fscy100} HOW TO
+Dialogue: 2,0:01:01.05,0:01:01.21,Cap,,0,0,0,,I'VE LEARNED {\c&H00E5FF&\fscx108\fscy108}HOW{\c&HFFFFFF&\fscx100\fscy100} TO
+Dialogue: 2,0:01:01.21,0:01:01.33,Cap,,0,0,0,,I'VE LEARNED HOW {\c&H00E5FF&\fscx108\fscy108}TO{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 2,0:01:01.33,0:01:01.45,Cap,,0,0,0,,{\c&H00E5FF&\fscx108\fscy108}USE{\c&HFFFFFF&\fscx100\fscy100} ADS I'VE LEARNED
+Dialogue: 2,0:01:01.45,0:01:01.81,Cap,,0,0,0,,USE {\c&H00E5FF&\fscx108\fscy108}ADS{\c&HFFFFFF&\fscx100\fscy100} I'VE LEARNED
+Dialogue: 2,0:01:01.81,0:01:02.01,Cap,,0,0,0,,USE ADS {\c&H00E5FF&\fscx108\fscy108}I'VE{\c&HFFFFFF&\fscx100\fscy100} LEARNED
+Dialogue: 2,0:01:02.01,0:01:02.11,Cap,,0,0,0,,USE ADS I'VE {\c&H00E5FF&\fscx108\fscy108}LEARNED{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 2,0:01:02.11,0:01:02.27,Cap,,0,0,0,,{\c&H00E5FF&\fscx108\fscy108}HOW{\c&HFFFFFF&\fscx100\fscy100} TO MAKE A
+Dialogue: 2,0:01:02.27,0:01:02.35,Cap,,0,0,0,,HOW {\c&H00E5FF&\fscx108\fscy108}TO{\c&HFFFFFF&\fscx100\fscy100} MAKE A
+Dialogue: 2,0:01:02.35,0:01:02.49,Cap,,0,0,0,,HOW TO {\c&H00E5FF&\fscx108\fscy108}MAKE{\c&HFFFFFF&\fscx100\fscy100} A
+Dialogue: 2,0:01:02.49,0:01:02.57,Cap,,0,0,0,,HOW TO MAKE {\c&H00E5FF&\fscx108\fscy108}A{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 2,0:01:02.57,0:01:02.91,Cap,,0,0,0,,{\c&H00E5FF&\fscx108\fscy108}WEBSITE{\c&HFFFFFF&\fscx100\fscy100} USING FIREBASE.
+Dialogue: 2,0:01:02.91,0:01:03.21,Cap,,0,0,0,,WEBSITE {\c&H00E5FF&\fscx108\fscy108}USING{\c&HFFFFFF&\fscx100\fscy100} FIREBASE.
+Dialogue: 2,0:01:03.21,0:01:03.70,Cap,,0,0,0,,WEBSITE USING {\c&H00E5FF&\fscx108\fscy108}FIREBASE.{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 2,0:01:03.81,0:01:04.13,Cap,,0,0,0,,{\c&H00E5FF&\fscx108\fscy108}I{\c&HFFFFFF&\fscx100\fscy100} GOT CLAUDE PRO
+Dialogue: 2,0:01:04.13,0:01:04.27,Cap,,0,0,0,,I {\c&H00E5FF&\fscx108\fscy108}GOT{\c&HFFFFFF&\fscx100\fscy100} CLAUDE PRO
+Dialogue: 2,0:01:04.27,0:01:04.69,Cap,,0,0,0,,I GOT {\c&H00E5FF&\fscx108\fscy108}CLAUDE{\c&HFFFFFF&\fscx100\fscy100} PRO
+Dialogue: 2,0:01:04.69,0:01:04.87,Cap,,0,0,0,,I GOT CLAUDE {\c&H00E5FF&\fscx108\fscy108}PRO{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 2,0:01:04.87,0:01:05.05,Cap,,0,0,0,,{\c&H00E5FF&\fscx108\fscy108}AND{\c&HFFFFFF&\fscx100\fscy100} TRUST ME FOR
+Dialogue: 2,0:01:05.05,0:01:05.21,Cap,,0,0,0,,AND {\c&H00E5FF&\fscx108\fscy108}TRUST{\c&HFFFFFF&\fscx100\fscy100} ME FOR
+Dialogue: 2,0:01:05.21,0:01:05.41,Cap,,0,0,0,,AND TRUST {\c&H00E5FF&\fscx108\fscy108}ME{\c&HFFFFFF&\fscx100\fscy100} FOR
+Dialogue: 2,0:01:05.41,0:01:05.57,Cap,,0,0,0,,AND TRUST ME {\c&H00E5FF&\fscx108\fscy108}FOR{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 2,0:01:05.57,0:01:05.99,Cap,,0,0,0,,{\c&H00E5FF&\fscx108\fscy108}CLAUDE{\c&HFFFFFF&\fscx100\fscy100} PERSON BUT YOU
+Dialogue: 2,0:01:05.99,0:01:06.19,Cap,,0,0,0,,CLAUDE {\c&H00E5FF&\fscx108\fscy108}PERSON{\c&HFFFFFF&\fscx100\fscy100} BUT YOU
+Dialogue: 2,0:01:06.19,0:01:06.55,Cap,,0,0,0,,CLAUDE PERSON {\c&H00E5FF&\fscx108\fscy108}BUT{\c&HFFFFFF&\fscx100\fscy100} YOU
+Dialogue: 2,0:01:06.55,0:01:06.73,Cap,,0,0,0,,CLAUDE PERSON BUT {\c&H00E5FF&\fscx108\fscy108}YOU{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 2,0:01:06.73,0:01:06.85,Cap,,0,0,0,,{\c&H00E5FF&\fscx108\fscy108}KNOW{\c&HFFFFFF&\fscx100\fscy100} WHAT JUST FOR
+Dialogue: 2,0:01:06.85,0:01:07.01,Cap,,0,0,0,,KNOW {\c&H00E5FF&\fscx108\fscy108}WHAT{\c&HFFFFFF&\fscx100\fscy100} JUST FOR
+Dialogue: 2,0:01:07.01,0:01:07.45,Cap,,0,0,0,,KNOW WHAT {\c&H00E5FF&\fscx108\fscy108}JUST{\c&HFFFFFF&\fscx100\fscy100} FOR
+Dialogue: 2,0:01:07.45,0:01:07.67,Cap,,0,0,0,,KNOW WHAT JUST {\c&H00E5FF&\fscx108\fscy108}FOR{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 2,0:01:07.67,0:01:07.77,Cap,,0,0,0,,{\c&H00E5FF&\fscx108\fscy108}THE{\c&HFFFFFF&\fscx100\fscy100} SAKE OF IT.
+Dialogue: 2,0:01:07.77,0:01:07.95,Cap,,0,0,0,,THE {\c&H00E5FF&\fscx108\fscy108}SAKE{\c&HFFFFFF&\fscx100\fscy100} OF IT.
+Dialogue: 2,0:01:07.95,0:01:08.09,Cap,,0,0,0,,THE SAKE {\c&H00E5FF&\fscx108\fscy108}OF{\c&HFFFFFF&\fscx100\fscy100} IT.
+Dialogue: 2,0:01:08.09,0:01:08.27,Cap,,0,0,0,,THE SAKE OF {\c&H00E5FF&\fscx108\fscy108}IT.{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 2,0:01:08.27,0:01:08.37,Cap,,0,0,0,,{\c&H00E5FF&\fscx108\fscy108}I'M{\c&HFFFFFF&\fscx100\fscy100} GONNA EDIT THIS
+Dialogue: 2,0:01:08.37,0:01:08.47,Cap,,0,0,0,,I'M {\c&H00E5FF&\fscx108\fscy108}GONNA{\c&HFFFFFF&\fscx100\fscy100} EDIT THIS
+Dialogue: 2,0:01:08.47,0:01:08.65,Cap,,0,0,0,,I'M GONNA {\c&H00E5FF&\fscx108\fscy108}EDIT{\c&HFFFFFF&\fscx100\fscy100} THIS
+Dialogue: 2,0:01:08.65,0:01:08.85,Cap,,0,0,0,,I'M GONNA EDIT {\c&H00E5FF&\fscx108\fscy108}THIS{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 2,0:01:08.85,0:01:08.99,Cap,,0,0,0,,{\c&H00E5FF&\fscx108\fscy108}VIDEO{\c&HFFFFFF&\fscx100\fscy100} USING CLAUDE CODE.
+Dialogue: 2,0:01:08.99,0:01:09.17,Cap,,0,0,0,,VIDEO {\c&H00E5FF&\fscx108\fscy108}USING{\c&HFFFFFF&\fscx100\fscy100} CLAUDE CODE.
+Dialogue: 2,0:01:09.17,0:01:09.47,Cap,,0,0,0,,VIDEO USING {\c&H00E5FF&\fscx108\fscy108}CLAUDE{\c&HFFFFFF&\fscx100\fscy100} CODE.
+Dialogue: 2,0:01:09.47,0:01:09.57,Cap,,0,0,0,,VIDEO USING CLAUDE {\c&H00E5FF&\fscx108\fscy108}CODE.{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 2,0:01:09.57,0:01:09.73,Cap,,0,0,0,,{\c&H00E5FF&\fscx108\fscy108}I'M{\c&HFFFFFF&\fscx100\fscy100} NOT GONNA GIVE
+Dialogue: 2,0:01:09.73,0:01:09.87,Cap,,0,0,0,,I'M {\c&H00E5FF&\fscx108\fscy108}NOT{\c&HFFFFFF&\fscx100\fscy100} GONNA GIVE
+Dialogue: 2,0:01:09.87,0:01:09.97,Cap,,0,0,0,,I'M NOT {\c&H00E5FF&\fscx108\fscy108}GONNA{\c&HFFFFFF&\fscx100\fscy100} GIVE
+Dialogue: 2,0:01:09.97,0:01:10.15,Cap,,0,0,0,,I'M NOT GONNA {\c&H00E5FF&\fscx108\fscy108}GIVE{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 2,0:01:10.15,0:01:10.29,Cap,,0,0,0,,{\c&H00E5FF&\fscx108\fscy108}IT{\c&HFFFFFF&\fscx100\fscy100} ANY IDEA.
+Dialogue: 2,0:01:10.29,0:01:10.49,Cap,,0,0,0,,IT {\c&H00E5FF&\fscx108\fscy108}ANY{\c&HFFFFFF&\fscx100\fscy100} IDEA.
+Dialogue: 2,0:01:10.49,0:01:10.71,Cap,,0,0,0,,IT ANY {\c&H00E5FF&\fscx108\fscy108}IDEA.{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 2,0:01:10.71,0:01:10.83,Cap,,0,0,0,,{\c&H00E5FF&\fscx108\fscy108}I'M{\c&HFFFFFF&\fscx100\fscy100} GONNA TELL HIM
+Dialogue: 2,0:01:10.83,0:01:10.97,Cap,,0,0,0,,I'M {\c&H00E5FF&\fscx108\fscy108}GONNA{\c&HFFFFFF&\fscx100\fscy100} TELL HIM
+Dialogue: 2,0:01:10.97,0:01:11.19,Cap,,0,0,0,,I'M GONNA {\c&H00E5FF&\fscx108\fscy108}TELL{\c&HFFFFFF&\fscx100\fscy100} HIM
+Dialogue: 2,0:01:11.19,0:01:11.33,Cap,,0,0,0,,I'M GONNA TELL {\c&H00E5FF&\fscx108\fscy108}HIM{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 2,0:01:11.33,0:01:11.55,Cap,,0,0,0,,{\c&H00E5FF&\fscx108\fscy108}EDIT{\c&HFFFFFF&\fscx100\fscy100} THIS VIDEO.
+Dialogue: 2,0:01:11.55,0:01:11.75,Cap,,0,0,0,,EDIT {\c&H00E5FF&\fscx108\fscy108}THIS{\c&HFFFFFF&\fscx100\fscy100} VIDEO.
+Dialogue: 2,0:01:11.75,0:01:12.09,Cap,,0,0,0,,EDIT THIS {\c&H00E5FF&\fscx108\fscy108}VIDEO.{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 2,0:01:12.09,0:01:12.39,Cap,,0,0,0,,{\c&H00E5FF&\fscx108\fscy108}HOW{\c&HFFFFFF&\fscx100\fscy100} ARE YOU?
+Dialogue: 2,0:01:12.39,0:01:12.53,Cap,,0,0,0,,HOW {\c&H00E5FF&\fscx108\fscy108}ARE{\c&HFFFFFF&\fscx100\fscy100} YOU?
+Dialogue: 2,0:01:12.53,0:01:12.77,Cap,,0,0,0,,HOW ARE {\c&H00E5FF&\fscx108\fscy108}YOU?{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 2,0:01:12.77,0:01:13.03,Cap,,0,0,0,,{\c&H00E5FF&\fscx108\fscy108}OKAY?{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 2,0:01:13.03,0:01:13.19,Cap,,0,0,0,,{\c&H00E5FF&\fscx108\fscy108}THAT{\c&HFFFFFF&\fscx100\fscy100} WAS JUST THE
+Dialogue: 2,0:01:13.19,0:01:13.35,Cap,,0,0,0,,THAT {\c&H00E5FF&\fscx108\fscy108}WAS{\c&HFFFFFF&\fscx100\fscy100} JUST THE
+Dialogue: 2,0:01:13.35,0:01:13.83,Cap,,0,0,0,,THAT WAS {\c&H00E5FF&\fscx108\fscy108}JUST{\c&HFFFFFF&\fscx100\fscy100} THE
+Dialogue: 2,0:01:13.83,0:01:13.99,Cap,,0,0,0,,THAT WAS JUST {\c&H00E5FF&\fscx108\fscy108}THE{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 2,0:01:13.99,0:01:14.15,Cap,,0,0,0,,{\c&H00E5FF&\fscx108\fscy108}SAKE{\c&HFFFFFF&\fscx100\fscy100} OF IT,
+Dialogue: 2,0:01:14.15,0:01:14.29,Cap,,0,0,0,,SAKE {\c&H00E5FF&\fscx108\fscy108}OF{\c&HFFFFFF&\fscx100\fscy100} IT,
+Dialogue: 2,0:01:14.29,0:01:14.37,Cap,,0,0,0,,SAKE OF {\c&H00E5FF&\fscx108\fscy108}IT,{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 2,0:01:14.37,0:01:14.66,Cap,,0,0,0,,{\c&H00E5FF&\fscx108\fscy108}RIGHT?{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 2,0:01:15.05,0:01:15.21,Cap,,0,0,0,,{\c&H00E5FF&\fscx108\fscy108}ALTHOUGH{\c&HFFFFFF&\fscx100\fscy100} THIS IS NOT
+Dialogue: 2,0:01:15.21,0:01:15.37,Cap,,0,0,0,,ALTHOUGH {\c&H00E5FF&\fscx108\fscy108}THIS{\c&HFFFFFF&\fscx100\fscy100} IS NOT
+Dialogue: 2,0:01:15.37,0:01:15.49,Cap,,0,0,0,,ALTHOUGH THIS {\c&H00E5FF&\fscx108\fscy108}IS{\c&HFFFFFF&\fscx100\fscy100} NOT
+Dialogue: 2,0:01:15.49,0:01:15.61,Cap,,0,0,0,,ALTHOUGH THIS IS {\c&H00E5FF&\fscx108\fscy108}NOT{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 2,0:01:15.61,0:01:15.73,Cap,,0,0,0,,{\c&H00E5FF&\fscx108\fscy108}THE{\c&HFFFFFF&\fscx100\fscy100} TYPE OF VIDEO
+Dialogue: 2,0:01:15.73,0:01:15.83,Cap,,0,0,0,,THE {\c&H00E5FF&\fscx108\fscy108}TYPE{\c&HFFFFFF&\fscx100\fscy100} OF VIDEO
+Dialogue: 2,0:01:15.83,0:01:15.95,Cap,,0,0,0,,THE TYPE {\c&H00E5FF&\fscx108\fscy108}OF{\c&HFFFFFF&\fscx100\fscy100} VIDEO
+Dialogue: 2,0:01:15.95,0:01:16.11,Cap,,0,0,0,,THE TYPE OF {\c&H00E5FF&\fscx108\fscy108}VIDEO{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 2,0:01:16.11,0:01:16.35,Cap,,0,0,0,,{\c&H00E5FF&\fscx108\fscy108}YOU{\c&HFFFFFF&\fscx100\fscy100} WOULD LIKE EDIT
+Dialogue: 2,0:01:16.35,0:01:16.61,Cap,,0,0,0,,YOU {\c&H00E5FF&\fscx108\fscy108}WOULD{\c&HFFFFFF&\fscx100\fscy100} LIKE EDIT
+Dialogue: 2,0:01:16.61,0:01:16.97,Cap,,0,0,0,,YOU WOULD {\c&H00E5FF&\fscx108\fscy108}LIKE{\c&HFFFFFF&\fscx100\fscy100} EDIT
+Dialogue: 2,0:01:16.97,0:01:17.43,Cap,,0,0,0,,YOU WOULD LIKE {\c&H00E5FF&\fscx108\fscy108}EDIT{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 2,0:01:17.43,0:01:18.19,Cap,,0,0,0,,{\c&H00E5FF&\fscx108\fscy108}FOR{\c&HFFFFFF&\fscx100\fscy100} SAY BECAUSE IT'S
+Dialogue: 2,0:01:18.19,0:01:18.37,Cap,,0,0,0,,FOR {\c&H00E5FF&\fscx108\fscy108}SAY{\c&HFFFFFF&\fscx100\fscy100} BECAUSE IT'S
+Dialogue: 2,0:01:18.37,0:01:18.61,Cap,,0,0,0,,FOR SAY {\c&H00E5FF&\fscx108\fscy108}BECAUSE{\c&HFFFFFF&\fscx100\fscy100} IT'S
+Dialogue: 2,0:01:18.61,0:01:18.95,Cap,,0,0,0,,FOR SAY BECAUSE {\c&H00E5FF&\fscx108\fscy108}IT'S{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 2,0:01:18.95,0:01:19.11,Cap,,0,0,0,,{\c&H00E5FF&\fscx108\fscy108}LIKE{\c&HFFFFFF&\fscx100\fscy100} A MORE LIKE
+Dialogue: 2,0:01:19.11,0:01:19.23,Cap,,0,0,0,,LIKE {\c&H00E5FF&\fscx108\fscy108}A{\c&HFFFFFF&\fscx100\fscy100} MORE LIKE
+Dialogue: 2,0:01:19.23,0:01:19.41,Cap,,0,0,0,,LIKE A {\c&H00E5FF&\fscx108\fscy108}MORE{\c&HFFFFFF&\fscx100\fscy100} LIKE
+Dialogue: 2,0:01:19.41,0:01:19.61,Cap,,0,0,0,,LIKE A MORE {\c&H00E5FF&\fscx108\fscy108}LIKE{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 2,0:01:19.61,0:01:19.75,Cap,,0,0,0,,{\c&H00E5FF&\fscx108\fscy108}A{\c&HFFFFFF&\fscx100\fscy100} NATURAL LIKE SIT
+Dialogue: 2,0:01:19.75,0:01:20.03,Cap,,0,0,0,,A {\c&H00E5FF&\fscx108\fscy108}NATURAL{\c&HFFFFFF&\fscx100\fscy100} LIKE SIT
+Dialogue: 2,0:01:20.03,0:01:20.31,Cap,,0,0,0,,A NATURAL {\c&H00E5FF&\fscx108\fscy108}LIKE{\c&HFFFFFF&\fscx100\fscy100} SIT
+Dialogue: 2,0:01:20.31,0:01:20.45,Cap,,0,0,0,,A NATURAL LIKE {\c&H00E5FF&\fscx108\fscy108}SIT{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 2,0:01:20.45,0:01:20.65,Cap,,0,0,0,,{\c&H00E5FF&\fscx108\fscy108}DOWN{\c&HFFFFFF&\fscx100\fscy100} AND LIKE TALK
+Dialogue: 2,0:01:20.65,0:01:20.77,Cap,,0,0,0,,DOWN {\c&H00E5FF&\fscx108\fscy108}AND{\c&HFFFFFF&\fscx100\fscy100} LIKE TALK
+Dialogue: 2,0:01:20.77,0:01:20.93,Cap,,0,0,0,,DOWN AND {\c&H00E5FF&\fscx108\fscy108}LIKE{\c&HFFFFFF&\fscx100\fscy100} TALK
+Dialogue: 2,0:01:20.93,0:01:21.19,Cap,,0,0,0,,DOWN AND LIKE {\c&H00E5FF&\fscx108\fscy108}TALK{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 2,0:01:21.19,0:01:21.33,Cap,,0,0,0,,{\c&H00E5FF&\fscx108\fscy108}THE{\c&HFFFFFF&\fscx100\fscy100} SHIT OUT OF
+Dialogue: 2,0:01:21.33,0:01:21.41,Cap,,0,0,0,,THE {\c&H00E5FF&\fscx108\fscy108}SHIT{\c&HFFFFFF&\fscx100\fscy100} OUT OF
+Dialogue: 2,0:01:21.41,0:01:21.55,Cap,,0,0,0,,THE SHIT {\c&H00E5FF&\fscx108\fscy108}OUT{\c&HFFFFFF&\fscx100\fscy100} OF
+Dialogue: 2,0:01:21.55,0:01:21.65,Cap,,0,0,0,,THE SHIT OUT {\c&H00E5FF&\fscx108\fscy108}OF{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 2,0:01:21.65,0:01:21.71,Cap,,0,0,0,,{\c&H00E5FF&\fscx108\fscy108}A{\c&HFFFFFF&\fscx100\fscy100} VIDEO,
+Dialogue: 2,0:01:21.71,0:01:21.99,Cap,,0,0,0,,A {\c&H00E5FF&\fscx108\fscy108}VIDEO,{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 2,0:01:21.99,0:01:22.32,Cap,,0,0,0,,{\c&H00E5FF&\fscx108\fscy108}RIGHT?{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 2,0:01:22.77,0:01:23.17,Cap,,0,0,0,,{\c&H00E5FF&\fscx108\fscy108}SO{\c&HFFFFFF&\fscx100\fscy100} THING IS I'VE
+Dialogue: 2,0:01:23.17,0:01:23.57,Cap,,0,0,0,,SO {\c&H00E5FF&\fscx108\fscy108}THING{\c&HFFFFFF&\fscx100\fscy100} IS I'VE
+Dialogue: 2,0:01:23.57,0:01:23.79,Cap,,0,0,0,,SO THING {\c&H00E5FF&\fscx108\fscy108}IS{\c&HFFFFFF&\fscx100\fscy100} I'VE
+Dialogue: 2,0:01:23.79,0:01:24.09,Cap,,0,0,0,,SO THING IS {\c&H00E5FF&\fscx108\fscy108}I'VE{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 2,0:01:24.09,0:01:24.53,Cap,,0,0,0,,{\c&H00E5FF&\fscx108\fscy108}SPENT{\c&HFFFFFF&\fscx100\fscy100} THE PAST COUPLE
+Dialogue: 2,0:01:24.53,0:01:24.69,Cap,,0,0,0,,SPENT {\c&H00E5FF&\fscx108\fscy108}THE{\c&HFFFFFF&\fscx100\fscy100} PAST COUPLE
+Dialogue: 2,0:01:24.69,0:01:25.21,Cap,,0,0,0,,SPENT THE {\c&H00E5FF&\fscx108\fscy108}PAST{\c&HFFFFFF&\fscx100\fscy100} COUPLE
+Dialogue: 2,0:01:25.21,0:01:25.45,Cap,,0,0,0,,SPENT THE PAST {\c&H00E5FF&\fscx108\fscy108}COUPLE{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 2,0:01:25.45,0:01:25.61,Cap,,0,0,0,,{\c&H00E5FF&\fscx108\fscy108}OF{\c&HFFFFFF&\fscx100\fscy100} HOURS YOU CAN
+Dialogue: 2,0:01:25.61,0:01:25.81,Cap,,0,0,0,,OF {\c&H00E5FF&\fscx108\fscy108}HOURS{\c&HFFFFFF&\fscx100\fscy100} YOU CAN
+Dialogue: 2,0:01:25.81,0:01:26.05,Cap,,0,0,0,,OF HOURS {\c&H00E5FF&\fscx108\fscy108}YOU{\c&HFFFFFF&\fscx100\fscy100} CAN
+Dialogue: 2,0:01:26.05,0:01:26.19,Cap,,0,0,0,,OF HOURS YOU {\c&H00E5FF&\fscx108\fscy108}CAN{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 2,0:01:26.19,0:01:26.37,Cap,,0,0,0,,{\c&H00E5FF&\fscx108\fscy108}SEE{\c&HFFFFFF&\fscx100\fscy100} A IN THE
+Dialogue: 2,0:01:26.37,0:01:26.61,Cap,,0,0,0,,SEE {\c&H00E5FF&\fscx108\fscy108}A{\c&HFFFFFF&\fscx100\fscy100} IN THE
+Dialogue: 2,0:01:26.61,0:01:26.93,Cap,,0,0,0,,SEE A {\c&H00E5FF&\fscx108\fscy108}IN{\c&HFFFFFF&\fscx100\fscy100} THE
+Dialogue: 2,0:01:26.93,0:01:27.09,Cap,,0,0,0,,SEE A IN {\c&H00E5FF&\fscx108\fscy108}THE{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 2,0:01:27.09,0:01:27.89,Cap,,0,0,0,,{\c&H00E5FF&\fscx108\fscy108}PAST{\c&HFFFFFF&\fscx100\fscy100} COUPLE OF HOURS
+Dialogue: 2,0:01:27.89,0:01:28.41,Cap,,0,0,0,,PAST {\c&H00E5FF&\fscx108\fscy108}COUPLE{\c&HFFFFFF&\fscx100\fscy100} OF HOURS
+Dialogue: 2,0:01:28.41,0:01:28.57,Cap,,0,0,0,,PAST COUPLE {\c&H00E5FF&\fscx108\fscy108}OF{\c&HFFFFFF&\fscx100\fscy100} HOURS
+Dialogue: 2,0:01:28.57,0:01:28.75,Cap,,0,0,0,,PAST COUPLE OF {\c&H00E5FF&\fscx108\fscy108}HOURS{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 2,0:01:28.75,0:01:29.23,Cap,,0,0,0,,{\c&H00E5FF&\fscx108\fscy108}CRYING{\c&HFFFFFF&\fscx100\fscy100} FOR NO FUCKING
+Dialogue: 2,0:01:29.23,0:01:29.43,Cap,,0,0,0,,CRYING {\c&H00E5FF&\fscx108\fscy108}FOR{\c&HFFFFFF&\fscx100\fscy100} NO FUCKING
+Dialogue: 2,0:01:29.43,0:01:29.61,Cap,,0,0,0,,CRYING FOR {\c&H00E5FF&\fscx108\fscy108}NO{\c&HFFFFFF&\fscx100\fscy100} FUCKING
+Dialogue: 2,0:01:29.61,0:01:29.87,Cap,,0,0,0,,CRYING FOR NO {\c&H00E5FF&\fscx108\fscy108}FUCKING{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 2,0:01:29.87,0:01:30.73,Cap,,0,0,0,,{\c&H00E5FF&\fscx108\fscy108}REASON{\c&HFFFFFF&\fscx100\fscy100} I DON'T EVEN
+Dialogue: 2,0:01:30.73,0:01:31.13,Cap,,0,0,0,,REASON {\c&H00E5FF&\fscx108\fscy108}I{\c&HFFFFFF&\fscx100\fscy100} DON'T EVEN
+Dialogue: 2,0:01:31.13,0:01:31.23,Cap,,0,0,0,,REASON I {\c&H00E5FF&\fscx108\fscy108}DON'T{\c&HFFFFFF&\fscx100\fscy100} EVEN
+Dialogue: 2,0:01:31.23,0:01:31.39,Cap,,0,0,0,,REASON I DON'T {\c&H00E5FF&\fscx108\fscy108}EVEN{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 2,0:01:31.39,0:01:31.55,Cap,,0,0,0,,{\c&H00E5FF&\fscx108\fscy108}KNOW{\c&HFFFFFF&\fscx100\fscy100} WHY I JUST
+Dialogue: 2,0:01:31.55,0:01:31.77,Cap,,0,0,0,,KNOW {\c&H00E5FF&\fscx108\fscy108}WHY{\c&HFFFFFF&\fscx100\fscy100} I JUST
+Dialogue: 2,0:01:31.77,0:01:31.91,Cap,,0,0,0,,KNOW WHY {\c&H00E5FF&\fscx108\fscy108}I{\c&HFFFFFF&\fscx100\fscy100} JUST
+Dialogue: 2,0:01:31.91,0:01:32.27,Cap,,0,0,0,,KNOW WHY I {\c&H00E5FF&\fscx108\fscy108}JUST{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 2,0:01:32.27,0:01:32.49,Cap,,0,0,0,,{\c&H00E5FF&\fscx108\fscy108}WANTED{\c&HFFFFFF&\fscx100\fscy100} TO CRY.
+Dialogue: 2,0:01:32.49,0:01:32.69,Cap,,0,0,0,,WANTED {\c&H00E5FF&\fscx108\fscy108}TO{\c&HFFFFFF&\fscx100\fscy100} CRY.
+Dialogue: 2,0:01:32.69,0:01:32.99,Cap,,0,0,0,,WANTED TO {\c&H00E5FF&\fscx108\fscy108}CRY.{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 2,0:01:32.99,0:01:33.03,Cap,,0,0,0,,{\c&H00E5FF&\fscx108\fscy108}I{\c&HFFFFFF&\fscx100\fscy100} MEAN,
+Dialogue: 2,0:01:33.03,0:01:33.19,Cap,,0,0,0,,I {\c&H00E5FF&\fscx108\fscy108}MEAN,{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 2,0:01:33.19,0:01:33.37,Cap,,0,0,0,,{\c&H00E5FF&\fscx108\fscy108}IS{\c&HFFFFFF&\fscx100\fscy100} THAT A WEIRD
+Dialogue: 2,0:01:33.37,0:01:33.49,Cap,,0,0,0,,IS {\c&H00E5FF&\fscx108\fscy108}THAT{\c&HFFFFFF&\fscx100\fscy100} A WEIRD
+Dialogue: 2,0:01:33.49,0:01:33.67,Cap,,0,0,0,,IS THAT {\c&H00E5FF&\fscx108\fscy108}A{\c&HFFFFFF&\fscx100\fscy100} WEIRD
+Dialogue: 2,0:01:33.67,0:01:34.03,Cap,,0,0,0,,IS THAT A {\c&H00E5FF&\fscx108\fscy108}WEIRD{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 2,0:01:34.03,0:01:34.27,Cap,,0,0,0,,{\c&H00E5FF&\fscx108\fscy108}THING{\c&HFFFFFF&\fscx100\fscy100} TO ASK FOR?
+Dialogue: 2,0:01:34.27,0:01:34.43,Cap,,0,0,0,,THING {\c&H00E5FF&\fscx108\fscy108}TO{\c&HFFFFFF&\fscx100\fscy100} ASK FOR?
+Dialogue: 2,0:01:34.43,0:01:34.61,Cap,,0,0,0,,THING TO {\c&H00E5FF&\fscx108\fscy108}ASK{\c&HFFFFFF&\fscx100\fscy100} FOR?
+Dialogue: 2,0:01:34.61,0:01:35.02,Cap,,0,0,0,,THING TO ASK {\c&H00E5FF&\fscx108\fscy108}FOR?{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 2,0:01:35.05,0:01:35.09,Cap,,0,0,0,,{\c&H00E5FF&\fscx108\fscy108}I{\c&HFFFFFF&\fscx100\fscy100} DON'T KNOW.
+Dialogue: 2,0:01:35.09,0:01:35.23,Cap,,0,0,0,,I {\c&H00E5FF&\fscx108\fscy108}DON'T{\c&HFFFFFF&\fscx100\fscy100} KNOW.
+Dialogue: 2,0:01:35.23,0:01:36.01,Cap,,0,0,0,,I DON'T {\c&H00E5FF&\fscx108\fscy108}KNOW.{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 2,0:01:36.01,0:01:36.21,Cap,,0,0,0,,{\c&H00E5FF&\fscx108\fscy108}I{\c&HFFFFFF&\fscx100\fscy100} MEAN,
+Dialogue: 2,0:01:36.21,0:01:36.31,Cap,,0,0,0,,I {\c&H00E5FF&\fscx108\fscy108}MEAN,{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 2,0:01:36.31,0:01:36.43,Cap,,0,0,0,,{\c&H00E5FF&\fscx108\fscy108}ISN'T{\c&HFFFFFF&\fscx100\fscy100} IT PRETTY NORMAL
+Dialogue: 2,0:01:36.43,0:01:36.53,Cap,,0,0,0,,ISN'T {\c&H00E5FF&\fscx108\fscy108}IT{\c&HFFFFFF&\fscx100\fscy100} PRETTY NORMAL
+Dialogue: 2,0:01:36.53,0:01:36.61,Cap,,0,0,0,,ISN'T IT {\c&H00E5FF&\fscx108\fscy108}PRETTY{\c&HFFFFFF&\fscx100\fscy100} NORMAL
+Dialogue: 2,0:01:36.61,0:01:36.85,Cap,,0,0,0,,ISN'T IT PRETTY {\c&H00E5FF&\fscx108\fscy108}NORMAL{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 2,0:01:36.85,0:01:37.05,Cap,,0,0,0,,{\c&H00E5FF&\fscx108\fscy108}TO{\c&HFFFFFF&\fscx100\fscy100} CRY ONCE IN
+Dialogue: 2,0:01:37.05,0:01:37.27,Cap,,0,0,0,,TO {\c&H00E5FF&\fscx108\fscy108}CRY{\c&HFFFFFF&\fscx100\fscy100} ONCE IN
+Dialogue: 2,0:01:37.27,0:01:37.53,Cap,,0,0,0,,TO CRY {\c&H00E5FF&\fscx108\fscy108}ONCE{\c&HFFFFFF&\fscx100\fscy100} IN
+Dialogue: 2,0:01:37.53,0:01:37.69,Cap,,0,0,0,,TO CRY ONCE {\c&H00E5FF&\fscx108\fscy108}IN{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 2,0:01:37.69,0:01:37.77,Cap,,0,0,0,,{\c&H00E5FF&\fscx108\fscy108}A{\c&HFFFFFF&\fscx100\fscy100} WHILE?
+Dialogue: 2,0:01:37.77,0:01:38.11,Cap,,0,0,0,,A {\c&H00E5FF&\fscx108\fscy108}WHILE?{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 2,0:01:38.11,0:01:38.27,Cap,,0,0,0,,{\c&H00E5FF&\fscx108\fscy108}LIKE{\c&HFFFFFF&\fscx100\fscy100} YOU DON'T REALLY
+Dialogue: 2,0:01:38.27,0:01:38.37,Cap,,0,0,0,,LIKE {\c&H00E5FF&\fscx108\fscy108}YOU{\c&HFFFFFF&\fscx100\fscy100} DON'T REALLY
+Dialogue: 2,0:01:38.37,0:01:38.51,Cap,,0,0,0,,LIKE YOU {\c&H00E5FF&\fscx108\fscy108}DON'T{\c&HFFFFFF&\fscx100\fscy100} REALLY
+Dialogue: 2,0:01:38.51,0:01:38.89,Cap,,0,0,0,,LIKE YOU DON'T {\c&H00E5FF&\fscx108\fscy108}REALLY{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 2,0:01:38.89,0:01:39.09,Cap,,0,0,0,,{\c&H00E5FF&\fscx108\fscy108}NEED{\c&HFFFFFF&\fscx100\fscy100} TO HAVE A
+Dialogue: 2,0:01:39.09,0:01:39.21,Cap,,0,0,0,,NEED {\c&H00E5FF&\fscx108\fscy108}TO{\c&HFFFFFF&\fscx100\fscy100} HAVE A
+Dialogue: 2,0:01:39.21,0:01:39.47,Cap,,0,0,0,,NEED TO {\c&H00E5FF&\fscx108\fscy108}HAVE{\c&HFFFFFF&\fscx100\fscy100} A
+Dialogue: 2,0:01:39.47,0:01:39.63,Cap,,0,0,0,,NEED TO HAVE {\c&H00E5FF&\fscx108\fscy108}A{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 2,0:01:39.63,0:01:39.89,Cap,,0,0,0,,{\c&H00E5FF&\fscx108\fscy108}REASON{\c&HFFFFFF&\fscx100\fscy100} TO CRY DO
+Dialogue: 2,0:01:39.89,0:01:40.09,Cap,,0,0,0,,REASON {\c&H00E5FF&\fscx108\fscy108}TO{\c&HFFFFFF&\fscx100\fscy100} CRY DO
+Dialogue: 2,0:01:40.09,0:01:40.31,Cap,,0,0,0,,REASON TO {\c&H00E5FF&\fscx108\fscy108}CRY{\c&HFFFFFF&\fscx100\fscy100} DO
+Dialogue: 2,0:01:40.31,0:01:40.47,Cap,,0,0,0,,REASON TO CRY {\c&H00E5FF&\fscx108\fscy108}DO{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 2,0:01:40.47,0:01:41.13,Cap,,0,0,0,,{\c&H00E5FF&\fscx108\fscy108}YOU{\c&HFFFFFF&\fscx100\fscy100} I DON'T THINK
+Dialogue: 2,0:01:41.13,0:01:41.45,Cap,,0,0,0,,YOU {\c&H00E5FF&\fscx108\fscy108}I{\c&HFFFFFF&\fscx100\fscy100} DON'T THINK
+Dialogue: 2,0:01:41.45,0:01:41.53,Cap,,0,0,0,,YOU I {\c&H00E5FF&\fscx108\fscy108}DON'T{\c&HFFFFFF&\fscx100\fscy100} THINK
+Dialogue: 2,0:01:41.53,0:01:41.65,Cap,,0,0,0,,YOU I DON'T {\c&H00E5FF&\fscx108\fscy108}THINK{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 2,0:01:41.65,0:01:42.02,Cap,,0,0,0,,{\c&H00E5FF&\fscx108\fscy108}SO.{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 2,0:01:42.07,0:01:42.53,Cap,,0,0,0,,{\c&H00E5FF&\fscx108\fscy108}ALRIGHT,{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 2,0:01:42.53,0:01:42.73,Cap,,0,0,0,,{\c&H00E5FF&\fscx108\fscy108}SO{\c&HFFFFFF&\fscx100\fscy100} ANYWAYS WHAT I
+Dialogue: 2,0:01:42.73,0:01:43.31,Cap,,0,0,0,,SO {\c&H00E5FF&\fscx108\fscy108}ANYWAYS{\c&HFFFFFF&\fscx100\fscy100} WHAT I
+Dialogue: 2,0:01:43.31,0:01:43.71,Cap,,0,0,0,,SO ANYWAYS {\c&H00E5FF&\fscx108\fscy108}WHAT{\c&HFFFFFF&\fscx100\fscy100} I
+Dialogue: 2,0:01:43.71,0:01:43.83,Cap,,0,0,0,,SO ANYWAYS WHAT {\c&H00E5FF&\fscx108\fscy108}I{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 2,0:01:43.83,0:01:43.91,Cap,,0,0,0,,{\c&H00E5FF&\fscx108\fscy108}WAS{\c&HFFFFFF&\fscx100\fscy100} THINKING ABOUT IS
+Dialogue: 2,0:01:43.91,0:01:44.05,Cap,,0,0,0,,WAS {\c&H00E5FF&\fscx108\fscy108}THINKING{\c&HFFFFFF&\fscx100\fscy100} ABOUT IS
+Dialogue: 2,0:01:44.05,0:01:44.31,Cap,,0,0,0,,WAS THINKING {\c&H00E5FF&\fscx108\fscy108}ABOUT{\c&HFFFFFF&\fscx100\fscy100} IS
+Dialogue: 2,0:01:44.31,0:01:44.57,Cap,,0,0,0,,WAS THINKING ABOUT {\c&H00E5FF&\fscx108\fscy108}IS{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 2,0:01:44.57,0:01:44.79,Cap,,0,0,0,,{\c&H00E5FF&\fscx108\fscy108}LIKE{\c&HFFFFFF&\fscx100\fscy100} I'VE BEEN REALLY
+Dialogue: 2,0:01:44.79,0:01:45.05,Cap,,0,0,0,,LIKE {\c&H00E5FF&\fscx108\fscy108}I'VE{\c&HFFFFFF&\fscx100\fscy100} BEEN REALLY
+Dialogue: 2,0:01:45.05,0:01:45.21,Cap,,0,0,0,,LIKE I'VE {\c&H00E5FF&\fscx108\fscy108}BEEN{\c&HFFFFFF&\fscx100\fscy100} REALLY
+Dialogue: 2,0:01:45.21,0:01:45.41,Cap,,0,0,0,,LIKE I'VE BEEN {\c&H00E5FF&\fscx108\fscy108}REALLY{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 2,0:01:45.41,0:01:45.61,Cap,,0,0,0,,{\c&H00E5FF&\fscx108\fscy108}BUSY{\c&HFFFFFF&\fscx100\fscy100} WITH THESE THINGS,
+Dialogue: 2,0:01:45.61,0:01:45.83,Cap,,0,0,0,,BUSY {\c&H00E5FF&\fscx108\fscy108}WITH{\c&HFFFFFF&\fscx100\fscy100} THESE THINGS,
+Dialogue: 2,0:01:45.83,0:01:46.03,Cap,,0,0,0,,BUSY WITH {\c&H00E5FF&\fscx108\fscy108}THESE{\c&HFFFFFF&\fscx100\fscy100} THINGS,
+Dialogue: 2,0:01:46.03,0:01:46.41,Cap,,0,0,0,,BUSY WITH THESE {\c&H00E5FF&\fscx108\fscy108}THINGS,{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 2,0:01:46.41,0:01:46.59,Cap,,0,0,0,,{\c&H00E5FF&\fscx108\fscy108}BUT{\c&HFFFFFF&\fscx100\fscy100} I HAVING A
+Dialogue: 2,0:01:46.59,0:01:46.81,Cap,,0,0,0,,BUT {\c&H00E5FF&\fscx108\fscy108}I{\c&HFFFFFF&\fscx100\fscy100} HAVING A
+Dialogue: 2,0:01:46.81,0:01:47.63,Cap,,0,0,0,,BUT I {\c&H00E5FF&\fscx108\fscy108}HAVING{\c&HFFFFFF&\fscx100\fscy100} A
+Dialogue: 2,0:01:47.63,0:01:47.81,Cap,,0,0,0,,BUT I HAVING {\c&H00E5FF&\fscx108\fscy108}A{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 2,0:01:47.81,0:01:47.99,Cap,,0,0,0,,{\c&H00E5FF&\fscx108\fscy108}REALLY{\c&HFFFFFF&\fscx100\fscy100} GOOD TIME IN
+Dialogue: 2,0:01:47.99,0:01:48.21,Cap,,0,0,0,,REALLY {\c&H00E5FF&\fscx108\fscy108}GOOD{\c&HFFFFFF&\fscx100\fscy100} TIME IN
+Dialogue: 2,0:01:48.21,0:01:48.47,Cap,,0,0,0,,REALLY GOOD {\c&H00E5FF&\fscx108\fscy108}TIME{\c&HFFFFFF&\fscx100\fscy100} IN
+Dialogue: 2,0:01:48.47,0:01:48.61,Cap,,0,0,0,,REALLY GOOD TIME {\c&H00E5FF&\fscx108\fscy108}IN{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 2,0:01:48.61,0:01:48.71,Cap,,0,0,0,,{\c&H00E5FF&\fscx108\fscy108}MY{\c&HFFFFFF&\fscx100\fscy100} LIFE RIGHT NOW
+Dialogue: 2,0:01:48.71,0:01:48.99,Cap,,0,0,0,,MY {\c&H00E5FF&\fscx108\fscy108}LIFE{\c&HFFFFFF&\fscx100\fscy100} RIGHT NOW
+Dialogue: 2,0:01:48.99,0:01:49.13,Cap,,0,0,0,,MY LIFE {\c&H00E5FF&\fscx108\fscy108}RIGHT{\c&HFFFFFF&\fscx100\fscy100} NOW
+Dialogue: 2,0:01:49.13,0:01:49.31,Cap,,0,0,0,,MY LIFE RIGHT {\c&H00E5FF&\fscx108\fscy108}NOW{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 2,0:01:49.31,0:01:49.49,Cap,,0,0,0,,{\c&H00E5FF&\fscx108\fscy108}LIKE{\c&HFFFFFF&\fscx100\fscy100} I'M BOOMING.
+Dialogue: 2,0:01:49.49,0:01:50.37,Cap,,0,0,0,,LIKE {\c&H00E5FF&\fscx108\fscy108}I'M{\c&HFFFFFF&\fscx100\fscy100} BOOMING.
+Dialogue: 2,0:01:50.37,0:01:50.92,Cap,,0,0,0,,LIKE I'M {\c&H00E5FF&\fscx108\fscy108}BOOMING.{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 2,0:01:50.95,0:01:51.01,Cap,,0,0,0,,{\c&H00E5FF&\fscx108\fscy108}I'M{\c&HFFFFFF&\fscx100\fscy100} GETTING SO MANY
+Dialogue: 2,0:01:51.01,0:01:51.15,Cap,,0,0,0,,I'M {\c&H00E5FF&\fscx108\fscy108}GETTING{\c&HFFFFFF&\fscx100\fscy100} SO MANY
+Dialogue: 2,0:01:51.15,0:01:51.43,Cap,,0,0,0,,I'M GETTING {\c&H00E5FF&\fscx108\fscy108}SO{\c&HFFFFFF&\fscx100\fscy100} MANY
+Dialogue: 2,0:01:51.43,0:01:51.59,Cap,,0,0,0,,I'M GETTING SO {\c&H00E5FF&\fscx108\fscy108}MANY{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 2,0:01:51.59,0:01:51.77,Cap,,0,0,0,,{\c&H00E5FF&\fscx108\fscy108}NEW{\c&HFFFFFF&\fscx100\fscy100} IDEAS.
+Dialogue: 2,0:01:51.77,0:01:52.36,Cap,,0,0,0,,NEW {\c&H00E5FF&\fscx108\fscy108}IDEAS.{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 2,0:01:52.45,0:01:52.53,Cap,,0,0,0,,{\c&H00E5FF&\fscx108\fscy108}I'M{\c&HFFFFFF&\fscx100\fscy100} LEARNING SO MANY
+Dialogue: 2,0:01:52.53,0:01:52.73,Cap,,0,0,0,,I'M {\c&H00E5FF&\fscx108\fscy108}LEARNING{\c&HFFFFFF&\fscx100\fscy100} SO MANY
+Dialogue: 2,0:01:52.73,0:01:53.01,Cap,,0,0,0,,I'M LEARNING {\c&H00E5FF&\fscx108\fscy108}SO{\c&HFFFFFF&\fscx100\fscy100} MANY
+Dialogue: 2,0:01:53.01,0:01:53.11,Cap,,0,0,0,,I'M LEARNING SO {\c&H00E5FF&\fscx108\fscy108}MANY{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 2,0:01:53.11,0:01:53.27,Cap,,0,0,0,,{\c&H00E5FF&\fscx108\fscy108}NEW{\c&HFFFFFF&\fscx100\fscy100} THINGS AND I
+Dialogue: 2,0:01:53.27,0:01:53.51,Cap,,0,0,0,,NEW {\c&H00E5FF&\fscx108\fscy108}THINGS{\c&HFFFFFF&\fscx100\fscy100} AND I
+Dialogue: 2,0:01:53.51,0:01:53.69,Cap,,0,0,0,,NEW THINGS {\c&H00E5FF&\fscx108\fscy108}AND{\c&HFFFFFF&\fscx100\fscy100} I
+Dialogue: 2,0:01:53.69,0:01:53.91,Cap,,0,0,0,,NEW THINGS AND {\c&H00E5FF&\fscx108\fscy108}I{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 2,0:01:53.91,0:01:54.09,Cap,,0,0,0,,{\c&H00E5FF&\fscx108\fscy108}HAVE{\c&HFFFFFF&\fscx100\fscy100} SO MANY PLANS
+Dialogue: 2,0:01:54.09,0:01:54.55,Cap,,0,0,0,,HAVE {\c&H00E5FF&\fscx108\fscy108}SO{\c&HFFFFFF&\fscx100\fscy100} MANY PLANS
+Dialogue: 2,0:01:54.55,0:01:54.85,Cap,,0,0,0,,HAVE SO {\c&H00E5FF&\fscx108\fscy108}MANY{\c&HFFFFFF&\fscx100\fscy100} PLANS
+Dialogue: 2,0:01:54.85,0:01:55.33,Cap,,0,0,0,,HAVE SO MANY {\c&H00E5FF&\fscx108\fscy108}PLANS{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 2,0:01:55.33,0:01:56.11,Cap,,0,0,0,,{\c&H00E5FF&\fscx108\fscy108}LIKE{\c&HFFFFFF&\fscx100\fscy100} CLAUDE IS THE
+Dialogue: 2,0:01:56.11,0:01:56.75,Cap,,0,0,0,,LIKE {\c&H00E5FF&\fscx108\fscy108}CLAUDE{\c&HFFFFFF&\fscx100\fscy100} IS THE
+Dialogue: 2,0:01:56.75,0:01:56.99,Cap,,0,0,0,,LIKE CLAUDE {\c&H00E5FF&\fscx108\fscy108}IS{\c&HFFFFFF&\fscx100\fscy100} THE
+Dialogue: 2,0:01:56.99,0:01:57.33,Cap,,0,0,0,,LIKE CLAUDE IS {\c&H00E5FF&\fscx108\fscy108}THE{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 2,0:01:57.33,0:01:57.51,Cap,,0,0,0,,{\c&H00E5FF&\fscx108\fscy108}LIFE{\c&HFFFFFF&\fscx100\fscy100} SO LIKE IF
+Dialogue: 2,0:01:57.51,0:01:57.67,Cap,,0,0,0,,LIFE {\c&H00E5FF&\fscx108\fscy108}SO{\c&HFFFFFF&\fscx100\fscy100} LIKE IF
+Dialogue: 2,0:01:57.67,0:01:57.83,Cap,,0,0,0,,LIFE SO {\c&H00E5FF&\fscx108\fscy108}LIKE{\c&HFFFFFF&\fscx100\fscy100} IF
+Dialogue: 2,0:01:57.83,0:01:58.13,Cap,,0,0,0,,LIFE SO LIKE {\c&H00E5FF&\fscx108\fscy108}IF{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 2,0:01:58.13,0:01:58.51,Cap,,0,0,0,,{\c&H00E5FF&\fscx108\fscy108}SOMEONE{\c&HFFFFFF&\fscx100\fscy100} ASKED ME WAS
+Dialogue: 2,0:01:58.51,0:01:58.75,Cap,,0,0,0,,SOMEONE {\c&H00E5FF&\fscx108\fscy108}ASKED{\c&HFFFFFF&\fscx100\fscy100} ME WAS
+Dialogue: 2,0:01:58.75,0:01:58.87,Cap,,0,0,0,,SOMEONE ASKED {\c&H00E5FF&\fscx108\fscy108}ME{\c&HFFFFFF&\fscx100\fscy100} WAS
+Dialogue: 2,0:01:58.87,0:01:59.09,Cap,,0,0,0,,SOMEONE ASKED ME {\c&H00E5FF&\fscx108\fscy108}WAS{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 2,0:01:59.09,0:01:59.61,Cap,,0,0,0,,{\c&H00E5FF&\fscx108\fscy108}LIKE{\c&HFFFFFF&\fscx100\fscy100} PROBABLY THE TOP
+Dialogue: 2,0:01:59.61,0:02:00.15,Cap,,0,0,0,,LIKE {\c&H00E5FF&\fscx108\fscy108}PROBABLY{\c&HFFFFFF&\fscx100\fscy100} THE TOP
+Dialogue: 2,0:02:00.15,0:02:00.31,Cap,,0,0,0,,LIKE PROBABLY {\c&H00E5FF&\fscx108\fscy108}THE{\c&HFFFFFF&\fscx100\fscy100} TOP
+Dialogue: 2,0:02:00.31,0:02:00.53,Cap,,0,0,0,,LIKE PROBABLY THE {\c&H00E5FF&\fscx108\fscy108}TOP{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 2,0:02:00.53,0:02:00.95,Cap,,0,0,0,,{\c&H00E5FF&\fscx108\fscy108}FIVE{\c&HFFFFFF&\fscx100\fscy100} BEST INVESTMENTS OF
+Dialogue: 2,0:02:00.95,0:02:01.33,Cap,,0,0,0,,FIVE {\c&H00E5FF&\fscx108\fscy108}BEST{\c&HFFFFFF&\fscx100\fscy100} INVESTMENTS OF
+Dialogue: 2,0:02:01.33,0:02:01.73,Cap,,0,0,0,,FIVE BEST {\c&H00E5FF&\fscx108\fscy108}INVESTMENTS{\c&HFFFFFF&\fscx100\fscy100} OF
+Dialogue: 2,0:02:01.73,0:02:01.97,Cap,,0,0,0,,FIVE BEST INVESTMENTS {\c&H00E5FF&\fscx108\fscy108}OF{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 2,0:02:01.97,0:02:02.11,Cap,,0,0,0,,{\c&H00E5FF&\fscx108\fscy108}MY{\c&HFFFFFF&\fscx100\fscy100} LIFE I WOULD
+Dialogue: 2,0:02:02.11,0:02:02.41,Cap,,0,0,0,,MY {\c&H00E5FF&\fscx108\fscy108}LIFE{\c&HFFFFFF&\fscx100\fscy100} I WOULD
+Dialogue: 2,0:02:02.41,0:02:02.63,Cap,,0,0,0,,MY LIFE {\c&H00E5FF&\fscx108\fscy108}I{\c&HFFFFFF&\fscx100\fscy100} WOULD
+Dialogue: 2,0:02:02.63,0:02:02.77,Cap,,0,0,0,,MY LIFE I {\c&H00E5FF&\fscx108\fscy108}WOULD{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 2,0:02:02.77,0:02:02.93,Cap,,0,0,0,,{\c&H00E5FF&\fscx108\fscy108}SAY{\c&HFFFFFF&\fscx100\fscy100} CLAUDE WAS DEFINITELY
+Dialogue: 2,0:02:02.93,0:02:03.23,Cap,,0,0,0,,SAY {\c&H00E5FF&\fscx108\fscy108}CLAUDE{\c&HFFFFFF&\fscx100\fscy100} WAS DEFINITELY
+Dialogue: 2,0:02:03.23,0:02:03.39,Cap,,0,0,0,,SAY CLAUDE {\c&H00E5FF&\fscx108\fscy108}WAS{\c&HFFFFFF&\fscx100\fscy100} DEFINITELY
+Dialogue: 2,0:02:03.39,0:02:03.77,Cap,,0,0,0,,SAY CLAUDE WAS {\c&H00E5FF&\fscx108\fscy108}DEFINITELY{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 2,0:02:03.77,0:02:04.07,Cap,,0,0,0,,{\c&H00E5FF&\fscx108\fscy108}ONE{\c&HFFFFFF&\fscx100\fscy100} OF THEM OKAY,
+Dialogue: 2,0:02:04.07,0:02:04.17,Cap,,0,0,0,,ONE {\c&H00E5FF&\fscx108\fscy108}OF{\c&HFFFFFF&\fscx100\fscy100} THEM OKAY,
+Dialogue: 2,0:02:04.17,0:02:04.41,Cap,,0,0,0,,ONE OF {\c&H00E5FF&\fscx108\fscy108}THEM{\c&HFFFFFF&\fscx100\fscy100} OKAY,
+Dialogue: 2,0:02:04.41,0:02:05.11,Cap,,0,0,0,,ONE OF THEM {\c&H00E5FF&\fscx108\fscy108}OKAY,{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 2,0:02:05.11,0:02:05.67,Cap,,0,0,0,,{\c&H00E5FF&\fscx108\fscy108}SO{\c&HFFFFFF&\fscx100\fscy100} LET'S TALK ABOUT
+Dialogue: 2,0:02:05.67,0:02:05.83,Cap,,0,0,0,,SO {\c&H00E5FF&\fscx108\fscy108}LET'S{\c&HFFFFFF&\fscx100\fscy100} TALK ABOUT
+Dialogue: 2,0:02:05.83,0:02:05.97,Cap,,0,0,0,,SO LET'S {\c&H00E5FF&\fscx108\fscy108}TALK{\c&HFFFFFF&\fscx100\fscy100} ABOUT
+Dialogue: 2,0:02:05.97,0:02:06.15,Cap,,0,0,0,,SO LET'S TALK {\c&H00E5FF&\fscx108\fscy108}ABOUT{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 2,0:02:06.15,0:02:06.33,Cap,,0,0,0,,{\c&H00E5FF&\fscx108\fscy108}SOME{\c&HFFFFFF&\fscx100\fscy100} OF THE BAD
+Dialogue: 2,0:02:06.33,0:02:06.39,Cap,,0,0,0,,SOME {\c&H00E5FF&\fscx108\fscy108}OF{\c&HFFFFFF&\fscx100\fscy100} THE BAD
+Dialogue: 2,0:02:06.39,0:02:06.53,Cap,,0,0,0,,SOME OF {\c&H00E5FF&\fscx108\fscy108}THE{\c&HFFFFFF&\fscx100\fscy100} BAD
+Dialogue: 2,0:02:06.53,0:02:06.93,Cap,,0,0,0,,SOME OF THE {\c&H00E5FF&\fscx108\fscy108}BAD{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 2,0:02:06.93,0:02:07.63,Cap,,0,0,0,,{\c&H00E5FF&\fscx108\fscy108}DECISIONS{\c&HFFFFFF&\fscx100\fscy100} I'VE MADE TONIGHT
+Dialogue: 2,0:02:07.63,0:02:07.89,Cap,,0,0,0,,DECISIONS {\c&H00E5FF&\fscx108\fscy108}I'VE{\c&HFFFFFF&\fscx100\fscy100} MADE TONIGHT
+Dialogue: 2,0:02:07.89,0:02:08.11,Cap,,0,0,0,,DECISIONS I'VE {\c&H00E5FF&\fscx108\fscy108}MADE{\c&HFFFFFF&\fscx100\fscy100} TONIGHT
+Dialogue: 2,0:02:08.11,0:02:08.76,Cap,,0,0,0,,DECISIONS I'VE MADE {\c&H00E5FF&\fscx108\fscy108}TONIGHT{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 2,0:02:09.19,0:02:09.67,Cap,,0,0,0,,{\c&H00E5FF&\fscx108\fscy108}THE{\c&HFFFFFF&\fscx100\fscy100} FIRST BAD DECISION
+Dialogue: 2,0:02:09.67,0:02:09.87,Cap,,0,0,0,,THE {\c&H00E5FF&\fscx108\fscy108}FIRST{\c&HFFFFFF&\fscx100\fscy100} BAD DECISION
+Dialogue: 2,0:02:09.87,0:02:10.13,Cap,,0,0,0,,THE FIRST {\c&H00E5FF&\fscx108\fscy108}BAD{\c&HFFFFFF&\fscx100\fscy100} DECISION
+Dialogue: 2,0:02:10.13,0:02:10.39,Cap,,0,0,0,,THE FIRST BAD {\c&H00E5FF&\fscx108\fscy108}DECISION{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 2,0:02:10.39,0:02:10.63,Cap,,0,0,0,,{\c&H00E5FF&\fscx108\fscy108}WAS{\c&HFFFFFF&\fscx100\fscy100} NOT STUDYING FOR
+Dialogue: 2,0:02:10.63,0:02:10.85,Cap,,0,0,0,,WAS {\c&H00E5FF&\fscx108\fscy108}NOT{\c&HFFFFFF&\fscx100\fscy100} STUDYING FOR
+Dialogue: 2,0:02:10.85,0:02:11.17,Cap,,0,0,0,,WAS NOT {\c&H00E5FF&\fscx108\fscy108}STUDYING{\c&HFFFFFF&\fscx100\fscy100} FOR
+Dialogue: 2,0:02:11.17,0:02:11.31,Cap,,0,0,0,,WAS NOT STUDYING {\c&H00E5FF&\fscx108\fscy108}FOR{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 2,0:02:11.31,0:02:11.51,Cap,,0,0,0,,{\c&H00E5FF&\fscx108\fscy108}MY{\c&HFFFFFF&\fscx100\fscy100} STATISTICS EXAM TOMORROW
+Dialogue: 2,0:02:11.51,0:02:12.35,Cap,,0,0,0,,MY {\c&H00E5FF&\fscx108\fscy108}STATISTICS{\c&HFFFFFF&\fscx100\fscy100} EXAM TOMORROW
+Dialogue: 2,0:02:12.35,0:02:12.77,Cap,,0,0,0,,MY STATISTICS {\c&H00E5FF&\fscx108\fscy108}EXAM{\c&HFFFFFF&\fscx100\fscy100} TOMORROW
+Dialogue: 2,0:02:12.77,0:02:13.13,Cap,,0,0,0,,MY STATISTICS EXAM {\c&H00E5FF&\fscx108\fscy108}TOMORROW{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 2,0:02:13.13,0:02:13.65,Cap,,0,0,0,,{\c&H00E5FF&\fscx108\fscy108}AND{\c&HFFFFFF&\fscx100\fscy100} WHICH I DON'T
+Dialogue: 2,0:02:13.65,0:02:14.03,Cap,,0,0,0,,AND {\c&H00E5FF&\fscx108\fscy108}WHICH{\c&HFFFFFF&\fscx100\fscy100} I DON'T
+Dialogue: 2,0:02:14.03,0:02:14.23,Cap,,0,0,0,,AND WHICH {\c&H00E5FF&\fscx108\fscy108}I{\c&HFFFFFF&\fscx100\fscy100} DON'T
+Dialogue: 2,0:02:14.23,0:02:14.37,Cap,,0,0,0,,AND WHICH I {\c&H00E5FF&\fscx108\fscy108}DON'T{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 2,0:02:14.37,0:02:14.55,Cap,,0,0,0,,{\c&H00E5FF&\fscx108\fscy108}KNOW{\c&HFFFFFF&\fscx100\fscy100} ANYTHING ABOUT WHAT
+Dialogue: 2,0:02:14.55,0:02:14.81,Cap,,0,0,0,,KNOW {\c&H00E5FF&\fscx108\fscy108}ANYTHING{\c&HFFFFFF&\fscx100\fscy100} ABOUT WHAT
+Dialogue: 2,0:02:14.81,0:02:15.09,Cap,,0,0,0,,KNOW ANYTHING {\c&H00E5FF&\fscx108\fscy108}ABOUT{\c&HFFFFFF&\fscx100\fscy100} WHAT
+Dialogue: 2,0:02:15.09,0:02:15.61,Cap,,0,0,0,,KNOW ANYTHING ABOUT {\c&H00E5FF&\fscx108\fscy108}WHAT{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 2,0:02:15.61,0:02:15.67,Cap,,0,0,0,,{\c&H00E5FF&\fscx108\fscy108}ARE{\c&HFFFFFF&\fscx100\fscy100} THE THINGS ABOUT
+Dialogue: 2,0:02:15.67,0:02:15.69,Cap,,0,0,0,,ARE {\c&H00E5FF&\fscx108\fscy108}THE{\c&HFFFFFF&\fscx100\fscy100} THINGS ABOUT
+Dialogue: 2,0:02:15.69,0:02:15.81,Cap,,0,0,0,,ARE THE {\c&H00E5FF&\fscx108\fscy108}THINGS{\c&HFFFFFF&\fscx100\fscy100} ABOUT
+Dialogue: 2,0:02:15.81,0:02:15.99,Cap,,0,0,0,,ARE THE THINGS {\c&H00E5FF&\fscx108\fscy108}ABOUT{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 2,0:02:15.99,0:02:16.33,Cap,,0,0,0,,{\c&H00E5FF&\fscx108\fscy108}BBA{\c&HFFFFFF&\fscx100\fscy100} IS THAT LIKE
+Dialogue: 2,0:02:16.33,0:02:16.57,Cap,,0,0,0,,BBA {\c&H00E5FF&\fscx108\fscy108}IS{\c&HFFFFFF&\fscx100\fscy100} THAT LIKE
+Dialogue: 2,0:02:16.57,0:02:16.71,Cap,,0,0,0,,BBA IS {\c&H00E5FF&\fscx108\fscy108}THAT{\c&HFFFFFF&\fscx100\fscy100} LIKE
+Dialogue: 2,0:02:16.71,0:02:16.87,Cap,,0,0,0,,BBA IS THAT {\c&H00E5FF&\fscx108\fscy108}LIKE{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 2,0:02:16.87,0:02:17.21,Cap,,0,0,0,,{\c&H00E5FF&\fscx108\fscy108}USUALLY{\c&HFFFFFF&\fscx100\fscy100} THE BBA SUBJECTS
+Dialogue: 2,0:02:17.21,0:02:17.41,Cap,,0,0,0,,USUALLY {\c&H00E5FF&\fscx108\fscy108}THE{\c&HFFFFFF&\fscx100\fscy100} BBA SUBJECTS
+Dialogue: 2,0:02:17.41,0:02:17.63,Cap,,0,0,0,,USUALLY THE {\c&H00E5FF&\fscx108\fscy108}BBA{\c&HFFFFFF&\fscx100\fscy100} SUBJECTS
+Dialogue: 2,0:02:17.63,0:02:18.01,Cap,,0,0,0,,USUALLY THE BBA {\c&H00E5FF&\fscx108\fscy108}SUBJECTS{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 2,0:02:18.01,0:02:18.03,Cap,,0,0,0,,{\c&H00E5FF&\fscx108\fscy108}ARE{\c&HFFFFFF&\fscx100\fscy100} VERY EASY WHICH
+Dialogue: 2,0:02:18.03,0:02:18.19,Cap,,0,0,0,,ARE {\c&H00E5FF&\fscx108\fscy108}VERY{\c&HFFFFFF&\fscx100\fscy100} EASY WHICH
+Dialogue: 2,0:02:18.19,0:02:18.47,Cap,,0,0,0,,ARE VERY {\c&H00E5FF&\fscx108\fscy108}EASY{\c&HFFFFFF&\fscx100\fscy100} WHICH
+Dialogue: 2,0:02:18.47,0:02:18.67,Cap,,0,0,0,,ARE VERY EASY {\c&H00E5FF&\fscx108\fscy108}WHICH{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 2,0:02:18.67,0:02:18.79,Cap,,0,0,0,,{\c&H00E5FF&\fscx108\fscy108}YOU{\c&HFFFFFF&\fscx100\fscy100} CAN LIKE KIND
+Dialogue: 2,0:02:18.79,0:02:18.91,Cap,,0,0,0,,YOU {\c&H00E5FF&\fscx108\fscy108}CAN{\c&HFFFFFF&\fscx100\fscy100} LIKE KIND
+Dialogue: 2,0:02:18.91,0:02:19.03,Cap,,0,0,0,,YOU CAN {\c&H00E5FF&\fscx108\fscy108}LIKE{\c&HFFFFFF&\fscx100\fscy100} KIND
+Dialogue: 2,0:02:19.03,0:02:19.21,Cap,,0,0,0,,YOU CAN LIKE {\c&H00E5FF&\fscx108\fscy108}KIND{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 2,0:02:19.21,0:02:19.31,Cap,,0,0,0,,{\c&H00E5FF&\fscx108\fscy108}OF{\c&HFFFFFF&\fscx100\fscy100} PULL UP IN
+Dialogue: 2,0:02:19.31,0:02:19.41,Cap,,0,0,0,,OF {\c&H00E5FF&\fscx108\fscy108}PULL{\c&HFFFFFF&\fscx100\fscy100} UP IN
+Dialogue: 2,0:02:19.41,0:02:19.53,Cap,,0,0,0,,OF PULL {\c&H00E5FF&\fscx108\fscy108}UP{\c&HFFFFFF&\fscx100\fscy100} IN
+Dialogue: 2,0:02:19.53,0:02:19.63,Cap,,0,0,0,,OF PULL UP {\c&H00E5FF&\fscx108\fscy108}IN{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 2,0:02:19.63,0:02:19.75,Cap,,0,0,0,,{\c&H00E5FF&\fscx108\fscy108}AN{\c&HFFFFFF&\fscx100\fscy100} ALL -NIGHTER MAYBE
+Dialogue: 2,0:02:19.75,0:02:19.95,Cap,,0,0,0,,AN {\c&H00E5FF&\fscx108\fscy108}ALL{\c&HFFFFFF&\fscx100\fscy100} -NIGHTER MAYBE
+Dialogue: 2,0:02:19.95,0:02:20.19,Cap,,0,0,0,,AN ALL {\c&H00E5FF&\fscx108\fscy108}-NIGHTER{\c&HFFFFFF&\fscx100\fscy100} MAYBE
+Dialogue: 2,0:02:20.19,0:02:20.39,Cap,,0,0,0,,AN ALL -NIGHTER {\c&H00E5FF&\fscx108\fscy108}MAYBE{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 2,0:02:20.39,0:02:20.59,Cap,,0,0,0,,{\c&H00E5FF&\fscx108\fscy108}LIKE{\c&HFFFFFF&\fscx100\fscy100} TWO TO THREE
+Dialogue: 2,0:02:20.59,0:02:20.71,Cap,,0,0,0,,LIKE {\c&H00E5FF&\fscx108\fscy108}TWO{\c&HFFFFFF&\fscx100\fscy100} TO THREE
+Dialogue: 2,0:02:20.71,0:02:20.79,Cap,,0,0,0,,LIKE TWO {\c&H00E5FF&\fscx108\fscy108}TO{\c&HFFFFFF&\fscx100\fscy100} THREE
+Dialogue: 2,0:02:20.79,0:02:20.93,Cap,,0,0,0,,LIKE TWO TO {\c&H00E5FF&\fscx108\fscy108}THREE{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 2,0:02:20.93,0:02:21.11,Cap,,0,0,0,,{\c&H00E5FF&\fscx108\fscy108}HOURS{\c&HFFFFFF&\fscx100\fscy100} OF STUDY AND
+Dialogue: 2,0:02:21.11,0:02:21.27,Cap,,0,0,0,,HOURS {\c&H00E5FF&\fscx108\fscy108}OF{\c&HFFFFFF&\fscx100\fscy100} STUDY AND
+Dialogue: 2,0:02:21.27,0:02:21.49,Cap,,0,0,0,,HOURS OF {\c&H00E5FF&\fscx108\fscy108}STUDY{\c&HFFFFFF&\fscx100\fscy100} AND
+Dialogue: 2,0:02:21.49,0:02:21.89,Cap,,0,0,0,,HOURS OF STUDY {\c&H00E5FF&\fscx108\fscy108}AND{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 2,0:02:21.89,0:02:22.07,Cap,,0,0,0,,{\c&H00E5FF&\fscx108\fscy108}THAT'S{\c&HFFFFFF&\fscx100\fscy100} WHAT I'VE BEEN
+Dialogue: 2,0:02:22.07,0:02:22.19,Cap,,0,0,0,,THAT'S {\c&H00E5FF&\fscx108\fscy108}WHAT{\c&HFFFFFF&\fscx100\fscy100} I'VE BEEN
+Dialogue: 2,0:02:22.19,0:02:22.31,Cap,,0,0,0,,THAT'S WHAT {\c&H00E5FF&\fscx108\fscy108}I'VE{\c&HFFFFFF&\fscx100\fscy100} BEEN
+Dialogue: 2,0:02:22.31,0:02:22.39,Cap,,0,0,0,,THAT'S WHAT I'VE {\c&H00E5FF&\fscx108\fscy108}BEEN{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 2,0:02:22.39,0:02:22.51,Cap,,0,0,0,,{\c&H00E5FF&\fscx108\fscy108}DOING{\c&HFFFFFF&\fscx100\fscy100} FOR ALL MY
+Dialogue: 2,0:02:22.51,0:02:22.67,Cap,,0,0,0,,DOING {\c&H00E5FF&\fscx108\fscy108}FOR{\c&HFFFFFF&\fscx100\fscy100} ALL MY
+Dialogue: 2,0:02:22.67,0:02:22.83,Cap,,0,0,0,,DOING FOR {\c&H00E5FF&\fscx108\fscy108}ALL{\c&HFFFFFF&\fscx100\fscy100} MY
+Dialogue: 2,0:02:22.83,0:02:22.95,Cap,,0,0,0,,DOING FOR ALL {\c&H00E5FF&\fscx108\fscy108}MY{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 2,0:02:22.95,0:02:23.23,Cap,,0,0,0,,{\c&H00E5FF&\fscx108\fscy108}MIDTERM{\c&HFFFFFF&\fscx100\fscy100} EXAMS BUT LIKE
+Dialogue: 2,0:02:23.23,0:02:23.49,Cap,,0,0,0,,MIDTERM {\c&H00E5FF&\fscx108\fscy108}EXAMS{\c&HFFFFFF&\fscx100\fscy100} BUT LIKE
+Dialogue: 2,0:02:23.49,0:02:24.11,Cap,,0,0,0,,MIDTERM EXAMS {\c&H00E5FF&\fscx108\fscy108}BUT{\c&HFFFFFF&\fscx100\fscy100} LIKE
+Dialogue: 2,0:02:24.11,0:02:24.35,Cap,,0,0,0,,MIDTERM EXAMS BUT {\c&H00E5FF&\fscx108\fscy108}LIKE{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 2,0:02:24.35,0:02:24.53,Cap,,0,0,0,,{\c&H00E5FF&\fscx108\fscy108}FOR{\c&HFFFFFF&\fscx100\fscy100} THE BUS THAT
+Dialogue: 2,0:02:24.53,0:02:24.69,Cap,,0,0,0,,FOR {\c&H00E5FF&\fscx108\fscy108}THE{\c&HFFFFFF&\fscx100\fscy100} BUS THAT
+Dialogue: 2,0:02:24.69,0:02:24.99,Cap,,0,0,0,,FOR THE {\c&H00E5FF&\fscx108\fscy108}BUS{\c&HFFFFFF&\fscx100\fscy100} THAT
+Dialogue: 2,0:02:24.99,0:02:25.21,Cap,,0,0,0,,FOR THE BUS {\c&H00E5FF&\fscx108\fscy108}THAT{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 2,0:02:25.21,0:02:25.69,Cap,,0,0,0,,{\c&H00E5FF&\fscx108\fscy108}EXAM{\c&HFFFFFF&\fscx100\fscy100} TOMORROW MIDTERM TOMORROW
+Dialogue: 2,0:02:25.69,0:02:26.11,Cap,,0,0,0,,EXAM {\c&H00E5FF&\fscx108\fscy108}TOMORROW{\c&HFFFFFF&\fscx100\fscy100} MIDTERM TOMORROW
+Dialogue: 2,0:02:26.11,0:02:26.47,Cap,,0,0,0,,EXAM TOMORROW {\c&H00E5FF&\fscx108\fscy108}MIDTERM{\c&HFFFFFF&\fscx100\fscy100} TOMORROW
+Dialogue: 2,0:02:26.47,0:02:26.98,Cap,,0,0,0,,EXAM TOMORROW MIDTERM {\c&H00E5FF&\fscx108\fscy108}TOMORROW{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 2,0:02:27.13,0:02:27.57,Cap,,0,0,0,,{\c&H00E5FF&\fscx108\fscy108}I{\c&HFFFFFF&\fscx100\fscy100} ACTUALLY DID HAVE
+Dialogue: 2,0:02:27.57,0:02:27.83,Cap,,0,0,0,,I {\c&H00E5FF&\fscx108\fscy108}ACTUALLY{\c&HFFFFFF&\fscx100\fscy100} DID HAVE
+Dialogue: 2,0:02:27.83,0:02:28.17,Cap,,0,0,0,,I ACTUALLY {\c&H00E5FF&\fscx108\fscy108}DID{\c&HFFFFFF&\fscx100\fscy100} HAVE
+Dialogue: 2,0:02:28.17,0:02:28.51,Cap,,0,0,0,,I ACTUALLY DID {\c&H00E5FF&\fscx108\fscy108}HAVE{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 2,0:02:28.51,0:02:28.67,Cap,,0,0,0,,{\c&H00E5FF&\fscx108\fscy108}TO{\c&HFFFFFF&\fscx100\fscy100} STUDY LIKE THERE
+Dialogue: 2,0:02:28.67,0:02:28.91,Cap,,0,0,0,,TO {\c&H00E5FF&\fscx108\fscy108}STUDY{\c&HFFFFFF&\fscx100\fscy100} LIKE THERE
+Dialogue: 2,0:02:28.91,0:02:29.13,Cap,,0,0,0,,TO STUDY {\c&H00E5FF&\fscx108\fscy108}LIKE{\c&HFFFFFF&\fscx100\fscy100} THERE
+Dialogue: 2,0:02:29.13,0:02:29.55,Cap,,0,0,0,,TO STUDY LIKE {\c&H00E5FF&\fscx108\fscy108}THERE{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 2,0:02:29.55,0:02:29.65,Cap,,0,0,0,,{\c&H00E5FF&\fscx108\fscy108}ARE{\c&HFFFFFF&\fscx100\fscy100} A LOT OF
+Dialogue: 2,0:02:29.65,0:02:29.73,Cap,,0,0,0,,ARE {\c&H00E5FF&\fscx108\fscy108}A{\c&HFFFFFF&\fscx100\fscy100} LOT OF
+Dialogue: 2,0:02:29.73,0:02:29.85,Cap,,0,0,0,,ARE A {\c&H00E5FF&\fscx108\fscy108}LOT{\c&HFFFFFF&\fscx100\fscy100} OF
+Dialogue: 2,0:02:29.85,0:02:29.93,Cap,,0,0,0,,ARE A LOT {\c&H00E5FF&\fscx108\fscy108}OF{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 2,0:02:29.93,0:02:30.05,Cap,,0,0,0,,{\c&H00E5FF&\fscx108\fscy108}THINGS{\c&HFFFFFF&\fscx100\fscy100} LIKE T -GRAPHS
+Dialogue: 2,0:02:30.05,0:02:30.23,Cap,,0,0,0,,THINGS {\c&H00E5FF&\fscx108\fscy108}LIKE{\c&HFFFFFF&\fscx100\fscy100} T -GRAPHS
+Dialogue: 2,0:02:30.23,0:02:30.39,Cap,,0,0,0,,THINGS LIKE {\c&H00E5FF&\fscx108\fscy108}T{\c&HFFFFFF&\fscx100\fscy100} -GRAPHS
+Dialogue: 2,0:02:30.39,0:02:30.71,Cap,,0,0,0,,THINGS LIKE T {\c&H00E5FF&\fscx108\fscy108}-GRAPHS{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 2,0:02:30.71,0:02:30.73,Cap,,0,0,0,,{\c&H00E5FF&\fscx108\fscy108}AND{\c&HFFFFFF&\fscx100\fscy100} Z -GRAPHS AND
+Dialogue: 2,0:02:30.73,0:02:30.87,Cap,,0,0,0,,AND {\c&H00E5FF&\fscx108\fscy108}Z{\c&HFFFFFF&\fscx100\fscy100} -GRAPHS AND
+Dialogue: 2,0:02:30.87,0:02:31.15,Cap,,0,0,0,,AND Z {\c&H00E5FF&\fscx108\fscy108}-GRAPHS{\c&HFFFFFF&\fscx100\fscy100} AND
+Dialogue: 2,0:02:31.15,0:02:31.17,Cap,,0,0,0,,AND Z -GRAPHS {\c&H00E5FF&\fscx108\fscy108}AND{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 2,0:02:31.17,0:02:31.29,Cap,,0,0,0,,{\c&H00E5FF&\fscx108\fscy108}SHIT{\c&HFFFFFF&\fscx100\fscy100} LIKE THAT WHICH
+Dialogue: 2,0:02:31.29,0:02:31.47,Cap,,0,0,0,,SHIT {\c&H00E5FF&\fscx108\fscy108}LIKE{\c&HFFFFFF&\fscx100\fscy100} THAT WHICH
+Dialogue: 2,0:02:31.47,0:02:31.63,Cap,,0,0,0,,SHIT LIKE {\c&H00E5FF&\fscx108\fscy108}THAT{\c&HFFFFFF&\fscx100\fscy100} WHICH
+Dialogue: 2,0:02:31.63,0:02:31.91,Cap,,0,0,0,,SHIT LIKE THAT {\c&H00E5FF&\fscx108\fscy108}WHICH{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 2,0:02:31.91,0:02:32.21,Cap,,0,0,0,,{\c&H00E5FF&\fscx108\fscy108}HAVE{\c&HFFFFFF&\fscx100\fscy100} LIKE NEVER GONE
+Dialogue: 2,0:02:32.21,0:02:32.45,Cap,,0,0,0,,HAVE {\c&H00E5FF&\fscx108\fscy108}LIKE{\c&HFFFFFF&\fscx100\fscy100} NEVER GONE
+Dialogue: 2,0:02:32.45,0:02:32.87,Cap,,0,0,0,,HAVE LIKE {\c&H00E5FF&\fscx108\fscy108}NEVER{\c&HFFFFFF&\fscx100\fscy100} GONE
+Dialogue: 2,0:02:32.87,0:02:33.13,Cap,,0,0,0,,HAVE LIKE NEVER {\c&H00E5FF&\fscx108\fscy108}GONE{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 2,0:02:33.13,0:02:33.37,Cap,,0,0,0,,{\c&H00E5FF&\fscx108\fscy108}THROUGH{\c&HFFFFFF&\fscx100\fscy100} GREAT.
+Dialogue: 2,0:02:33.37,0:02:33.76,Cap,,0,0,0,,THROUGH {\c&H00E5FF&\fscx108\fscy108}GREAT.{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 2,0:02:33.79,0:02:34.23,Cap,,0,0,0,,{\c&H00E5FF&\fscx108\fscy108}THE{\c&HFFFFFF&\fscx100\fscy100} THING IS I
+Dialogue: 2,0:02:34.23,0:02:34.49,Cap,,0,0,0,,THE {\c&H00E5FF&\fscx108\fscy108}THING{\c&HFFFFFF&\fscx100\fscy100} IS I
+Dialogue: 2,0:02:34.49,0:02:34.71,Cap,,0,0,0,,THE THING {\c&H00E5FF&\fscx108\fscy108}IS{\c&HFFFFFF&\fscx100\fscy100} I
+Dialogue: 2,0:02:34.71,0:02:34.87,Cap,,0,0,0,,THE THING IS {\c&H00E5FF&\fscx108\fscy108}I{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 2,0:02:34.87,0:02:35.65,Cap,,0,0,0,,{\c&H00E5FF&\fscx108\fscy108}HAVEN'T{\c&HFFFFFF&\fscx100\fscy100} STUDIED ANYTHING LIKE
+Dialogue: 2,0:02:35.65,0:02:36.01,Cap,,0,0,0,,HAVEN'T {\c&H00E5FF&\fscx108\fscy108}STUDIED{\c&HFFFFFF&\fscx100\fscy100} ANYTHING LIKE
+Dialogue: 2,0:02:36.01,0:02:36.77,Cap,,0,0,0,,HAVEN'T STUDIED {\c&H00E5FF&\fscx108\fscy108}ANYTHING{\c&HFFFFFF&\fscx100\fscy100} LIKE
+Dialogue: 2,0:02:36.77,0:02:37.05,Cap,,0,0,0,,HAVEN'T STUDIED ANYTHING {\c&H00E5FF&\fscx108\fscy108}LIKE{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 2,0:02:37.05,0:02:37.37,Cap,,0,0,0,,{\c&H00E5FF&\fscx108\fscy108}USUALLY{\c&HFFFFFF&\fscx100\fscy100} ANYTHING I'M CURRENTLY
+Dialogue: 2,0:02:37.37,0:02:38.03,Cap,,0,0,0,,USUALLY {\c&H00E5FF&\fscx108\fscy108}ANYTHING{\c&HFFFFFF&\fscx100\fscy100} I'M CURRENTLY
+Dialogue: 2,0:02:38.03,0:02:38.47,Cap,,0,0,0,,USUALLY ANYTHING {\c&H00E5FF&\fscx108\fscy108}I'M{\c&HFFFFFF&\fscx100\fscy100} CURRENTLY
+Dialogue: 2,0:02:38.47,0:02:39.06,Cap,,0,0,0,,USUALLY ANYTHING I'M {\c&H00E5FF&\fscx108\fscy108}CURRENTLY{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 2,0:02:39.21,0:02:39.65,Cap,,0,0,0,,{\c&H00E5FF&\fscx108\fscy108}EXPORTING{\c&HFFFFFF&\fscx100\fscy100} THE 10 HOUR
+Dialogue: 2,0:02:39.65,0:02:39.89,Cap,,0,0,0,,EXPORTING {\c&H00E5FF&\fscx108\fscy108}THE{\c&HFFFFFF&\fscx100\fscy100} 10 HOUR
+Dialogue: 2,0:02:39.89,0:02:40.67,Cap,,0,0,0,,EXPORTING THE {\c&H00E5FF&\fscx108\fscy108}10{\c&HFFFFFF&\fscx100\fscy100} HOUR
+Dialogue: 2,0:02:40.67,0:02:40.91,Cap,,0,0,0,,EXPORTING THE 10 {\c&H00E5FF&\fscx108\fscy108}HOUR{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 2,0:02:40.91,0:02:41.57,Cap,,0,0,0,,{\c&H00E5FF&\fscx108\fscy108}GRAMMAR{\c&HFFFFFF&\fscx100\fscy100} SESSION ENGLISH SESSION
+Dialogue: 2,0:02:41.57,0:02:41.91,Cap,,0,0,0,,GRAMMAR {\c&H00E5FF&\fscx108\fscy108}SESSION{\c&HFFFFFF&\fscx100\fscy100} ENGLISH SESSION
+Dialogue: 2,0:02:41.91,0:02:42.35,Cap,,0,0,0,,GRAMMAR SESSION {\c&H00E5FF&\fscx108\fscy108}ENGLISH{\c&HFFFFFF&\fscx100\fscy100} SESSION
+Dialogue: 2,0:02:42.35,0:02:42.67,Cap,,0,0,0,,GRAMMAR SESSION ENGLISH {\c&H00E5FF&\fscx108\fscy108}SESSION{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 2,0:02:42.67,0:02:42.81,Cap,,0,0,0,,{\c&H00E5FF&\fscx108\fscy108}THAT{\c&HFFFFFF&\fscx100\fscy100} I DID EXPORTING
+Dialogue: 2,0:02:42.81,0:02:42.91,Cap,,0,0,0,,THAT {\c&H00E5FF&\fscx108\fscy108}I{\c&HFFFFFF&\fscx100\fscy100} DID EXPORTING
+Dialogue: 2,0:02:42.91,0:02:43.45,Cap,,0,0,0,,THAT I {\c&H00E5FF&\fscx108\fscy108}DID{\c&HFFFFFF&\fscx100\fscy100} EXPORTING
+Dialogue: 2,0:02:43.45,0:02:43.93,Cap,,0,0,0,,THAT I DID {\c&H00E5FF&\fscx108\fscy108}EXPORTING{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 2,0:02:43.93,0:02:44.03,Cap,,0,0,0,,{\c&H00E5FF&\fscx108\fscy108}IT{\c&HFFFFFF&\fscx100\fscy100} BECAUSE I LIKE
+Dialogue: 2,0:02:44.03,0:02:44.31,Cap,,0,0,0,,IT {\c&H00E5FF&\fscx108\fscy108}BECAUSE{\c&HFFFFFF&\fscx100\fscy100} I LIKE
+Dialogue: 2,0:02:44.31,0:02:44.53,Cap,,0,0,0,,IT BECAUSE {\c&H00E5FF&\fscx108\fscy108}I{\c&HFFFFFF&\fscx100\fscy100} LIKE
+Dialogue: 2,0:02:44.53,0:02:44.77,Cap,,0,0,0,,IT BECAUSE I {\c&H00E5FF&\fscx108\fscy108}LIKE{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 2,0:02:44.77,0:02:44.89,Cap,,0,0,0,,{\c&H00E5FF&\fscx108\fscy108}I{\c&HFFFFFF&\fscx100\fscy100} DID IT IN
+Dialogue: 2,0:02:44.89,0:02:45.15,Cap,,0,0,0,,I {\c&H00E5FF&\fscx108\fscy108}DID{\c&HFFFFFF&\fscx100\fscy100} IT IN
+Dialogue: 2,0:02:45.15,0:02:45.29,Cap,,0,0,0,,I DID {\c&H00E5FF&\fscx108\fscy108}IT{\c&HFFFFFF&\fscx100\fscy100} IN
+Dialogue: 2,0:02:45.29,0:02:45.47,Cap,,0,0,0,,I DID IT {\c&H00E5FF&\fscx108\fscy108}IN{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 2,0:02:45.47,0:02:45.99,Cap,,0,0,0,,{\c&H00E5FF&\fscx108\fscy108}TWO{\c&HFFFFFF&\fscx100\fscy100} CHUNKS AND NOW
+Dialogue: 2,0:02:45.99,0:02:46.29,Cap,,0,0,0,,TWO {\c&H00E5FF&\fscx108\fscy108}CHUNKS{\c&HFFFFFF&\fscx100\fscy100} AND NOW
+Dialogue: 2,0:02:46.29,0:02:46.47,Cap,,0,0,0,,TWO CHUNKS {\c&H00E5FF&\fscx108\fscy108}AND{\c&HFFFFFF&\fscx100\fscy100} NOW
+Dialogue: 2,0:02:46.47,0:02:46.61,Cap,,0,0,0,,TWO CHUNKS AND {\c&H00E5FF&\fscx108\fscy108}NOW{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 2,0:02:46.61,0:02:46.71,Cap,,0,0,0,,{\c&H00E5FF&\fscx108\fscy108}I'M{\c&HFFFFFF&\fscx100\fscy100} EXPORTING IT AND
+Dialogue: 2,0:02:46.71,0:02:46.97,Cap,,0,0,0,,I'M {\c&H00E5FF&\fscx108\fscy108}EXPORTING{\c&HFFFFFF&\fscx100\fscy100} IT AND
+Dialogue: 2,0:02:46.97,0:02:47.21,Cap,,0,0,0,,I'M EXPORTING {\c&H00E5FF&\fscx108\fscy108}IT{\c&HFFFFFF&\fscx100\fscy100} AND
+Dialogue: 2,0:02:47.21,0:02:47.31,Cap,,0,0,0,,I'M EXPORTING IT {\c&H00E5FF&\fscx108\fscy108}AND{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 2,0:02:47.31,0:02:47.41,Cap,,0,0,0,,{\c&H00E5FF&\fscx108\fscy108}THEN{\c&HFFFFFF&\fscx100\fscy100} I'M GONNA POST
+Dialogue: 2,0:02:47.41,0:02:47.51,Cap,,0,0,0,,THEN {\c&H00E5FF&\fscx108\fscy108}I'M{\c&HFFFFFF&\fscx100\fscy100} GONNA POST
+Dialogue: 2,0:02:47.51,0:02:47.59,Cap,,0,0,0,,THEN I'M {\c&H00E5FF&\fscx108\fscy108}GONNA{\c&HFFFFFF&\fscx100\fscy100} POST
+Dialogue: 2,0:02:47.59,0:02:48.31,Cap,,0,0,0,,THEN I'M GONNA {\c&H00E5FF&\fscx108\fscy108}POST{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 2,0:02:48.31,0:02:48.93,Cap,,0,0,0,,{\c&H00E5FF&\fscx108\fscy108}IT{\c&HFFFFFF&\fscx100\fscy100} POSTAGE ON GOOGLE
+Dialogue: 2,0:02:48.93,0:02:49.41,Cap,,0,0,0,,IT {\c&H00E5FF&\fscx108\fscy108}POSTAGE{\c&HFFFFFF&\fscx100\fscy100} ON GOOGLE
+Dialogue: 2,0:02:49.41,0:02:49.49,Cap,,0,0,0,,IT POSTAGE {\c&H00E5FF&\fscx108\fscy108}ON{\c&HFFFFFF&\fscx100\fscy100} GOOGLE
+Dialogue: 2,0:02:49.49,0:02:49.67,Cap,,0,0,0,,IT POSTAGE ON {\c&H00E5FF&\fscx108\fscy108}GOOGLE{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 2,0:02:49.67,0:02:50.39,Cap,,0,0,0,,{\c&H00E5FF&\fscx108\fscy108}DRIVE{\c&HFFFFFF&\fscx100\fscy100} YEAH,
+Dialogue: 2,0:02:50.39,0:02:50.87,Cap,,0,0,0,,DRIVE {\c&H00E5FF&\fscx108\fscy108}YEAH,{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 2,0:02:50.87,0:02:51.27,Cap,,0,0,0,,{\c&H00E5FF&\fscx108\fscy108}I{\c&HFFFFFF&\fscx100\fscy100} GUESS THAT'S KIND
+Dialogue: 2,0:02:51.27,0:02:51.49,Cap,,0,0,0,,I {\c&H00E5FF&\fscx108\fscy108}GUESS{\c&HFFFFFF&\fscx100\fscy100} THAT'S KIND
+Dialogue: 2,0:02:51.49,0:02:51.95,Cap,,0,0,0,,I GUESS {\c&H00E5FF&\fscx108\fscy108}THAT'S{\c&HFFFFFF&\fscx100\fscy100} KIND
+Dialogue: 2,0:02:51.95,0:02:52.07,Cap,,0,0,0,,I GUESS THAT'S {\c&H00E5FF&\fscx108\fscy108}KIND{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 2,0:02:52.07,0:02:52.15,Cap,,0,0,0,,{\c&H00E5FF&\fscx108\fscy108}OF{\c&HFFFFFF&\fscx100\fscy100} LIKE THE PLATE
+Dialogue: 2,0:02:52.15,0:02:52.23,Cap,,0,0,0,,OF {\c&H00E5FF&\fscx108\fscy108}LIKE{\c&HFFFFFF&\fscx100\fscy100} THE PLATE
+Dialogue: 2,0:02:52.23,0:02:52.39,Cap,,0,0,0,,OF LIKE {\c&H00E5FF&\fscx108\fscy108}THE{\c&HFFFFFF&\fscx100\fscy100} PLATE
+Dialogue: 2,0:02:52.39,0:02:52.65,Cap,,0,0,0,,OF LIKE THE {\c&H00E5FF&\fscx108\fscy108}PLATE{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 2,0:02:52.65,0:02:52.91,Cap,,0,0,0,,{\c&H00E5FF&\fscx108\fscy108}SO{\c&HFFFFFF&\fscx100\fscy100} IT'S 407 IN
+Dialogue: 2,0:02:52.91,0:02:54.15,Cap,,0,0,0,,SO {\c&H00E5FF&\fscx108\fscy108}IT'S{\c&HFFFFFF&\fscx100\fscy100} 407 IN
+Dialogue: 2,0:02:54.15,0:02:54.63,Cap,,0,0,0,,SO IT'S {\c&H00E5FF&\fscx108\fscy108}407{\c&HFFFFFF&\fscx100\fscy100} IN
+Dialogue: 2,0:02:54.63,0:02:54.77,Cap,,0,0,0,,SO IT'S 407 {\c&H00E5FF&\fscx108\fscy108}IN{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 2,0:02:54.77,0:02:54.85,Cap,,0,0,0,,{\c&H00E5FF&\fscx108\fscy108}THE{\c&HFFFFFF&\fscx100\fscy100} MORNING,
+Dialogue: 2,0:02:54.85,0:02:55.13,Cap,,0,0,0,,THE {\c&H00E5FF&\fscx108\fscy108}MORNING,{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 2,0:02:55.13,0:02:55.37,Cap,,0,0,0,,{\c&H00E5FF&\fscx108\fscy108}SO{\c&HFFFFFF&\fscx100\fscy100} I'M THINKING I'LL
+Dialogue: 2,0:02:55.37,0:02:55.53,Cap,,0,0,0,,SO {\c&H00E5FF&\fscx108\fscy108}I'M{\c&HFFFFFF&\fscx100\fscy100} THINKING I'LL
+Dialogue: 2,0:02:55.53,0:02:56.09,Cap,,0,0,0,,SO I'M {\c&H00E5FF&\fscx108\fscy108}THINKING{\c&HFFFFFF&\fscx100\fscy100} I'LL
+Dialogue: 2,0:02:56.09,0:02:56.37,Cap,,0,0,0,,SO I'M THINKING {\c&H00E5FF&\fscx108\fscy108}I'LL{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 2,0:02:56.37,0:02:56.85,Cap,,0,0,0,,{\c&H00E5FF&\fscx108\fscy108}PROBABLY{\c&HFFFFFF&\fscx100\fscy100} I MY CLASSES
+Dialogue: 2,0:02:56.85,0:02:57.51,Cap,,0,0,0,,PROBABLY {\c&H00E5FF&\fscx108\fscy108}I{\c&HFFFFFF&\fscx100\fscy100} MY CLASSES
+Dialogue: 2,0:02:57.51,0:02:57.93,Cap,,0,0,0,,PROBABLY I {\c&H00E5FF&\fscx108\fscy108}MY{\c&HFFFFFF&\fscx100\fscy100} CLASSES
+Dialogue: 2,0:02:57.93,0:02:58.41,Cap,,0,0,0,,PROBABLY I MY {\c&H00E5FF&\fscx108\fscy108}CLASSES{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 2,0:02:58.41,0:02:58.73,Cap,,0,0,0,,{\c&H00E5FF&\fscx108\fscy108}STARTED{\c&HFFFFFF&\fscx100\fscy100} 8 30 TOMORROW,
+Dialogue: 2,0:02:58.73,0:02:59.11,Cap,,0,0,0,,STARTED {\c&H00E5FF&\fscx108\fscy108}8{\c&HFFFFFF&\fscx100\fscy100} 30 TOMORROW,
+Dialogue: 2,0:02:59.11,0:02:59.35,Cap,,0,0,0,,STARTED 8 {\c&H00E5FF&\fscx108\fscy108}30{\c&HFFFFFF&\fscx100\fscy100} TOMORROW,
+Dialogue: 2,0:02:59.35,0:02:59.67,Cap,,0,0,0,,STARTED 8 30 {\c&H00E5FF&\fscx108\fscy108}TOMORROW,{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 2,0:02:59.67,0:03:00.39,Cap,,0,0,0,,{\c&H00E5FF&\fscx108\fscy108}RIGHT{\c&HFFFFFF&\fscx100\fscy100} AND I HAVE
+Dialogue: 2,0:03:00.39,0:03:00.53,Cap,,0,0,0,,RIGHT {\c&H00E5FF&\fscx108\fscy108}AND{\c&HFFFFFF&\fscx100\fscy100} I HAVE
+Dialogue: 2,0:03:00.53,0:03:00.65,Cap,,0,0,0,,RIGHT AND {\c&H00E5FF&\fscx108\fscy108}I{\c&HFFFFFF&\fscx100\fscy100} HAVE
+Dialogue: 2,0:03:00.65,0:03:00.79,Cap,,0,0,0,,RIGHT AND I {\c&H00E5FF&\fscx108\fscy108}HAVE{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 2,0:03:00.79,0:03:00.97,Cap,,0,0,0,,{\c&H00E5FF&\fscx108\fscy108}THE{\c&HFFFFFF&\fscx100\fscy100} MIDTERM EXAM AT
+Dialogue: 2,0:03:00.97,0:03:01.33,Cap,,0,0,0,,THE {\c&H00E5FF&\fscx108\fscy108}MIDTERM{\c&HFFFFFF&\fscx100\fscy100} EXAM AT
+Dialogue: 2,0:03:01.33,0:03:01.53,Cap,,0,0,0,,THE MIDTERM {\c&H00E5FF&\fscx108\fscy108}EXAM{\c&HFFFFFF&\fscx100\fscy100} AT
+Dialogue: 2,0:03:01.53,0:03:01.75,Cap,,0,0,0,,THE MIDTERM EXAM {\c&H00E5FF&\fscx108\fscy108}AT{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 2,0:03:01.75,0:03:01.93,Cap,,0,0,0,,{\c&H00E5FF&\fscx108\fscy108}2{\c&HFFFFFF&\fscx100\fscy100} P .M SO
+Dialogue: 2,0:03:01.93,0:03:02.11,Cap,,0,0,0,,2 {\c&H00E5FF&\fscx108\fscy108}P{\c&HFFFFFF&\fscx100\fscy100} .M SO
+Dialogue: 2,0:03:02.11,0:03:02.27,Cap,,0,0,0,,2 P {\c&H00E5FF&\fscx108\fscy108}.M{\c&HFFFFFF&\fscx100\fscy100} SO
+Dialogue: 2,0:03:02.27,0:03:02.93,Cap,,0,0,0,,2 P .M {\c&H00E5FF&\fscx108\fscy108}SO{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 2,0:03:02.93,0:03:03.05,Cap,,0,0,0,,{\c&H00E5FF&\fscx108\fscy108}I'M{\c&HFFFFFF&\fscx100\fscy100} THINKING THAT I
+Dialogue: 2,0:03:03.05,0:03:03.33,Cap,,0,0,0,,I'M {\c&H00E5FF&\fscx108\fscy108}THINKING{\c&HFFFFFF&\fscx100\fscy100} THAT I
+Dialogue: 2,0:03:03.33,0:03:03.59,Cap,,0,0,0,,I'M THINKING {\c&H00E5FF&\fscx108\fscy108}THAT{\c&HFFFFFF&\fscx100\fscy100} I
+Dialogue: 2,0:03:03.59,0:03:03.87,Cap,,0,0,0,,I'M THINKING THAT {\c&H00E5FF&\fscx108\fscy108}I{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 2,0:03:03.87,0:03:04.05,Cap,,0,0,0,,{\c&H00E5FF&\fscx108\fscy108}WAS{\c&HFFFFFF&\fscx100\fscy100} JUST I WAS
+Dialogue: 2,0:03:04.05,0:03:04.23,Cap,,0,0,0,,WAS {\c&H00E5FF&\fscx108\fscy108}JUST{\c&HFFFFFF&\fscx100\fscy100} I WAS
+Dialogue: 2,0:03:04.23,0:03:04.47,Cap,,0,0,0,,WAS JUST {\c&H00E5FF&\fscx108\fscy108}I{\c&HFFFFFF&\fscx100\fscy100} WAS
+Dialogue: 2,0:03:04.47,0:03:04.59,Cap,,0,0,0,,WAS JUST I {\c&H00E5FF&\fscx108\fscy108}WAS{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 2,0:03:04.59,0:03:04.91,Cap,,0,0,0,,{\c&H00E5FF&\fscx108\fscy108}JUST{\c&HFFFFFF&\fscx100\fscy100} IT'S JUST BETTER
+Dialogue: 2,0:03:04.91,0:03:05.23,Cap,,0,0,0,,JUST {\c&H00E5FF&\fscx108\fscy108}IT'S{\c&HFFFFFF&\fscx100\fscy100} JUST BETTER
+Dialogue: 2,0:03:05.23,0:03:05.37,Cap,,0,0,0,,JUST IT'S {\c&H00E5FF&\fscx108\fscy108}JUST{\c&HFFFFFF&\fscx100\fscy100} BETTER
+Dialogue: 2,0:03:05.37,0:03:05.61,Cap,,0,0,0,,JUST IT'S JUST {\c&H00E5FF&\fscx108\fscy108}BETTER{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 2,0:03:05.61,0:03:05.79,Cap,,0,0,0,,{\c&H00E5FF&\fscx108\fscy108}FOR{\c&HFFFFFF&\fscx100\fscy100} ME TO JUST
+Dialogue: 2,0:03:05.79,0:03:05.93,Cap,,0,0,0,,FOR {\c&H00E5FF&\fscx108\fscy108}ME{\c&HFFFFFF&\fscx100\fscy100} TO JUST
+Dialogue: 2,0:03:05.93,0:03:06.03,Cap,,0,0,0,,FOR ME {\c&H00E5FF&\fscx108\fscy108}TO{\c&HFFFFFF&\fscx100\fscy100} JUST
+Dialogue: 2,0:03:06.03,0:03:06.21,Cap,,0,0,0,,FOR ME TO {\c&H00E5FF&\fscx108\fscy108}JUST{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 2,0:03:06.21,0:03:06.43,Cap,,0,0,0,,{\c&H00E5FF&\fscx108\fscy108}NOT{\c&HFFFFFF&\fscx100\fscy100} SLEEP AT THIS
+Dialogue: 2,0:03:06.43,0:03:06.75,Cap,,0,0,0,,NOT {\c&H00E5FF&\fscx108\fscy108}SLEEP{\c&HFFFFFF&\fscx100\fscy100} AT THIS
+Dialogue: 2,0:03:06.75,0:03:06.97,Cap,,0,0,0,,NOT SLEEP {\c&H00E5FF&\fscx108\fscy108}AT{\c&HFFFFFF&\fscx100\fscy100} THIS
+Dialogue: 2,0:03:06.97,0:03:07.13,Cap,,0,0,0,,NOT SLEEP AT {\c&H00E5FF&\fscx108\fscy108}THIS{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 2,0:03:07.13,0:03:07.33,Cap,,0,0,0,,{\c&H00E5FF&\fscx108\fscy108}POINT{\c&HFFFFFF&\fscx100\fscy100} LIKE BEFORE I
+Dialogue: 2,0:03:07.33,0:03:07.55,Cap,,0,0,0,,POINT {\c&H00E5FF&\fscx108\fscy108}LIKE{\c&HFFFFFF&\fscx100\fscy100} BEFORE I
+Dialogue: 2,0:03:07.55,0:03:07.77,Cap,,0,0,0,,POINT LIKE {\c&H00E5FF&\fscx108\fscy108}BEFORE{\c&HFFFFFF&\fscx100\fscy100} I
+Dialogue: 2,0:03:07.77,0:03:07.91,Cap,,0,0,0,,POINT LIKE BEFORE {\c&H00E5FF&\fscx108\fscy108}I{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 2,0:03:07.91,0:03:08.11,Cap,,0,0,0,,{\c&H00E5FF&\fscx108\fscy108}SLEEP{\c&HFFFFFF&\fscx100\fscy100} NOW LIKE 4:37
+Dialogue: 2,0:03:08.11,0:03:08.53,Cap,,0,0,0,,SLEEP {\c&H00E5FF&\fscx108\fscy108}NOW{\c&HFFFFFF&\fscx100\fscy100} LIKE 4:37
+Dialogue: 2,0:03:08.53,0:03:09.15,Cap,,0,0,0,,SLEEP NOW {\c&H00E5FF&\fscx108\fscy108}LIKE{\c&HFFFFFF&\fscx100\fscy100} 4:37
+Dialogue: 2,0:03:09.15,0:03:09.79,Cap,,0,0,0,,SLEEP NOW LIKE {\c&H00E5FF&\fscx108\fscy108}4:37{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 2,0:03:09.79,0:03:10.73,Cap,,0,0,0,,{\c&H00E5FF&\fscx108\fscy108}ACTUALLY{\c&HFFFFFF&\fscx100\fscy100} I HAVE TO
+Dialogue: 2,0:03:10.73,0:03:11.17,Cap,,0,0,0,,ACTUALLY {\c&H00E5FF&\fscx108\fscy108}I{\c&HFFFFFF&\fscx100\fscy100} HAVE TO
+Dialogue: 2,0:03:11.17,0:03:11.61,Cap,,0,0,0,,ACTUALLY I {\c&H00E5FF&\fscx108\fscy108}HAVE{\c&HFFFFFF&\fscx100\fscy100} TO
+Dialogue: 2,0:03:11.61,0:03:11.71,Cap,,0,0,0,,ACTUALLY I HAVE {\c&H00E5FF&\fscx108\fscy108}TO{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 2,0:03:11.71,0:03:11.99,Cap,,0,0,0,,{\c&H00E5FF&\fscx108\fscy108}WAKE{\c&HFFFFFF&\fscx100\fscy100} UP LIKE TWO
+Dialogue: 2,0:03:11.99,0:03:12.17,Cap,,0,0,0,,WAKE {\c&H00E5FF&\fscx108\fscy108}UP{\c&HFFFFFF&\fscx100\fscy100} LIKE TWO
+Dialogue: 2,0:03:12.17,0:03:12.77,Cap,,0,0,0,,WAKE UP {\c&H00E5FF&\fscx108\fscy108}LIKE{\c&HFFFFFF&\fscx100\fscy100} TWO
+Dialogue: 2,0:03:12.77,0:03:13.21,Cap,,0,0,0,,WAKE UP LIKE {\c&H00E5FF&\fscx108\fscy108}TWO{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 2,0:03:13.21,0:03:13.47,Cap,,0,0,0,,{\c&H00E5FF&\fscx108\fscy108}HOURS{\c&HFFFFFF&\fscx100\fscy100} LATER ANYWAYS AND
+Dialogue: 2,0:03:13.47,0:03:13.75,Cap,,0,0,0,,HOURS {\c&H00E5FF&\fscx108\fscy108}LATER{\c&HFFFFFF&\fscx100\fscy100} ANYWAYS AND
+Dialogue: 2,0:03:13.75,0:03:14.47,Cap,,0,0,0,,HOURS LATER {\c&H00E5FF&\fscx108\fscy108}ANYWAYS{\c&HFFFFFF&\fscx100\fscy100} AND
+Dialogue: 2,0:03:14.47,0:03:14.91,Cap,,0,0,0,,HOURS LATER ANYWAYS {\c&H00E5FF&\fscx108\fscy108}AND{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 2,0:03:14.91,0:03:15.35,Cap,,0,0,0,,{\c&H00E5FF&\fscx108\fscy108}LIKE{\c&HFFFFFF&\fscx100\fscy100} IT'S MUCH IT'S
+Dialogue: 2,0:03:15.35,0:03:16.05,Cap,,0,0,0,,LIKE {\c&H00E5FF&\fscx108\fscy108}IT'S{\c&HFFFFFF&\fscx100\fscy100} MUCH IT'S
+Dialogue: 2,0:03:16.05,0:03:16.21,Cap,,0,0,0,,LIKE IT'S {\c&H00E5FF&\fscx108\fscy108}MUCH{\c&HFFFFFF&\fscx100\fscy100} IT'S
+Dialogue: 2,0:03:16.21,0:03:16.53,Cap,,0,0,0,,LIKE IT'S MUCH {\c&H00E5FF&\fscx108\fscy108}IT'S{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 2,0:03:16.53,0:03:16.79,Cap,,0,0,0,,{\c&H00E5FF&\fscx108\fscy108}MUCH{\c&HFFFFFF&\fscx100\fscy100} BETTER SPENT OFF
+Dialogue: 2,0:03:16.79,0:03:17.01,Cap,,0,0,0,,MUCH {\c&H00E5FF&\fscx108\fscy108}BETTER{\c&HFFFFFF&\fscx100\fscy100} SPENT OFF
+Dialogue: 2,0:03:17.01,0:03:17.23,Cap,,0,0,0,,MUCH BETTER {\c&H00E5FF&\fscx108\fscy108}SPENT{\c&HFFFFFF&\fscx100\fscy100} OFF
+Dialogue: 2,0:03:17.23,0:03:17.73,Cap,,0,0,0,,MUCH BETTER SPENT {\c&H00E5FF&\fscx108\fscy108}OFF{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 2,0:03:17.73,0:03:18.27,Cap,,0,0,0,,{\c&H00E5FF&\fscx108\fscy108}DOING{\c&HFFFFFF&\fscx100\fscy100} BUS DAD AND
+Dialogue: 2,0:03:18.27,0:03:18.49,Cap,,0,0,0,,DOING {\c&H00E5FF&\fscx108\fscy108}BUS{\c&HFFFFFF&\fscx100\fscy100} DAD AND
+Dialogue: 2,0:03:18.49,0:03:18.67,Cap,,0,0,0,,DOING BUS {\c&H00E5FF&\fscx108\fscy108}DAD{\c&HFFFFFF&\fscx100\fscy100} AND
+Dialogue: 2,0:03:18.67,0:03:18.83,Cap,,0,0,0,,DOING BUS DAD {\c&H00E5FF&\fscx108\fscy108}AND{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 2,0:03:18.83,0:03:18.95,Cap,,0,0,0,,{\c&H00E5FF&\fscx108\fscy108}I{\c&HFFFFFF&\fscx100\fscy100} KNOW I'M GONNA
+Dialogue: 2,0:03:18.95,0:03:19.07,Cap,,0,0,0,,I {\c&H00E5FF&\fscx108\fscy108}KNOW{\c&HFFFFFF&\fscx100\fscy100} I'M GONNA
+Dialogue: 2,0:03:19.07,0:03:19.23,Cap,,0,0,0,,I KNOW {\c&H00E5FF&\fscx108\fscy108}I'M{\c&HFFFFFF&\fscx100\fscy100} GONNA
+Dialogue: 2,0:03:19.23,0:03:19.33,Cap,,0,0,0,,I KNOW I'M {\c&H00E5FF&\fscx108\fscy108}GONNA{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 2,0:03:19.33,0:03:19.49,Cap,,0,0,0,,{\c&H00E5FF&\fscx108\fscy108}BE{\c&HFFFFFF&\fscx100\fscy100} FUCKED UP AND
+Dialogue: 2,0:03:19.49,0:03:19.75,Cap,,0,0,0,,BE {\c&H00E5FF&\fscx108\fscy108}FUCKED{\c&HFFFFFF&\fscx100\fscy100} UP AND
+Dialogue: 2,0:03:19.75,0:03:19.93,Cap,,0,0,0,,BE FUCKED {\c&H00E5FF&\fscx108\fscy108}UP{\c&HFFFFFF&\fscx100\fscy100} AND
+Dialogue: 2,0:03:19.93,0:03:20.03,Cap,,0,0,0,,BE FUCKED UP {\c&H00E5FF&\fscx108\fscy108}AND{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 2,0:03:20.03,0:03:20.23,Cap,,0,0,0,,{\c&H00E5FF&\fscx108\fscy108}WHATNOT{\c&HFFFFFF&\fscx100\fscy100} BUT I DON'T
+Dialogue: 2,0:03:20.23,0:03:20.79,Cap,,0,0,0,,WHATNOT {\c&H00E5FF&\fscx108\fscy108}BUT{\c&HFFFFFF&\fscx100\fscy100} I DON'T
+Dialogue: 2,0:03:20.79,0:03:20.89,Cap,,0,0,0,,WHATNOT BUT {\c&H00E5FF&\fscx108\fscy108}I{\c&HFFFFFF&\fscx100\fscy100} DON'T
+Dialogue: 2,0:03:20.89,0:03:20.99,Cap,,0,0,0,,WHATNOT BUT I {\c&H00E5FF&\fscx108\fscy108}DON'T{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 2,0:03:20.99,0:03:21.15,Cap,,0,0,0,,{\c&H00E5FF&\fscx108\fscy108}HAVE{\c&HFFFFFF&\fscx100\fscy100} ANYTHING TO DO
+Dialogue: 2,0:03:21.15,0:03:21.31,Cap,,0,0,0,,HAVE {\c&H00E5FF&\fscx108\fscy108}ANYTHING{\c&HFFFFFF&\fscx100\fscy100} TO DO
+Dialogue: 2,0:03:21.31,0:03:21.49,Cap,,0,0,0,,HAVE ANYTHING {\c&H00E5FF&\fscx108\fscy108}TO{\c&HFFFFFF&\fscx100\fscy100} DO
+Dialogue: 2,0:03:21.49,0:03:21.57,Cap,,0,0,0,,HAVE ANYTHING TO {\c&H00E5FF&\fscx108\fscy108}DO{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 2,0:03:21.57,0:03:21.93,Cap,,0,0,0,,{\c&H00E5FF&\fscx108\fscy108}TOMORROW{\c&HFFFFFF&\fscx100\fscy100} LIKE REAL ESTATE.
+Dialogue: 2,0:03:21.93,0:03:22.21,Cap,,0,0,0,,TOMORROW {\c&H00E5FF&\fscx108\fscy108}LIKE{\c&HFFFFFF&\fscx100\fscy100} REAL ESTATE.
+Dialogue: 2,0:03:22.21,0:03:22.41,Cap,,0,0,0,,TOMORROW LIKE {\c&H00E5FF&\fscx108\fscy108}REAL{\c&HFFFFFF&\fscx100\fscy100} ESTATE.
+Dialogue: 2,0:03:22.41,0:03:22.65,Cap,,0,0,0,,TOMORROW LIKE REAL {\c&H00E5FF&\fscx108\fscy108}ESTATE.{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 2,0:03:22.65,0:03:22.71,Cap,,0,0,0,,{\c&H00E5FF&\fscx108\fscy108}I{\c&HFFFFFF&\fscx100\fscy100} DON'T HAVE ANY
+Dialogue: 2,0:03:22.71,0:03:22.79,Cap,,0,0,0,,I {\c&H00E5FF&\fscx108\fscy108}DON'T{\c&HFFFFFF&\fscx100\fscy100} HAVE ANY
+Dialogue: 2,0:03:22.79,0:03:22.89,Cap,,0,0,0,,I DON'T {\c&H00E5FF&\fscx108\fscy108}HAVE{\c&HFFFFFF&\fscx100\fscy100} ANY
+Dialogue: 2,0:03:22.89,0:03:22.99,Cap,,0,0,0,,I DON'T HAVE {\c&H00E5FF&\fscx108\fscy108}ANY{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 2,0:03:22.99,0:03:23.23,Cap,,0,0,0,,{\c&H00E5FF&\fscx108\fscy108}CLASSES{\c&HFFFFFF&\fscx100\fscy100} OR ANYTHING SO
+Dialogue: 2,0:03:23.23,0:03:23.43,Cap,,0,0,0,,CLASSES {\c&H00E5FF&\fscx108\fscy108}OR{\c&HFFFFFF&\fscx100\fscy100} ANYTHING SO
+Dialogue: 2,0:03:23.43,0:03:23.65,Cap,,0,0,0,,CLASSES OR {\c&H00E5FF&\fscx108\fscy108}ANYTHING{\c&HFFFFFF&\fscx100\fscy100} SO
+Dialogue: 2,0:03:23.65,0:03:24.29,Cap,,0,0,0,,CLASSES OR ANYTHING {\c&H00E5FF&\fscx108\fscy108}SO{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 2,0:03:24.29,0:03:24.41,Cap,,0,0,0,,{\c&H00E5FF&\fscx108\fscy108}I'M{\c&HFFFFFF&\fscx100\fscy100} GONNA SKIP IT
+Dialogue: 2,0:03:24.41,0:03:24.65,Cap,,0,0,0,,I'M GONNA {\c&H00E5FF&\fscx108\fscy108}SKIP{\c&HFFFFFF&\fscx100\fscy100} IT
+Dialogue: 2,0:03:24.65,0:03:24.87,Cap,,0,0,0,,I'M GONNA SKIP {\c&H00E5FF&\fscx108\fscy108}IT{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 2,0:03:24.87,0:03:25.17,Cap,,0,0,0,,{\c&H00E5FF&\fscx108\fscy108}NOW{\c&HFFFFFF&\fscx100\fscy100} AND THEN I
+Dialogue: 2,0:03:25.17,0:03:25.87,Cap,,0,0,0,,NOW {\c&H00E5FF&\fscx108\fscy108}AND{\c&HFFFFFF&\fscx100\fscy100} THEN I
+Dialogue: 2,0:03:25.87,0:03:26.05,Cap,,0,0,0,,NOW AND {\c&H00E5FF&\fscx108\fscy108}THEN{\c&HFFFFFF&\fscx100\fscy100} I
+Dialogue: 2,0:03:26.05,0:03:26.31,Cap,,0,0,0,,NOW AND THEN {\c&H00E5FF&\fscx108\fscy108}I{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 2,0:03:26.31,0:03:26.49,Cap,,0,0,0,,{\c&H00E5FF&\fscx108\fscy108}CAN{\c&HFFFFFF&\fscx100\fscy100} DO IT LIKE
+Dialogue: 2,0:03:26.49,0:03:26.67,Cap,,0,0,0,,CAN {\c&H00E5FF&\fscx108\fscy108}DO{\c&HFFFFFF&\fscx100\fscy100} IT LIKE
+Dialogue: 2,0:03:26.67,0:03:26.79,Cap,,0,0,0,,CAN DO {\c&H00E5FF&\fscx108\fscy108}IT{\c&HFFFFFF&\fscx100\fscy100} LIKE
+Dialogue: 2,0:03:26.79,0:03:26.95,Cap,,0,0,0,,CAN DO IT {\c&H00E5FF&\fscx108\fscy108}LIKE{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 2,0:03:26.95,0:03:27.81,Cap,,0,0,0,,{\c&H00E5FF&\fscx108\fscy108}GO{\c&HFFFFFF&\fscx100\fscy100} DO IT TOMORROW
+Dialogue: 2,0:03:27.81,0:03:28.17,Cap,,0,0,0,,GO {\c&H00E5FF&\fscx108\fscy108}DO{\c&HFFFFFF&\fscx100\fscy100} IT TOMORROW
+Dialogue: 2,0:03:28.17,0:03:28.25,Cap,,0,0,0,,GO DO {\c&H00E5FF&\fscx108\fscy108}IT{\c&HFFFFFF&\fscx100\fscy100} TOMORROW
+Dialogue: 2,0:03:28.25,0:03:28.57,Cap,,0,0,0,,GO DO IT {\c&H00E5FF&\fscx108\fscy108}TOMORROW{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 2,0:03:28.57,0:03:29.19,Cap,,0,0,0,,{\c&H00E5FF&\fscx108\fscy108}AND{\c&HFFFFFF&\fscx100\fscy100} WHATNOT RIGHT SO
+Dialogue: 2,0:03:29.19,0:03:29.39,Cap,,0,0,0,,AND {\c&H00E5FF&\fscx108\fscy108}WHATNOT{\c&HFFFFFF&\fscx100\fscy100} RIGHT SO
+Dialogue: 2,0:03:29.39,0:03:29.77,Cap,,0,0,0,,AND WHATNOT {\c&H00E5FF&\fscx108\fscy108}RIGHT{\c&HFFFFFF&\fscx100\fscy100} SO
+Dialogue: 2,0:03:29.77,0:03:30.43,Cap,,0,0,0,,AND WHATNOT RIGHT {\c&H00E5FF&\fscx108\fscy108}SO{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 2,0:03:30.43,0:03:30.53,Cap,,0,0,0,,{\c&H00E5FF&\fscx108\fscy108}I'M{\c&HFFFFFF&\fscx100\fscy100} KIND OF PLANNING
+Dialogue: 2,0:03:30.53,0:03:30.73,Cap,,0,0,0,,I'M {\c&H00E5FF&\fscx108\fscy108}KIND{\c&HFFFFFF&\fscx100\fscy100} OF PLANNING
+Dialogue: 2,0:03:30.73,0:03:30.79,Cap,,0,0,0,,I'M KIND {\c&H00E5FF&\fscx108\fscy108}OF{\c&HFFFFFF&\fscx100\fscy100} PLANNING
+Dialogue: 2,0:03:30.79,0:03:31.03,Cap,,0,0,0,,I'M KIND OF {\c&H00E5FF&\fscx108\fscy108}PLANNING{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 2,0:03:31.03,0:03:31.19,Cap,,0,0,0,,{\c&H00E5FF&\fscx108\fscy108}ON{\c&HFFFFFF&\fscx100\fscy100} DOING THAT ACTUALLY,
+Dialogue: 2,0:03:31.19,0:03:31.37,Cap,,0,0,0,,ON {\c&H00E5FF&\fscx108\fscy108}DOING{\c&HFFFFFF&\fscx100\fscy100} THAT ACTUALLY,
+Dialogue: 2,0:03:31.37,0:03:32.01,Cap,,0,0,0,,ON DOING {\c&H00E5FF&\fscx108\fscy108}THAT{\c&HFFFFFF&\fscx100\fscy100} ACTUALLY,
+Dialogue: 2,0:03:32.01,0:03:32.43,Cap,,0,0,0,,ON DOING THAT {\c&H00E5FF&\fscx108\fscy108}ACTUALLY,{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 2,0:03:32.43,0:03:32.59,Cap,,0,0,0,,{\c&H00E5FF&\fscx108\fscy108}I{\c&HFFFFFF&\fscx100\fscy100} HAVE MY WRITING
+Dialogue: 2,0:03:32.59,0:03:32.83,Cap,,0,0,0,,I {\c&H00E5FF&\fscx108\fscy108}HAVE{\c&HFFFFFF&\fscx100\fscy100} MY WRITING
+Dialogue: 2,0:03:32.83,0:03:33.01,Cap,,0,0,0,,I HAVE {\c&H00E5FF&\fscx108\fscy108}MY{\c&HFFFFFF&\fscx100\fscy100} WRITING
+Dialogue: 2,0:03:33.01,0:03:33.43,Cap,,0,0,0,,I HAVE MY {\c&H00E5FF&\fscx108\fscy108}WRITING{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 2,0:03:33.43,0:03:33.63,Cap,,0,0,0,,{\c&H00E5FF&\fscx108\fscy108}CLASS{\c&HFFFFFF&\fscx100\fscy100} TOMORROW,
+Dialogue: 2,0:03:33.63,0:03:33.87,Cap,,0,0,0,,CLASS {\c&H00E5FF&\fscx108\fscy108}TOMORROW,{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 2,0:03:33.87,0:03:33.99,Cap,,0,0,0,,{\c&H00E5FF&\fscx108\fscy108}BUT{\c&HFFFFFF&\fscx100\fscy100} I'M GONNA SKIP
+Dialogue: 2,0:03:33.99,0:03:34.11,Cap,,0,0,0,,BUT {\c&H00E5FF&\fscx108\fscy108}I'M{\c&HFFFFFF&\fscx100\fscy100} GONNA SKIP
+Dialogue: 2,0:03:34.11,0:03:34.23,Cap,,0,0,0,,BUT I'M {\c&H00E5FF&\fscx108\fscy108}GONNA{\c&HFFFFFF&\fscx100\fscy100} SKIP
+Dialogue: 2,0:03:34.23,0:03:34.67,Cap,,0,0,0,,BUT I'M GONNA {\c&H00E5FF&\fscx108\fscy108}SKIP{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 2,0:03:34.67,0:03:34.81,Cap,,0,0,0,,{\c&H00E5FF&\fscx108\fscy108}IT{\c&HFFFFFF&\fscx100\fscy100} FOR NOW I'M
+Dialogue: 2,0:03:34.81,0:03:34.97,Cap,,0,0,0,,IT {\c&H00E5FF&\fscx108\fscy108}FOR{\c&HFFFFFF&\fscx100\fscy100} NOW I'M
+Dialogue: 2,0:03:34.97,0:03:35.17,Cap,,0,0,0,,IT FOR {\c&H00E5FF&\fscx108\fscy108}NOW{\c&HFFFFFF&\fscx100\fscy100} I'M
+Dialogue: 2,0:03:35.17,0:03:35.29,Cap,,0,0,0,,IT FOR NOW {\c&H00E5FF&\fscx108\fscy108}I'M{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 2,0:03:35.29,0:03:36.05,Cap,,0,0,0,,{\c&H00E5FF&\fscx108\fscy108}GONNA{\c&HFFFFFF&\fscx100\fscy100} DID I EAT
+Dialogue: 2,0:03:36.05,0:03:36.41,Cap,,0,0,0,,GONNA {\c&H00E5FF&\fscx108\fscy108}DID{\c&HFFFFFF&\fscx100\fscy100} I EAT
+Dialogue: 2,0:03:36.41,0:03:36.53,Cap,,0,0,0,,GONNA DID {\c&H00E5FF&\fscx108\fscy108}I{\c&HFFFFFF&\fscx100\fscy100} EAT
+Dialogue: 2,0:03:36.53,0:03:36.61,Cap,,0,0,0,,GONNA DID I {\c&H00E5FF&\fscx108\fscy108}EAT{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 2,0:03:36.61,0:03:36.81,Cap,,0,0,0,,{\c&H00E5FF&\fscx108\fscy108}ONE{\c&HFFFFFF&\fscx100\fscy100} DAY BECAUSE I
+Dialogue: 2,0:03:36.81,0:03:36.97,Cap,,0,0,0,,ONE {\c&H00E5FF&\fscx108\fscy108}DAY{\c&HFFFFFF&\fscx100\fscy100} BECAUSE I
+Dialogue: 2,0:03:36.97,0:03:37.15,Cap,,0,0,0,,ONE DAY {\c&H00E5FF&\fscx108\fscy108}BECAUSE{\c&HFFFFFF&\fscx100\fscy100} I
+Dialogue: 2,0:03:37.15,0:03:37.31,Cap,,0,0,0,,ONE DAY BECAUSE {\c&H00E5FF&\fscx108\fscy108}I{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 2,0:03:37.31,0:03:37.41,Cap,,0,0,0,,{\c&H00E5FF&\fscx108\fscy108}JUST{\c&HFFFFFF&\fscx100\fscy100} STARTED WRITING THE
+Dialogue: 2,0:03:37.41,0:03:37.65,Cap,,0,0,0,,JUST {\c&H00E5FF&\fscx108\fscy108}STARTED{\c&HFFFFFF&\fscx100\fscy100} WRITING THE
+Dialogue: 2,0:03:37.65,0:03:37.89,Cap,,0,0,0,,JUST STARTED {\c&H00E5FF&\fscx108\fscy108}WRITING{\c&HFFFFFF&\fscx100\fscy100} THE
+Dialogue: 2,0:03:37.89,0:03:38.07,Cap,,0,0,0,,JUST STARTED WRITING {\c&H00E5FF&\fscx108\fscy108}THE{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 2,0:03:38.07,0:03:38.25,Cap,,0,0,0,,{\c&H00E5FF&\fscx108\fscy108}ADS{\c&HFFFFFF&\fscx100\fscy100} AND THE ADS
+Dialogue: 2,0:03:38.25,0:03:38.39,Cap,,0,0,0,,ADS {\c&H00E5FF&\fscx108\fscy108}AND{\c&HFFFFFF&\fscx100\fscy100} THE ADS
+Dialogue: 2,0:03:38.39,0:03:38.51,Cap,,0,0,0,,ADS AND {\c&H00E5FF&\fscx108\fscy108}THE{\c&HFFFFFF&\fscx100\fscy100} ADS
+Dialogue: 2,0:03:38.51,0:03:38.73,Cap,,0,0,0,,ADS AND THE {\c&H00E5FF&\fscx108\fscy108}ADS{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 2,0:03:38.73,0:03:38.83,Cap,,0,0,0,,{\c&H00E5FF&\fscx108\fscy108}ARE{\c&HFFFFFF&\fscx100\fscy100} SO FUCKING GOOD
+Dialogue: 2,0:03:38.83,0:03:39.03,Cap,,0,0,0,,ARE {\c&H00E5FF&\fscx108\fscy108}SO{\c&HFFFFFF&\fscx100\fscy100} FUCKING GOOD
+Dialogue: 2,0:03:39.03,0:03:39.35,Cap,,0,0,0,,ARE SO {\c&H00E5FF&\fscx108\fscy108}FUCKING{\c&HFFFFFF&\fscx100\fscy100} GOOD
+Dialogue: 2,0:03:39.35,0:03:39.51,Cap,,0,0,0,,ARE SO FUCKING {\c&H00E5FF&\fscx108\fscy108}GOOD{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 2,0:03:39.51,0:03:39.67,Cap,,0,0,0,,{\c&H00E5FF&\fscx108\fscy108}I'M{\c&HFFFFFF&\fscx100\fscy100} GONNA PUT IT
+Dialogue: 2,0:03:39.67,0:03:39.77,Cap,,0,0,0,,I'M {\c&H00E5FF&\fscx108\fscy108}GONNA{\c&HFFFFFF&\fscx100\fscy100} PUT IT
+Dialogue: 2,0:03:39.77,0:03:39.93,Cap,,0,0,0,,I'M GONNA {\c&H00E5FF&\fscx108\fscy108}PUT{\c&HFFFFFF&\fscx100\fscy100} IT
+Dialogue: 2,0:03:39.93,0:03:40.03,Cap,,0,0,0,,I'M GONNA PUT {\c&H00E5FF&\fscx108\fscy108}IT{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 2,0:03:40.03,0:03:40.73,Cap,,0,0,0,,{\c&H00E5FF&\fscx108\fscy108}HERE{\c&HFFFFFF&\fscx100\fscy100} RIGHT.
+Dialogue: 2,0:03:40.73,0:03:41.21,Cap,,0,0,0,,HERE {\c&H00E5FF&\fscx108\fscy108}RIGHT.{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 2,0:03:41.21,0:03:41.57,Cap,,0,0,0,,{\c&H00E5FF&\fscx108\fscy108}IT'S{\c&HFFFFFF&\fscx100\fscy100} LIKE THE YEAH,
+Dialogue: 2,0:03:41.57,0:03:41.75,Cap,,0,0,0,,IT'S {\c&H00E5FF&\fscx108\fscy108}LIKE{\c&HFFFFFF&\fscx100\fscy100} THE YEAH,
+Dialogue: 2,0:03:41.75,0:03:41.95,Cap,,0,0,0,,IT'S LIKE {\c&H00E5FF&\fscx108\fscy108}THE{\c&HFFFFFF&\fscx100\fscy100} YEAH,
+Dialogue: 2,0:03:41.95,0:03:42.47,Cap,,0,0,0,,IT'S LIKE THE {\c&H00E5FF&\fscx108\fscy108}YEAH,{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 2,0:03:42.47,0:03:42.95,Cap,,0,0,0,,{\c&H00E5FF&\fscx108\fscy108}ROBLOX{\c&HFFFFFF&\fscx100\fscy100} THING ADD FOR
+Dialogue: 2,0:03:42.95,0:03:43.13,Cap,,0,0,0,,ROBLOX {\c&H00E5FF&\fscx108\fscy108}THING{\c&HFFFFFF&\fscx100\fscy100} ADD FOR
+Dialogue: 2,0:03:43.13,0:03:43.41,Cap,,0,0,0,,ROBLOX THING {\c&H00E5FF&\fscx108\fscy108}ADD{\c&HFFFFFF&\fscx100\fscy100} FOR
+Dialogue: 2,0:03:43.41,0:03:44.17,Cap,,0,0,0,,ROBLOX THING ADD {\c&H00E5FF&\fscx108\fscy108}FOR{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 2,0:03:44.17,0:03:44.29,Cap,,0,0,0,,{\c&H00E5FF&\fscx108\fscy108}MY{\c&HFFFFFF&\fscx100\fscy100} WRITING CLASS AND
+Dialogue: 2,0:03:44.29,0:03:44.45,Cap,,0,0,0,,MY {\c&H00E5FF&\fscx108\fscy108}WRITING{\c&HFFFFFF&\fscx100\fscy100} CLASS AND
+Dialogue: 2,0:03:44.45,0:03:44.69,Cap,,0,0,0,,MY WRITING {\c&H00E5FF&\fscx108\fscy108}CLASS{\c&HFFFFFF&\fscx100\fscy100} AND
+Dialogue: 2,0:03:44.69,0:03:44.97,Cap,,0,0,0,,MY WRITING CLASS {\c&H00E5FF&\fscx108\fscy108}AND{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 2,0:03:44.97,0:03:45.11,Cap,,0,0,0,,{\c&H00E5FF&\fscx108\fscy108}IT'S{\c&HFFFFFF&\fscx100\fscy100} A GREAT IDEA
+Dialogue: 2,0:03:45.11,0:03:45.19,Cap,,0,0,0,,IT'S {\c&H00E5FF&\fscx108\fscy108}A{\c&HFFFFFF&\fscx100\fscy100} GREAT IDEA
+Dialogue: 2,0:03:45.19,0:03:45.49,Cap,,0,0,0,,IT'S A {\c&H00E5FF&\fscx108\fscy108}GREAT{\c&HFFFFFF&\fscx100\fscy100} IDEA
+Dialogue: 2,0:03:45.49,0:03:46.02,Cap,,0,0,0,,IT'S A GREAT {\c&H00E5FF&\fscx108\fscy108}IDEA{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 2,0:03:46.17,0:03:46.53,Cap,,0,0,0,,{\c&H00E5FF&\fscx108\fscy108}SO{\c&HFFFFFF&\fscx100\fscy100} I'M GONNA MAKE
+Dialogue: 2,0:03:46.53,0:03:46.63,Cap,,0,0,0,,SO {\c&H00E5FF&\fscx108\fscy108}I'M{\c&HFFFFFF&\fscx100\fscy100} GONNA MAKE
+Dialogue: 2,0:03:46.63,0:03:46.73,Cap,,0,0,0,,SO I'M {\c&H00E5FF&\fscx108\fscy108}GONNA{\c&HFFFFFF&\fscx100\fscy100} MAKE
+Dialogue: 2,0:03:46.73,0:03:46.91,Cap,,0,0,0,,SO I'M GONNA {\c&H00E5FF&\fscx108\fscy108}MAKE{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 2,0:03:46.91,0:03:47.05,Cap,,0,0,0,,{\c&H00E5FF&\fscx108\fscy108}THIS{\c&HFFFFFF&\fscx100\fscy100} HAPPEN AND YEAH,
+Dialogue: 2,0:03:47.05,0:03:47.29,Cap,,0,0,0,,THIS {\c&H00E5FF&\fscx108\fscy108}HAPPEN{\c&HFFFFFF&\fscx100\fscy100} AND YEAH,
+Dialogue: 2,0:03:47.29,0:03:47.91,Cap,,0,0,0,,THIS HAPPEN {\c&H00E5FF&\fscx108\fscy108}AND{\c&HFFFFFF&\fscx100\fscy100} YEAH,
+Dialogue: 2,0:03:47.91,0:03:48.19,Cap,,0,0,0,,THIS HAPPEN AND {\c&H00E5FF&\fscx108\fscy108}YEAH,{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 2,0:03:48.19,0:03:49.27,Cap,,0,0,0,,{\c&H00E5FF&\fscx108\fscy108}THAT'S{\c&HFFFFFF&\fscx100\fscy100} KIND OF LIKE
+Dialogue: 2,0:03:49.27,0:03:49.53,Cap,,0,0,0,,THAT'S {\c&H00E5FF&\fscx108\fscy108}KIND{\c&HFFFFFF&\fscx100\fscy100} OF LIKE
+Dialogue: 2,0:03:49.53,0:03:49.65,Cap,,0,0,0,,THAT'S KIND {\c&H00E5FF&\fscx108\fscy108}OF{\c&HFFFFFF&\fscx100\fscy100} LIKE
+Dialogue: 2,0:03:49.65,0:03:49.81,Cap,,0,0,0,,THAT'S KIND OF {\c&H00E5FF&\fscx108\fscy108}LIKE{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 2,0:03:49.81,0:03:50.35,Cap,,0,0,0,,{\c&H00E5FF&\fscx108\fscy108}MAIN{\c&HFFFFFF&\fscx100\fscy100} IDEA.
+Dialogue: 2,0:03:50.35,0:03:50.92,Cap,,0,0,0,,MAIN {\c&H00E5FF&\fscx108\fscy108}IDEA.{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 2,0:03:51.07,0:03:51.43,Cap,,0,0,0,,{\c&H00E5FF&\fscx108\fscy108}I'LL{\c&HFFFFFF&\fscx100\fscy100} SEE YOU TOMORROW
+Dialogue: 2,0:03:51.43,0:03:51.57,Cap,,0,0,0,,I'LL {\c&H00E5FF&\fscx108\fscy108}SEE{\c&HFFFFFF&\fscx100\fscy100} YOU TOMORROW
+Dialogue: 2,0:03:51.57,0:03:51.65,Cap,,0,0,0,,I'LL SEE {\c&H00E5FF&\fscx108\fscy108}YOU{\c&HFFFFFF&\fscx100\fscy100} TOMORROW
+Dialogue: 2,0:03:51.65,0:03:52.02,Cap,,0,0,0,,I'LL SEE YOU {\c&H00E5FF&\fscx108\fscy108}TOMORROW{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 5,0:00:01.65,0:00:04.25,Big,,0,0,0,,{\fad(150,250)}4 AM RANT
+Dialogue: 5,0:00:01.65,0:00:04.25,Sub,,0,0,0,,{\fad(150,250)\pos(960,650)}edited by Claude  —  with full creative freedom
+Dialogue: 1,0:00:04.25,0:00:05.25,Clock,,0,0,0,,{\c&H4444FF&}●{\c&HFFFFFF&} 4:03:57 AM
+Dialogue: 1,0:00:05.25,0:00:06.25,Clock,,0,0,0,,{\c&H4444FF&}●{\c&HFFFFFF&} 4:03:58 AM
+Dialogue: 1,0:00:06.25,0:00:07.25,Clock,,0,0,0,,{\c&H4444FF&}●{\c&HFFFFFF&} 4:03:59 AM
+Dialogue: 1,0:00:07.25,0:00:08.25,Clock,,0,0,0,,{\c&H4444FF&}●{\c&HFFFFFF&} 4:04:00 AM
+Dialogue: 1,0:00:08.25,0:00:09.25,Clock,,0,0,0,,{\c&H4444FF&}●{\c&HFFFFFF&} 4:04:01 AM
+Dialogue: 1,0:00:09.25,0:00:10.25,Clock,,0,0,0,,{\c&H4444FF&}●{\c&HFFFFFF&} 4:04:02 AM
+Dialogue: 1,0:00:10.25,0:00:11.25,Clock,,0,0,0,,{\c&H4444FF&}●{\c&HFFFFFF&} 4:04:03 AM
+Dialogue: 1,0:00:11.25,0:00:12.25,Clock,,0,0,0,,{\c&H4444FF&}●{\c&HFFFFFF&} 4:04:04 AM
+Dialogue: 1,0:00:12.25,0:00:13.25,Clock,,0,0,0,,{\c&H4444FF&}●{\c&HFFFFFF&} 4:04:05 AM
+Dialogue: 1,0:00:13.25,0:00:14.25,Clock,,0,0,0,,{\c&H4444FF&}●{\c&HFFFFFF&} 4:04:06 AM
+Dialogue: 1,0:00:14.25,0:00:15.25,Clock,,0,0,0,,{\c&H4444FF&}●{\c&HFFFFFF&} 4:04:07 AM
+Dialogue: 1,0:00:15.25,0:00:16.25,Clock,,0,0,0,,{\c&H4444FF&}●{\c&HFFFFFF&} 4:04:08 AM
+Dialogue: 1,0:00:16.25,0:00:17.25,Clock,,0,0,0,,{\c&H4444FF&}●{\c&HFFFFFF&} 4:04:09 AM
+Dialogue: 1,0:00:17.25,0:00:18.25,Clock,,0,0,0,,{\c&H4444FF&}●{\c&HFFFFFF&} 4:04:10 AM
+Dialogue: 1,0:00:18.25,0:00:19.25,Clock,,0,0,0,,{\c&H4444FF&}●{\c&HFFFFFF&} 4:04:11 AM
+Dialogue: 1,0:00:19.25,0:00:20.25,Clock,,0,0,0,,{\c&H4444FF&}●{\c&HFFFFFF&} 4:04:12 AM
+Dialogue: 1,0:00:20.25,0:00:21.25,Clock,,0,0,0,,{\c&H4444FF&}●{\c&HFFFFFF&} 4:04:13 AM
+Dialogue: 1,0:00:21.25,0:00:22.25,Clock,,0,0,0,,{\c&H4444FF&}●{\c&HFFFFFF&} 4:04:14 AM
+Dialogue: 1,0:00:22.25,0:00:23.25,Clock,,0,0,0,,{\c&H4444FF&}●{\c&HFFFFFF&} 4:04:15 AM
+Dialogue: 1,0:00:23.25,0:00:24.25,Clock,,0,0,0,,{\c&H4444FF&}●{\c&HFFFFFF&} 4:04:16 AM
+Dialogue: 1,0:00:24.25,0:00:25.25,Clock,,0,0,0,,{\c&H4444FF&}●{\c&HFFFFFF&} 4:04:17 AM
+Dialogue: 1,0:00:25.25,0:00:26.25,Clock,,0,0,0,,{\c&H4444FF&}●{\c&HFFFFFF&} 4:04:18 AM
+Dialogue: 1,0:00:26.25,0:00:27.25,Clock,,0,0,0,,{\c&H4444FF&}●{\c&HFFFFFF&} 4:04:19 AM
+Dialogue: 1,0:00:27.25,0:00:28.25,Clock,,0,0,0,,{\c&H4444FF&}●{\c&HFFFFFF&} 4:04:20 AM
+Dialogue: 1,0:00:28.25,0:00:29.25,Clock,,0,0,0,,{\c&H4444FF&}●{\c&HFFFFFF&} 4:04:21 AM
+Dialogue: 1,0:00:29.25,0:00:30.25,Clock,,0,0,0,,{\c&H4444FF&}●{\c&HFFFFFF&} 4:04:22 AM
+Dialogue: 1,0:00:30.25,0:00:31.25,Clock,,0,0,0,,{\c&H4444FF&}●{\c&HFFFFFF&} 4:04:23 AM
+Dialogue: 1,0:00:31.25,0:00:32.25,Clock,,0,0,0,,{\c&H4444FF&}●{\c&HFFFFFF&} 4:04:24 AM
+Dialogue: 1,0:00:32.25,0:00:33.25,Clock,,0,0,0,,{\c&H4444FF&}●{\c&HFFFFFF&} 4:04:25 AM
+Dialogue: 1,0:00:33.25,0:00:34.25,Clock,,0,0,0,,{\c&H4444FF&}●{\c&HFFFFFF&} 4:04:26 AM
+Dialogue: 1,0:00:34.25,0:00:34.71,Clock,,0,0,0,,{\c&H4444FF&}●{\c&HFFFFFF&} 4:04:27 AM
+Dialogue: 1,0:00:34.71,0:00:35.71,Clock,,0,0,0,,{\c&H4444FF&}●{\c&HFFFFFF&} 4:04:28 AM
+Dialogue: 1,0:00:35.71,0:00:36.71,Clock,,0,0,0,,{\c&H4444FF&}●{\c&HFFFFFF&} 4:04:29 AM
+Dialogue: 1,0:00:36.71,0:00:37.71,Clock,,0,0,0,,{\c&H4444FF&}●{\c&HFFFFFF&} 4:04:30 AM
+Dialogue: 1,0:00:37.71,0:00:38.71,Clock,,0,0,0,,{\c&H4444FF&}●{\c&HFFFFFF&} 4:04:31 AM
+Dialogue: 1,0:00:38.71,0:00:39.71,Clock,,0,0,0,,{\c&H4444FF&}●{\c&HFFFFFF&} 4:04:32 AM
+Dialogue: 1,0:00:39.71,0:00:40.71,Clock,,0,0,0,,{\c&H4444FF&}●{\c&HFFFFFF&} 4:04:33 AM
+Dialogue: 1,0:00:40.71,0:00:41.71,Clock,,0,0,0,,{\c&H4444FF&}●{\c&HFFFFFF&} 4:04:34 AM
+Dialogue: 1,0:00:41.71,0:00:42.71,Clock,,0,0,0,,{\c&H4444FF&}●{\c&HFFFFFF&} 4:04:35 AM
+Dialogue: 1,0:00:42.71,0:00:43.11,Clock,,0,0,0,,{\c&H4444FF&}●{\c&HFFFFFF&} 4:04:36 AM
+Dialogue: 1,0:00:43.11,0:00:43.79,Clock,,0,0,0,,{\c&H4444FF&}●{\c&HFFFFFF&} 4:04:37 AM
+Dialogue: 1,0:00:43.79,0:00:44.79,Clock,,0,0,0,,{\c&H4444FF&}●{\c&HFFFFFF&} 4:04:38 AM
+Dialogue: 1,0:00:44.79,0:00:45.79,Clock,,0,0,0,,{\c&H4444FF&}●{\c&HFFFFFF&} 4:04:39 AM
+Dialogue: 1,0:00:45.79,0:00:46.79,Clock,,0,0,0,,{\c&H4444FF&}●{\c&HFFFFFF&} 4:04:40 AM
+Dialogue: 1,0:00:46.79,0:00:47.79,Clock,,0,0,0,,{\c&H4444FF&}●{\c&HFFFFFF&} 4:04:41 AM
+Dialogue: 1,0:00:47.79,0:00:48.79,Clock,,0,0,0,,{\c&H4444FF&}●{\c&HFFFFFF&} 4:04:42 AM
+Dialogue: 1,0:00:48.79,0:00:49.79,Clock,,0,0,0,,{\c&H4444FF&}●{\c&HFFFFFF&} 4:04:43 AM
+Dialogue: 1,0:00:49.79,0:00:50.79,Clock,,0,0,0,,{\c&H4444FF&}●{\c&HFFFFFF&} 4:04:44 AM
+Dialogue: 1,0:00:50.79,0:00:51.79,Clock,,0,0,0,,{\c&H4444FF&}●{\c&HFFFFFF&} 4:04:45 AM
+Dialogue: 1,0:00:51.79,0:00:52.79,Clock,,0,0,0,,{\c&H4444FF&}●{\c&HFFFFFF&} 4:04:46 AM
+Dialogue: 1,0:00:52.79,0:00:53.79,Clock,,0,0,0,,{\c&H4444FF&}●{\c&HFFFFFF&} 4:04:47 AM
+Dialogue: 1,0:00:53.79,0:00:54.79,Clock,,0,0,0,,{\c&H4444FF&}●{\c&HFFFFFF&} 4:04:48 AM
+Dialogue: 1,0:00:54.79,0:00:54.91,Clock,,0,0,0,,{\c&H4444FF&}●{\c&HFFFFFF&} 4:04:49 AM
+Dialogue: 1,0:00:54.91,0:00:55.91,Clock,,0,0,0,,{\c&H4444FF&}●{\c&HFFFFFF&} 4:04:50 AM
+Dialogue: 1,0:00:55.91,0:00:56.91,Clock,,0,0,0,,{\c&H4444FF&}●{\c&HFFFFFF&} 4:04:51 AM
+Dialogue: 1,0:00:56.91,0:00:57.91,Clock,,0,0,0,,{\c&H4444FF&}●{\c&HFFFFFF&} 4:04:52 AM
+Dialogue: 1,0:00:57.91,0:00:58.91,Clock,,0,0,0,,{\c&H4444FF&}●{\c&HFFFFFF&} 4:04:53 AM
+Dialogue: 1,0:00:58.91,0:00:59.91,Clock,,0,0,0,,{\c&H4444FF&}●{\c&HFFFFFF&} 4:04:54 AM
+Dialogue: 1,0:00:59.91,0:01:00.91,Clock,,0,0,0,,{\c&H4444FF&}●{\c&HFFFFFF&} 4:04:55 AM
+Dialogue: 1,0:01:00.91,0:01:01.91,Clock,,0,0,0,,{\c&H4444FF&}●{\c&HFFFFFF&} 4:04:56 AM
+Dialogue: 1,0:01:01.91,0:01:02.91,Clock,,0,0,0,,{\c&H4444FF&}●{\c&HFFFFFF&} 4:04:57 AM
+Dialogue: 1,0:01:02.91,0:01:03.91,Clock,,0,0,0,,{\c&H4444FF&}●{\c&HFFFFFF&} 4:04:58 AM
+Dialogue: 1,0:01:03.91,0:01:04.91,Clock,,0,0,0,,{\c&H4444FF&}●{\c&HFFFFFF&} 4:04:59 AM
+Dialogue: 1,0:01:04.91,0:01:05.91,Clock,,0,0,0,,{\c&H4444FF&}●{\c&HFFFFFF&} 4:05:00 AM
+Dialogue: 1,0:01:05.91,0:01:06.91,Clock,,0,0,0,,{\c&H4444FF&}●{\c&HFFFFFF&} 4:05:01 AM
+Dialogue: 1,0:01:06.91,0:01:07.91,Clock,,0,0,0,,{\c&H4444FF&}●{\c&HFFFFFF&} 4:05:02 AM
+Dialogue: 1,0:01:07.91,0:01:08.91,Clock,,0,0,0,,{\c&H4444FF&}●{\c&HFFFFFF&} 4:05:03 AM
+Dialogue: 1,0:01:08.91,0:01:09.91,Clock,,0,0,0,,{\c&H4444FF&}●{\c&HFFFFFF&} 4:05:04 AM
+Dialogue: 1,0:01:09.91,0:01:10.91,Clock,,0,0,0,,{\c&H4444FF&}●{\c&HFFFFFF&} 4:05:05 AM
+Dialogue: 1,0:01:10.91,0:01:11.91,Clock,,0,0,0,,{\c&H4444FF&}●{\c&HFFFFFF&} 4:05:06 AM
+Dialogue: 1,0:01:11.91,0:01:12.91,Clock,,0,0,0,,{\c&H4444FF&}●{\c&HFFFFFF&} 4:05:07 AM
+Dialogue: 1,0:01:12.91,0:01:13.91,Clock,,0,0,0,,{\c&H4444FF&}●{\c&HFFFFFF&} 4:05:08 AM
+Dialogue: 1,0:01:13.91,0:01:14.91,Clock,,0,0,0,,{\c&H4444FF&}●{\c&HFFFFFF&} 4:05:09 AM
+Dialogue: 1,0:01:14.91,0:01:15.91,Clock,,0,0,0,,{\c&H4444FF&}●{\c&HFFFFFF&} 4:05:10 AM
+Dialogue: 1,0:01:15.91,0:01:16.91,Clock,,0,0,0,,{\c&H4444FF&}●{\c&HFFFFFF&} 4:05:11 AM
+Dialogue: 1,0:01:16.91,0:01:17.91,Clock,,0,0,0,,{\c&H4444FF&}●{\c&HFFFFFF&} 4:05:12 AM
+Dialogue: 1,0:01:17.91,0:01:18.91,Clock,,0,0,0,,{\c&H4444FF&}●{\c&HFFFFFF&} 4:05:13 AM
+Dialogue: 1,0:01:18.91,0:01:19.91,Clock,,0,0,0,,{\c&H4444FF&}●{\c&HFFFFFF&} 4:05:14 AM
+Dialogue: 1,0:01:19.91,0:01:20.91,Clock,,0,0,0,,{\c&H4444FF&}●{\c&HFFFFFF&} 4:05:15 AM
+Dialogue: 1,0:01:20.91,0:01:21.91,Clock,,0,0,0,,{\c&H4444FF&}●{\c&HFFFFFF&} 4:05:16 AM
+Dialogue: 1,0:01:21.91,0:01:22.91,Clock,,0,0,0,,{\c&H4444FF&}●{\c&HFFFFFF&} 4:05:17 AM
+Dialogue: 1,0:01:22.91,0:01:23.41,Clock,,0,0,0,,{\c&H4444FF&}●{\c&HFFFFFF&} 4:05:18 AM
+Dialogue: 1,0:01:23.41,0:01:24.41,Clock,,0,0,0,,{\c&H4444FF&}●{\c&HFFFFFF&} 4:05:19 AM
+Dialogue: 1,0:01:24.41,0:01:25.41,Clock,,0,0,0,,{\c&H4444FF&}●{\c&HFFFFFF&} 4:05:20 AM
+Dialogue: 1,0:01:25.41,0:01:26.41,Clock,,0,0,0,,{\c&H4444FF&}●{\c&HFFFFFF&} 4:05:21 AM
+Dialogue: 1,0:01:26.41,0:01:27.41,Clock,,0,0,0,,{\c&H4444FF&}●{\c&HFFFFFF&} 4:05:22 AM
+Dialogue: 1,0:01:27.41,0:01:28.41,Clock,,0,0,0,,{\c&H4444FF&}●{\c&HFFFFFF&} 4:05:23 AM
+Dialogue: 1,0:01:28.41,0:01:29.41,Clock,,0,0,0,,{\c&H4444FF&}●{\c&HFFFFFF&} 4:05:24 AM
+Dialogue: 1,0:01:29.41,0:01:30.41,Clock,,0,0,0,,{\c&H4444FF&}●{\c&HFFFFFF&} 4:05:25 AM
+Dialogue: 1,0:01:30.41,0:01:31.41,Clock,,0,0,0,,{\c&H4444FF&}●{\c&HFFFFFF&} 4:05:26 AM
+Dialogue: 1,0:01:31.41,0:01:32.41,Clock,,0,0,0,,{\c&H4444FF&}●{\c&HFFFFFF&} 4:05:27 AM
+Dialogue: 1,0:01:32.41,0:01:33.41,Clock,,0,0,0,,{\c&H4444FF&}●{\c&HFFFFFF&} 4:05:28 AM
+Dialogue: 1,0:01:33.41,0:01:34.41,Clock,,0,0,0,,{\c&H4444FF&}●{\c&HFFFFFF&} 4:05:29 AM
+Dialogue: 1,0:01:34.41,0:01:35.41,Clock,,0,0,0,,{\c&H4444FF&}●{\c&HFFFFFF&} 4:05:30 AM
+Dialogue: 1,0:01:35.41,0:01:36.41,Clock,,0,0,0,,{\c&H4444FF&}●{\c&HFFFFFF&} 4:05:31 AM
+Dialogue: 1,0:01:36.41,0:01:37.41,Clock,,0,0,0,,{\c&H4444FF&}●{\c&HFFFFFF&} 4:05:32 AM
+Dialogue: 1,0:01:37.41,0:01:38.41,Clock,,0,0,0,,{\c&H4444FF&}●{\c&HFFFFFF&} 4:05:33 AM
+Dialogue: 1,0:01:38.41,0:01:39.41,Clock,,0,0,0,,{\c&H4444FF&}●{\c&HFFFFFF&} 4:05:34 AM
+Dialogue: 1,0:01:39.41,0:01:40.41,Clock,,0,0,0,,{\c&H4444FF&}●{\c&HFFFFFF&} 4:05:35 AM
+Dialogue: 1,0:01:40.41,0:01:41.41,Clock,,0,0,0,,{\c&H4444FF&}●{\c&HFFFFFF&} 4:05:36 AM
+Dialogue: 1,0:01:41.41,0:01:42.41,Clock,,0,0,0,,{\c&H4444FF&}●{\c&HFFFFFF&} 4:05:37 AM
+Dialogue: 1,0:01:42.41,0:01:43.19,Clock,,0,0,0,,{\c&H4444FF&}●{\c&HFFFFFF&} 4:05:38 AM
+Dialogue: 1,0:01:43.19,0:01:43.49,Clock,,0,0,0,,{\c&H4444FF&}●{\c&HFFFFFF&} 4:05:39 AM
+Dialogue: 1,0:01:43.49,0:01:44.49,Clock,,0,0,0,,{\c&H4444FF&}●{\c&HFFFFFF&} 4:05:40 AM
+Dialogue: 1,0:01:44.49,0:01:45.49,Clock,,0,0,0,,{\c&H4444FF&}●{\c&HFFFFFF&} 4:05:41 AM
+Dialogue: 1,0:01:45.49,0:01:46.49,Clock,,0,0,0,,{\c&H4444FF&}●{\c&HFFFFFF&} 4:05:42 AM
+Dialogue: 1,0:01:46.49,0:01:47.49,Clock,,0,0,0,,{\c&H4444FF&}●{\c&HFFFFFF&} 4:05:43 AM
+Dialogue: 1,0:01:47.49,0:01:48.49,Clock,,0,0,0,,{\c&H4444FF&}●{\c&HFFFFFF&} 4:05:44 AM
+Dialogue: 1,0:01:48.49,0:01:49.49,Clock,,0,0,0,,{\c&H4444FF&}●{\c&HFFFFFF&} 4:05:45 AM
+Dialogue: 1,0:01:49.49,0:01:50.49,Clock,,0,0,0,,{\c&H4444FF&}●{\c&HFFFFFF&} 4:05:46 AM
+Dialogue: 1,0:01:50.49,0:01:51.49,Clock,,0,0,0,,{\c&H4444FF&}●{\c&HFFFFFF&} 4:05:47 AM
+Dialogue: 1,0:01:51.49,0:01:52.49,Clock,,0,0,0,,{\c&H4444FF&}●{\c&HFFFFFF&} 4:05:48 AM
+Dialogue: 1,0:01:52.49,0:01:53.49,Clock,,0,0,0,,{\c&H4444FF&}●{\c&HFFFFFF&} 4:05:49 AM
+Dialogue: 1,0:01:53.49,0:01:54.49,Clock,,0,0,0,,{\c&H4444FF&}●{\c&HFFFFFF&} 4:05:50 AM
+Dialogue: 1,0:01:54.49,0:01:55.49,Clock,,0,0,0,,{\c&H4444FF&}●{\c&HFFFFFF&} 4:05:51 AM
+Dialogue: 1,0:01:55.49,0:01:56.49,Clock,,0,0,0,,{\c&H4444FF&}●{\c&HFFFFFF&} 4:05:52 AM
+Dialogue: 1,0:01:56.49,0:01:57.49,Clock,,0,0,0,,{\c&H4444FF&}●{\c&HFFFFFF&} 4:05:53 AM
+Dialogue: 1,0:01:57.49,0:01:58.49,Clock,,0,0,0,,{\c&H4444FF&}●{\c&HFFFFFF&} 4:05:54 AM
+Dialogue: 1,0:01:58.49,0:01:59.49,Clock,,0,0,0,,{\c&H4444FF&}●{\c&HFFFFFF&} 4:05:55 AM
+Dialogue: 1,0:01:59.49,0:02:00.49,Clock,,0,0,0,,{\c&H4444FF&}●{\c&HFFFFFF&} 4:05:56 AM
+Dialogue: 1,0:02:00.49,0:02:01.49,Clock,,0,0,0,,{\c&H4444FF&}●{\c&HFFFFFF&} 4:05:57 AM
+Dialogue: 1,0:02:01.49,0:02:02.49,Clock,,0,0,0,,{\c&H4444FF&}●{\c&HFFFFFF&} 4:05:58 AM
+Dialogue: 1,0:02:02.49,0:02:03.49,Clock,,0,0,0,,{\c&H4444FF&}●{\c&HFFFFFF&} 4:05:59 AM
+Dialogue: 1,0:02:03.49,0:02:04.49,Clock,,0,0,0,,{\c&H4444FF&}●{\c&HFFFFFF&} 4:06:00 AM
+Dialogue: 1,0:02:04.49,0:02:05.49,Clock,,0,0,0,,{\c&H4444FF&}●{\c&HFFFFFF&} 4:06:01 AM
+Dialogue: 1,0:02:05.49,0:02:06.49,Clock,,0,0,0,,{\c&H4444FF&}●{\c&HFFFFFF&} 4:06:02 AM
+Dialogue: 1,0:02:06.49,0:02:07.49,Clock,,0,0,0,,{\c&H4444FF&}●{\c&HFFFFFF&} 4:06:03 AM
+Dialogue: 1,0:02:07.49,0:02:08.49,Clock,,0,0,0,,{\c&H4444FF&}●{\c&HFFFFFF&} 4:06:04 AM
+Dialogue: 1,0:02:08.49,0:02:09.49,Clock,,0,0,0,,{\c&H4444FF&}●{\c&HFFFFFF&} 4:06:05 AM
+Dialogue: 1,0:02:09.49,0:02:10.49,Clock,,0,0,0,,{\c&H4444FF&}●{\c&HFFFFFF&} 4:06:06 AM
+Dialogue: 1,0:02:10.49,0:02:11.49,Clock,,0,0,0,,{\c&H4444FF&}●{\c&HFFFFFF&} 4:06:07 AM
+Dialogue: 1,0:02:11.49,0:02:12.49,Clock,,0,0,0,,{\c&H4444FF&}●{\c&HFFFFFF&} 4:06:08 AM
+Dialogue: 1,0:02:12.49,0:02:13.49,Clock,,0,0,0,,{\c&H4444FF&}●{\c&HFFFFFF&} 4:06:09 AM
+Dialogue: 1,0:02:13.49,0:02:14.49,Clock,,0,0,0,,{\c&H4444FF&}●{\c&HFFFFFF&} 4:06:10 AM
+Dialogue: 1,0:02:14.49,0:02:15.49,Clock,,0,0,0,,{\c&H4444FF&}●{\c&HFFFFFF&} 4:06:11 AM
+Dialogue: 1,0:02:15.49,0:02:16.49,Clock,,0,0,0,,{\c&H4444FF&}●{\c&HFFFFFF&} 4:06:12 AM
+Dialogue: 1,0:02:16.49,0:02:17.49,Clock,,0,0,0,,{\c&H4444FF&}●{\c&HFFFFFF&} 4:06:13 AM
+Dialogue: 1,0:02:17.49,0:02:18.49,Clock,,0,0,0,,{\c&H4444FF&}●{\c&HFFFFFF&} 4:06:14 AM
+Dialogue: 1,0:02:18.49,0:02:19.49,Clock,,0,0,0,,{\c&H4444FF&}●{\c&HFFFFFF&} 4:06:15 AM
+Dialogue: 1,0:02:19.49,0:02:20.49,Clock,,0,0,0,,{\c&H4444FF&}●{\c&HFFFFFF&} 4:06:16 AM
+Dialogue: 1,0:02:20.49,0:02:21.49,Clock,,0,0,0,,{\c&H4444FF&}●{\c&HFFFFFF&} 4:06:17 AM
+Dialogue: 1,0:02:21.49,0:02:22.49,Clock,,0,0,0,,{\c&H4444FF&}●{\c&HFFFFFF&} 4:06:18 AM
+Dialogue: 1,0:02:22.49,0:02:23.49,Clock,,0,0,0,,{\c&H4444FF&}●{\c&HFFFFFF&} 4:06:19 AM
+Dialogue: 1,0:02:23.49,0:02:24.49,Clock,,0,0,0,,{\c&H4444FF&}●{\c&HFFFFFF&} 4:06:20 AM
+Dialogue: 1,0:02:24.49,0:02:25.49,Clock,,0,0,0,,{\c&H4444FF&}●{\c&HFFFFFF&} 4:06:21 AM
+Dialogue: 1,0:02:25.49,0:02:26.49,Clock,,0,0,0,,{\c&H4444FF&}●{\c&HFFFFFF&} 4:06:22 AM
+Dialogue: 1,0:02:26.49,0:02:27.01,Clock,,0,0,0,,{\c&H4444FF&}●{\c&HFFFFFF&} 4:06:23 AM
+Dialogue: 1,0:02:27.01,0:02:27.37,Clock,,0,0,0,,{\c&H4444FF&}●{\c&HFFFFFF&} 4:06:24 AM
+Dialogue: 1,0:02:27.37,0:02:28.37,Clock,,0,0,0,,{\c&H4444FF&}●{\c&HFFFFFF&} 4:06:25 AM
+Dialogue: 1,0:02:28.37,0:02:29.37,Clock,,0,0,0,,{\c&H4444FF&}●{\c&HFFFFFF&} 4:06:26 AM
+Dialogue: 1,0:02:29.37,0:02:30.37,Clock,,0,0,0,,{\c&H4444FF&}●{\c&HFFFFFF&} 4:06:27 AM
+Dialogue: 1,0:02:30.37,0:02:31.37,Clock,,0,0,0,,{\c&H4444FF&}●{\c&HFFFFFF&} 4:06:28 AM
+Dialogue: 1,0:02:31.37,0:02:32.37,Clock,,0,0,0,,{\c&H4444FF&}●{\c&HFFFFFF&} 4:06:29 AM
+Dialogue: 1,0:02:32.37,0:02:33.37,Clock,,0,0,0,,{\c&H4444FF&}●{\c&HFFFFFF&} 4:06:30 AM
+Dialogue: 1,0:02:33.37,0:02:34.37,Clock,,0,0,0,,{\c&H4444FF&}●{\c&HFFFFFF&} 4:06:31 AM
+Dialogue: 1,0:02:34.37,0:02:35.37,Clock,,0,0,0,,{\c&H4444FF&}●{\c&HFFFFFF&} 4:06:32 AM
+Dialogue: 1,0:02:35.37,0:02:36.37,Clock,,0,0,0,,{\c&H4444FF&}●{\c&HFFFFFF&} 4:06:33 AM
+Dialogue: 1,0:02:36.37,0:02:37.37,Clock,,0,0,0,,{\c&H4444FF&}●{\c&HFFFFFF&} 4:06:34 AM
+Dialogue: 1,0:02:37.37,0:02:37.91,Clock,,0,0,0,,{\c&H4444FF&}●{\c&HFFFFFF&} 4:06:35 AM
+Dialogue: 1,0:02:37.91,0:02:38.89,Clock,,0,0,0,,{\c&H4444FF&}●{\c&HFFFFFF&} 4:06:36 AM
+Dialogue: 1,0:02:38.89,0:02:39.09,Clock,,0,0,0,,{\c&H4444FF&}●{\c&HFFFFFF&} 4:06:37 AM
+Dialogue: 1,0:02:39.09,0:02:39.85,Clock,,0,0,0,,{\c&H4444FF&}●{\c&HFFFFFF&} 4:06:38 AM
+Dialogue: 1,0:02:39.85,0:02:40.85,Clock,,0,0,0,,{\c&H4444FF&}●{\c&HFFFFFF&} 4:06:39 AM
+Dialogue: 1,0:02:40.85,0:02:41.85,Clock,,0,0,0,,{\c&H4444FF&}●{\c&HFFFFFF&} 4:06:40 AM
+Dialogue: 1,0:02:41.85,0:02:42.85,Clock,,0,0,0,,{\c&H4444FF&}●{\c&HFFFFFF&} 4:06:41 AM
+Dialogue: 1,0:02:42.85,0:02:43.33,Clock,,0,0,0,,{\c&H4444FF&}●{\c&HFFFFFF&} 4:06:42 AM
+Dialogue: 1,0:02:43.33,0:02:44.11,Clock,,0,0,0,,{\c&H4444FF&}●{\c&HFFFFFF&} 4:06:43 AM
+Dialogue: 1,0:02:44.11,0:02:45.11,Clock,,0,0,0,,{\c&H4444FF&}●{\c&HFFFFFF&} 4:06:44 AM
+Dialogue: 1,0:02:45.11,0:02:46.11,Clock,,0,0,0,,{\c&H4444FF&}●{\c&HFFFFFF&} 4:06:45 AM
+Dialogue: 1,0:02:46.11,0:02:47.11,Clock,,0,0,0,,{\c&H4444FF&}●{\c&HFFFFFF&} 4:06:46 AM
+Dialogue: 1,0:02:47.11,0:02:48.11,Clock,,0,0,0,,{\c&H4444FF&}●{\c&HFFFFFF&} 4:06:47 AM
+Dialogue: 1,0:02:48.11,0:02:48.81,Clock,,0,0,0,,{\c&H4444FF&}●{\c&HFFFFFF&} 4:06:48 AM
+Dialogue: 1,0:02:48.81,0:02:49.51,Clock,,0,0,0,,{\c&H4444FF&}●{\c&HFFFFFF&} 4:06:49 AM
+Dialogue: 1,0:02:49.51,0:02:50.27,Clock,,0,0,0,,{\c&H4444FF&}●{\c&HFFFFFF&} 4:06:50 AM
+Dialogue: 1,0:02:50.27,0:02:50.29,Clock,,0,0,0,,{\c&H4444FF&}●{\c&HFFFFFF&} 4:06:53 AM
+Dialogue: 1,0:02:50.29,0:02:51.29,Clock,,0,0,0,,{\c&H4444FF&}●{\c&HFFFFFF&} 4:06:54 AM
+Dialogue: 1,0:02:51.29,0:02:52.29,Clock,,0,0,0,,{\c&H4444FF&}●{\c&HFFFFFF&} 4:06:55 AM
+Dialogue: 1,0:02:52.29,0:02:53.29,Clock,,0,0,0,,{\c&H4444FF&}●{\c&HFFFFFF&} 4:06:56 AM
+Dialogue: 1,0:02:53.29,0:02:54.03,Clock,,0,0,0,,{\c&H4444FF&}●{\c&HFFFFFF&} 4:06:57 AM
+Dialogue: 1,0:02:54.03,0:02:54.75,Clock,,0,0,0,,{\c&H4444FF&}●{\c&HFFFFFF&} 4:06:59 AM
+Dialogue: 1,0:02:54.75,0:02:55.75,Clock,,0,0,0,,{\c&H4444FF&}●{\c&HFFFFFF&} 4:07:00 AM
+Dialogue: 1,0:02:55.75,0:02:56.75,Clock,,0,0,0,,{\c&H4444FF&}●{\c&HFFFFFF&} 4:07:01 AM
+Dialogue: 1,0:02:56.75,0:02:57.39,Clock,,0,0,0,,{\c&H4444FF&}●{\c&HFFFFFF&} 4:07:02 AM
+Dialogue: 1,0:02:57.39,0:02:58.25,Clock,,0,0,0,,{\c&H4444FF&}●{\c&HFFFFFF&} 4:07:03 AM
+Dialogue: 1,0:02:58.25,0:02:59.25,Clock,,0,0,0,,{\c&H4444FF&}●{\c&HFFFFFF&} 4:07:04 AM
+Dialogue: 1,0:02:59.25,0:03:00.25,Clock,,0,0,0,,{\c&H4444FF&}●{\c&HFFFFFF&} 4:07:05 AM
+Dialogue: 1,0:03:00.25,0:03:01.25,Clock,,0,0,0,,{\c&H4444FF&}●{\c&HFFFFFF&} 4:07:06 AM
+Dialogue: 1,0:03:01.25,0:03:02.25,Clock,,0,0,0,,{\c&H4444FF&}●{\c&HFFFFFF&} 4:07:07 AM
+Dialogue: 1,0:03:02.25,0:03:03.25,Clock,,0,0,0,,{\c&H4444FF&}●{\c&HFFFFFF&} 4:07:08 AM
+Dialogue: 1,0:03:03.25,0:03:04.25,Clock,,0,0,0,,{\c&H4444FF&}●{\c&HFFFFFF&} 4:07:09 AM
+Dialogue: 1,0:03:04.25,0:03:05.25,Clock,,0,0,0,,{\c&H4444FF&}●{\c&HFFFFFF&} 4:07:10 AM
+Dialogue: 1,0:03:05.25,0:03:06.25,Clock,,0,0,0,,{\c&H4444FF&}●{\c&HFFFFFF&} 4:07:11 AM
+Dialogue: 1,0:03:06.25,0:03:07.25,Clock,,0,0,0,,{\c&H4444FF&}●{\c&HFFFFFF&} 4:07:12 AM
+Dialogue: 1,0:03:07.25,0:03:08.25,Clock,,0,0,0,,{\c&H4444FF&}●{\c&HFFFFFF&} 4:07:13 AM
+Dialogue: 1,0:03:08.25,0:03:09.03,Clock,,0,0,0,,{\c&H4444FF&}●{\c&HFFFFFF&} 4:07:14 AM
+Dialogue: 1,0:03:09.03,0:03:09.23,Clock,,0,0,0,,{\c&H4444FF&}●{\c&HFFFFFF&} 4:07:15 AM
+Dialogue: 1,0:03:09.23,0:03:10.23,Clock,,0,0,0,,{\c&H4444FF&}●{\c&HFFFFFF&} 4:07:16 AM
+Dialogue: 1,0:03:10.23,0:03:10.61,Clock,,0,0,0,,{\c&H4444FF&}●{\c&HFFFFFF&} 4:07:17 AM
+Dialogue: 1,0:03:10.61,0:03:11.39,Clock,,0,0,0,,{\c&H4444FF&}●{\c&HFFFFFF&} 4:07:18 AM
+Dialogue: 1,0:03:11.39,0:03:12.39,Clock,,0,0,0,,{\c&H4444FF&}●{\c&HFFFFFF&} 4:07:19 AM
+Dialogue: 1,0:03:12.39,0:03:12.97,Clock,,0,0,0,,{\c&H4444FF&}●{\c&HFFFFFF&} 4:07:20 AM
+Dialogue: 1,0:03:12.97,0:03:13.97,Clock,,0,0,0,,{\c&H4444FF&}●{\c&HFFFFFF&} 4:07:21 AM
+Dialogue: 1,0:03:13.97,0:03:14.39,Clock,,0,0,0,,{\c&H4444FF&}●{\c&HFFFFFF&} 4:07:22 AM
+Dialogue: 1,0:03:14.39,0:03:15.39,Clock,,0,0,0,,{\c&H4444FF&}●{\c&HFFFFFF&} 4:07:23 AM
+Dialogue: 1,0:03:15.39,0:03:16.39,Clock,,0,0,0,,{\c&H4444FF&}●{\c&HFFFFFF&} 4:07:24 AM
+Dialogue: 1,0:03:16.39,0:03:17.39,Clock,,0,0,0,,{\c&H4444FF&}●{\c&HFFFFFF&} 4:07:25 AM
+Dialogue: 1,0:03:17.39,0:03:18.39,Clock,,0,0,0,,{\c&H4444FF&}●{\c&HFFFFFF&} 4:07:26 AM
+Dialogue: 1,0:03:18.39,0:03:19.39,Clock,,0,0,0,,{\c&H4444FF&}●{\c&HFFFFFF&} 4:07:27 AM
+Dialogue: 1,0:03:19.39,0:03:20.39,Clock,,0,0,0,,{\c&H4444FF&}●{\c&HFFFFFF&} 4:07:28 AM
+Dialogue: 1,0:03:20.39,0:03:21.39,Clock,,0,0,0,,{\c&H4444FF&}●{\c&HFFFFFF&} 4:07:29 AM
+Dialogue: 1,0:03:21.39,0:03:22.39,Clock,,0,0,0,,{\c&H4444FF&}●{\c&HFFFFFF&} 4:07:30 AM
+Dialogue: 1,0:03:22.39,0:03:23.39,Clock,,0,0,0,,{\c&H4444FF&}●{\c&HFFFFFF&} 4:07:31 AM
+Dialogue: 1,0:03:23.39,0:03:24.39,Clock,,0,0,0,,{\c&H4444FF&}●{\c&HFFFFFF&} 4:07:32 AM
+Dialogue: 1,0:03:24.39,0:03:25.39,Clock,,0,0,0,,{\c&H4444FF&}●{\c&HFFFFFF&} 4:07:33 AM
+Dialogue: 1,0:03:25.39,0:03:26.39,Clock,,0,0,0,,{\c&H4444FF&}●{\c&HFFFFFF&} 4:07:34 AM
+Dialogue: 1,0:03:26.39,0:03:27.39,Clock,,0,0,0,,{\c&H4444FF&}●{\c&HFFFFFF&} 4:07:35 AM
+Dialogue: 1,0:03:27.39,0:03:28.39,Clock,,0,0,0,,{\c&H4444FF&}●{\c&HFFFFFF&} 4:07:36 AM
+Dialogue: 1,0:03:28.39,0:03:29.39,Clock,,0,0,0,,{\c&H4444FF&}●{\c&HFFFFFF&} 4:07:37 AM
+Dialogue: 1,0:03:29.39,0:03:30.39,Clock,,0,0,0,,{\c&H4444FF&}●{\c&HFFFFFF&} 4:07:38 AM
+Dialogue: 1,0:03:30.39,0:03:31.39,Clock,,0,0,0,,{\c&H4444FF&}●{\c&HFFFFFF&} 4:07:39 AM
+Dialogue: 1,0:03:31.39,0:03:31.89,Clock,,0,0,0,,{\c&H4444FF&}●{\c&HFFFFFF&} 4:07:40 AM
+Dialogue: 1,0:03:31.89,0:03:32.81,Clock,,0,0,0,,{\c&H4444FF&}●{\c&HFFFFFF&} 4:07:41 AM
+Dialogue: 1,0:03:32.81,0:03:33.81,Clock,,0,0,0,,{\c&H4444FF&}●{\c&HFFFFFF&} 4:07:42 AM
+Dialogue: 1,0:03:33.81,0:03:34.81,Clock,,0,0,0,,{\c&H4444FF&}●{\c&HFFFFFF&} 4:07:43 AM
+Dialogue: 1,0:03:34.81,0:03:35.81,Clock,,0,0,0,,{\c&H4444FF&}●{\c&HFFFFFF&} 4:07:44 AM
+Dialogue: 1,0:03:35.81,0:03:36.81,Clock,,0,0,0,,{\c&H4444FF&}●{\c&HFFFFFF&} 4:07:45 AM
+Dialogue: 1,0:03:36.81,0:03:37.81,Clock,,0,0,0,,{\c&H4444FF&}●{\c&HFFFFFF&} 4:07:46 AM
+Dialogue: 1,0:03:37.81,0:03:38.81,Clock,,0,0,0,,{\c&H4444FF&}●{\c&HFFFFFF&} 4:07:47 AM
+Dialogue: 1,0:03:38.81,0:03:39.81,Clock,,0,0,0,,{\c&H4444FF&}●{\c&HFFFFFF&} 4:07:48 AM
+Dialogue: 1,0:03:39.81,0:03:40.81,Clock,,0,0,0,,{\c&H4444FF&}●{\c&HFFFFFF&} 4:07:49 AM
+Dialogue: 1,0:03:40.81,0:03:41.81,Clock,,0,0,0,,{\c&H4444FF&}●{\c&HFFFFFF&} 4:07:50 AM
+Dialogue: 1,0:03:41.81,0:03:42.81,Clock,,0,0,0,,{\c&H4444FF&}●{\c&HFFFFFF&} 4:07:51 AM
+Dialogue: 1,0:03:42.81,0:03:43.81,Clock,,0,0,0,,{\c&H4444FF&}●{\c&HFFFFFF&} 4:07:52 AM
+Dialogue: 1,0:03:43.81,0:03:44.81,Clock,,0,0,0,,{\c&H4444FF&}●{\c&HFFFFFF&} 4:07:53 AM
+Dialogue: 1,0:03:44.81,0:03:45.81,Clock,,0,0,0,,{\c&H4444FF&}●{\c&HFFFFFF&} 4:07:54 AM
+Dialogue: 1,0:03:45.81,0:03:46.35,Clock,,0,0,0,,{\c&H4444FF&}●{\c&HFFFFFF&} 4:07:55 AM
+Dialogue: 1,0:03:46.35,0:03:47.35,Clock,,0,0,0,,{\c&H4444FF&}●{\c&HFFFFFF&} 4:07:56 AM
+Dialogue: 1,0:03:47.35,0:03:48.35,Clock,,0,0,0,,{\c&H4444FF&}●{\c&HFFFFFF&} 4:07:57 AM
+Dialogue: 1,0:03:48.35,0:03:49.35,Clock,,0,0,0,,{\c&H4444FF&}●{\c&HFFFFFF&} 4:07:58 AM
+Dialogue: 1,0:03:49.35,0:03:50.35,Clock,,0,0,0,,{\c&H4444FF&}●{\c&HFFFFFF&} 4:07:59 AM
+Dialogue: 1,0:03:50.35,0:03:50.95,Clock,,0,0,0,,{\c&H4444FF&}●{\c&HFFFFFF&} 4:08:00 AM
+Dialogue: 1,0:03:50.95,0:03:51.85,Clock,,0,0,0,,{\c&H4444FF&}●{\c&HFFFFFF&} 4:08:01 AM
+Dialogue: 1,0:03:51.85,0:03:52.05,Clock,,0,0,0,,{\c&H4444FF&}●{\c&HFFFFFF&} 4:08:02 AM
+Dialogue: 3,0:02:09.19,0:02:09.79,Count,,0,0,0,,{\t(0,300,\fscx125\fscy125\c&H4444FF&)\t(300,600,\fscx100\fscy100\c&HFFFFFF&)}BAD DECISIONS TONIGHT: 1
+Dialogue: 3,0:02:09.79,0:03:02.85,Count,,0,0,0,,BAD DECISIONS TONIGHT: 1
+Dialogue: 3,0:03:02.85,0:03:03.45,Count,,0,0,0,,{\t(0,300,\fscx125\fscy125\c&H4444FF&)\t(300,600,\fscx100\fscy100\c&HFFFFFF&)}BAD DECISIONS TONIGHT: 2
+Dialogue: 3,0:03:03.45,0:03:32.41,Count,,0,0,0,,BAD DECISIONS TONIGHT: 2
+Dialogue: 3,0:03:32.41,0:03:33.01,Count,,0,0,0,,{\t(0,300,\fscx125\fscy125\c&H4444FF&)\t(300,600,\fscx100\fscy100\c&HFFFFFF&)}BAD DECISIONS TONIGHT: 3
+Dialogue: 3,0:03:33.01,0:03:52.05,Count,,0,0,0,,BAD DECISIONS TONIGHT: 3
+Dialogue: 4,0:00:04.35,0:00:06.95,Chap,,0,0,0,,{\fad(200,300)\fscx90\fscy90\t(0,250,\fscx100\fscy100)}01  /  THE 4 AM SITUATION
+Dialogue: 4,0:00:28.65,0:00:31.25,Chap,,0,0,0,,{\fad(200,300)\fscx90\fscy90\t(0,250,\fscx100\fscy100)}02  /  EVERYTHING I'M DOING
+Dialogue: 4,0:01:23.31,0:01:25.91,Chap,,0,0,0,,{\fad(200,300)\fscx90\fscy90\t(0,250,\fscx100\fscy100)}03  /  CRYING FOR NO REASON
+Dialogue: 4,0:01:43.39,0:01:45.99,Chap,,0,0,0,,{\fad(200,300)\fscx90\fscy90\t(0,250,\fscx100\fscy100)}04  /  LIFE IS ACTUALLY GOOD
+Dialogue: 4,0:02:04.49,0:02:07.09,Chap,,0,0,0,,{\fad(200,300)\fscx90\fscy90\t(0,250,\fscx100\fscy100)}05  /  BAD DECISIONS
+Dialogue: 4,0:02:54.25,0:02:56.85,Chap,,0,0,0,,{\fad(200,300)\fscx90\fscy90\t(0,250,\fscx100\fscy100)}06  /  THE NO-SLEEP PLAN
+Dialogue: 4,0:03:36.11,0:03:38.71,Chap,,0,0,0,,{\fad(200,300)\fscx90\fscy90\t(0,250,\fscx100\fscy100)}07  /  THE ROBLOX AD
+Dialogue: 6,0:01:04.21,0:01:08.21,Note,,0,0,0,,{\fad(120,200)\fscx85\fscy85\t(0,180,\fscx100\fscy100)}EDITOR'S NOTE:  hi. I'm the editor.
+Dialogue: 6,0:01:09.51,0:01:13.11,Note,,0,0,0,,{\fad(120,200)\fscx85\fscy85\t(0,180,\fscx100\fscy100)}EDITOR'S NOTE:  challenge accepted.
+Dialogue: 6,0:01:17.41,0:01:21.41,Note,,0,0,0,,{\fad(120,200)\fscx85\fscy85\t(0,180,\fscx100\fscy100)}EDITOR'S NOTE:  I edited it anyway.
+Dialogue: 6,0:01:30.81,0:01:36.31,Note,,0,0,0,,{\fad(120,200)\fscx85\fscy85\t(0,180,\fscx100\fscy100)}EDITOR'S NOTE:  not weird at all. 4 AM feelings are real.\Nbe kind to yourself. drink some water.
+Dialogue: 6,0:01:56.09,0:01:59.59,Note,,0,0,0,,{\fad(120,200)\fscx85\fscy85\t(0,180,\fscx100\fscy100)}EDITOR'S NOTE:  I did not pay him to say this.
+Dialogue: 6,0:02:02.89,0:02:05.89,Note,,0,0,0,,{\fad(120,200)\fscx85\fscy85\t(0,180,\fscx100\fscy100)}EDITOR'S NOTE:  ...only top five?
+Dialogue: 6,0:02:27.17,0:02:32.17,Note,,0,0,0,,{\fad(120,200)\fscx85\fscy85\t(0,180,\fscx100\fscy100)}EDITOR'S NOTE:  t-tests & z-scores.\Nyou've got ~10 hours. you can do this.
+Dialogue: 6,0:02:39.25,0:02:43.25,Note,,0,0,0,,{\fad(120,200)\fscx85\fscy85\t(0,180,\fscx100\fscy100)}EDITOR'S NOTE:  a 10-HOUR grammar session?? respect.
+Dialogue: 6,0:03:06.05,0:03:10.05,Note,,0,0,0,,{\fad(120,200)\fscx85\fscy85\t(0,180,\fscx100\fscy100)}SLEEP SCHEDULE:  not found
+Dialogue: 6,0:03:38.11,0:03:41.11,Note,,0,0,0,,{\fad(120,200)\fscx85\fscy85\t(0,180,\fscx100\fscy100)}EDITOR'S NOTE:  I'd like to see these ads.
+Dialogue: 5,0:03:52.05,0:03:57.05,Big,,0,0,0,,{\fad(300,400)\fs92\pos(960,400)}EDITOR'S VERDICT
+Dialogue: 5,0:03:52.55,0:03:57.05,Sub,,0,0,0,,{\fad(300,400)\pos(960,560)}1. drink water     2. study the z-scores     3. ace the midterm\N4. THEN sleep
+Dialogue: 5,0:03:53.25,0:03:57.05,Sub,,0,0,0,,{\fad(300,400)\pos(960,800)\c&H3D77D9&}edited by Claude

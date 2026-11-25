@@ -1,3 +1,10 @@
 node_modules
 dist
 .DS_Store
+*.mp4
+*.mov
+*.bin
+*.wav
+*.jpg
+work/src/
+work/build/segs/
