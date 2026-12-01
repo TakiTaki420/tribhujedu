@@ -583,29 +583,70 @@ p {
 /* ==========================================================================
    MANIFESTO
    ========================================================================== */
-.manifesto {
-  padding-block: var(--s-9);
+.manifesto__pin {
+  min-height: 100dvh;
+  display: grid;
+  grid-template-rows: auto 1fr auto;
+  gap: var(--s-3);
+  padding-block: var(--s-7) var(--s-4);
 }
-.manifesto__text {
-  font-size: var(--step-3);
-  font-weight: 700;
-  line-height: 1.04;
-  letter-spacing: -0.035em;
-  max-width: 22ch;
+.manifesto__title {
+  font-size: var(--step-4);
+  max-width: 10ch;
 }
-.manifesto__text .word {
-  opacity: 0.14;
+.manifesto__tri {
+  width: 100%;
+  max-height: 52dvh;
+  align-self: center;
+  overflow: visible;
 }
-.manifesto__meta {
+.tri-side {
+  fill: none;
+  stroke: var(--emerald-glow);
+  stroke-width: 3;
+  stroke-linecap: round;
+}
+.tri-fill {
+  fill: oklch(0.84 0.115 160 / 0.07);
+}
+.manifesto__tri text {
+  fill: var(--on-deep);
+  font-family: var(--font-sans);
+  font-weight: 800;
+  font-size: 30px;
+  letter-spacing: -0.02em;
+}
+.manifesto__foot {
   display: flex;
   justify-content: space-between;
-  margin-bottom: var(--s-6);
+  align-items: baseline;
+  gap: var(--s-3);
+  border-top: 1px solid var(--line-deep);
+  padding-top: var(--s-3);
+}
+.manifesto__line {
+  font-size: var(--step-1);
   color: var(--on-deep-soft);
 }
 .manifesto__bn {
-  font-size: var(--step-2);
+  font-size: var(--step-1);
   color: var(--emerald-glow);
-  margin-top: var(--s-6);
+}
+@media (min-width: 900px) {
+  .manifesto__pin {
+    grid-template-columns: 1fr 1.1fr;
+    grid-template-rows: 1fr auto;
+    column-gap: var(--s-7);
+  }
+  .manifesto__title {
+    align-self: center;
+  }
+  .manifesto__tri {
+    max-height: 70dvh;
+  }
+  .manifesto__foot {
+    grid-column: 1 / -1;
+  }
 }
 
 /* ==========================================================================
@@ -1270,9 +1311,6 @@ p {
 @media (prefers-reduced-motion: reduce) {
   .hero__scroll i::after {
     animation: none;
-  }
-  .manifesto__text .word {
-    opacity: 1;
   }
   *,
   *::before,
