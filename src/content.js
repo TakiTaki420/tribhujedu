@@ -32,8 +32,12 @@ export const HERO = {
   image: { src: null, label: "Hero portrait", hint: "Founder teaching, or a full classroom. Vertical, 4:5." },
 };
 
-export const MANIFESTO =
-  "Tribhuj means triangle. Three sides that only stand when every one of them holds. That is how we think about IBA: math, English and analytical reasoning, trained together, by mentors who stay close enough to notice when one side starts to slip.";
+/* About: one line, a triangle that draws itself, one closing line. */
+export const ABOUT = {
+  title: "Tribhuj means triangle.",
+  sides: ["Math", "English", "Analytical"],
+  line: "Miss one side and it falls.",
+};
 
 /* Numbers. Only real figures go here. */
 export const NUMBERS = [

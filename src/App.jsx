@@ -8,7 +8,7 @@ import {
   SITE,
   LINKS,
   HERO,
-  MANIFESTO,
+  ABOUT,
   NUMBERS,
   MILESTONES,
   GALLERY,
@@ -240,19 +240,26 @@ function Hero() {
 }
 
 function Manifesto() {
+  const [m, e, an] = ABOUT.sides;
   return (
-    <section className="manifesto tone-deep" id="about" data-tone="deep">
-      <div className="wrap">
-        <div className="manifesto__meta mono">
-          <span>About Tribhuj</span>
-          <span>{SITE.year}</span>
+    <section className="manifesto tone-deep" id="about" data-tone="deep" data-about>
+      <div className="manifesto__pin wrap">
+        <h2 className="manifesto__title" data-about-title>
+          {ABOUT.title}
+        </h2>
+        <svg className="manifesto__tri" viewBox="-90 -10 580 400" role="img" aria-label={`A triangle with three sides: ${ABOUT.sides.join(", ")}`}>
+          <path className="tri-fill" d="M200 20 L380 330 L20 330 Z" data-tri-fill />
+          <path className="tri-side" d="M20 330 L200 20" pathLength="1" data-side />
+          <path className="tri-side" d="M200 20 L380 330" pathLength="1" data-side />
+          <path className="tri-side" d="M380 330 L20 330" pathLength="1" data-side />
+          <text x="96" y="168" textAnchor="end" data-side-label>{m}</text>
+          <text x="304" y="168" textAnchor="start" data-side-label>{e}</text>
+          <text x="200" y="378" textAnchor="middle" data-side-label>{an}</text>
+        </svg>
+        <div className="manifesto__foot" data-about-foot>
+          <p className="manifesto__line">{ABOUT.line}</p>
+          <span className="bn manifesto__bn" lang="bn">{SITE.bangla}</span>
         </div>
-        <p className="manifesto__text" data-manifesto>
-          {MANIFESTO}
-        </p>
-        <p className="manifesto__bn bn" data-fade lang="bn">
-          {SITE.bangla}
-        </p>
       </div>
     </section>
   );
@@ -753,14 +760,29 @@ export default function App() {
           });
         });
 
-        /* --- manifesto: words light up with scroll --- */
-        const words = new SplitText(q("[data-manifesto]"), { type: "words", wordsClass: "word" }).words;
-        gsap.to(words, {
-          opacity: 1,
-          stagger: 0.1,
-          ease: "none",
-          scrollTrigger: { trigger: "[data-manifesto]", start: "top 75%", end: "bottom 45%", scrub: true },
+        /* --- about: the triangle draws one side at a time --- */
+        const sides = q("[data-side]");
+        const labels = q("[data-side-label]");
+        gsap.set(sides, { strokeDasharray: 1, strokeDashoffset: 1 });
+        const about = gsap.timeline({
+          scrollTrigger: {
+            trigger: "[data-about]",
+            pin: ".manifesto__pin",
+            start: "top top",
+            end: "+=160%",
+            scrub: 1,
+            refreshPriority: 1,
+          },
         });
+        about.from(q("[data-about-title]"), { autoAlpha: 0, y: 40, duration: 0.6 });
+        sides.forEach((side, i) =>
+          about
+            .to(side, { strokeDashoffset: 0, duration: 1, ease: "power2.inOut" })
+            .from(labels[i], { autoAlpha: 0, y: 12, duration: 0.4 }, "-=0.35")
+        );
+        about
+          .from(q("[data-tri-fill]"), { autoAlpha: 0, duration: 0.6 })
+          .from(q("[data-about-foot]"), { autoAlpha: 0, y: 24, duration: 0.6 }, "<");
 
         ScrollTrigger.refresh();
       });
