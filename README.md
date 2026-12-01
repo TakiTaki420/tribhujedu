@@ -1,11 +1,18 @@
-# Tribhuj website
+# Tribhuj · brand site
 
-React + Vite + Tailwind. Deploys to GitHub Pages automatically on every push to `main`.
+React + Vite, GSAP (ScrollTrigger, SplitText) and Lenis smooth scroll.
+Deploys to GitHub Pages on every push to `main` (`.github/workflows/deploy.yml`).
 
-All editable content (batch info, contact links, registration form URL, founder details) is in the
-`CONFIG` object at the top of `src/App.jsx`.
+## Editing content
 
-Run locally:
+Every word and image lives in **`src/content.js`**. Anything in `[ square brackets ]` is a placeholder.
+
+**Adding photos:** put the file in `public/images/`, then set `src: "images/your-file.jpg"`
+on the matching item in `src/content.js`. While `src` is `null` the site shows a labelled placeholder.
+
+Design tokens (colours, type scale, spacing, motion curves) are at the top of `src/index.css`.
+
+## Run locally
 
     npm install
     npm run dev
