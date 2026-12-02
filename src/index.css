@@ -261,6 +261,7 @@ p {
 .nav__brand svg {
   width: 22px;
   height: 22px;
+  overflow: visible;
 }
 .nav__right {
   display: flex;
@@ -389,6 +390,33 @@ p {
       margin 350ms var(--ease-out),
       background var(--dur-mid) ease,
       opacity var(--dur-mid) ease;
+  }
+  .cursor {
+    background: transparent;
+    width: 18px;
+    height: 18px;
+    margin: -9px 0 0 -9px;
+    color: var(--emerald);
+  }
+  .cursor.is-deep {
+    color: var(--emerald-glow);
+  }
+  .cursor__tri {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    overflow: visible;
+    transition: opacity var(--dur-fast) ease;
+  }
+  .cursor__tri path {
+    fill: currentColor;
+  }
+  .cursor.is-label {
+    background: var(--emerald);
+  }
+  .cursor.is-label .cursor__tri {
+    opacity: 0;
   }
   .cursor span {
     font-family: var(--font-mono);
@@ -556,19 +584,16 @@ p {
   0% { transform: translateY(-100%); }
   60%, 100% { transform: translateY(100%); }
 }
-.hero__tri {
-  position: absolute;
-  right: -12vw;
-  top: 6vh;
-  width: 62vw;
-  max-width: 980px;
-  pointer-events: none;
-  z-index: -1;
+.hero {
+  isolation: isolate;
 }
-.hero__tri path {
-  fill: none;
-  stroke: var(--line);
-  stroke-width: 0.5;
+.hero__field {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  z-index: -1;
+  pointer-events: none;
 }
 @media (min-width: 900px) {
   .hero__grid {
@@ -1384,4 +1409,22 @@ p {
   position: absolute;
   inset: 0;
   border-radius: 0;
+}
+
+/* Click / tap bursts */
+.burst-layer {
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  z-index: var(--z-cursor);
+  overflow: clip;
+}
+.burst {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 13px;
+  height: 11px;
+  background: var(--emerald);
+  clip-path: polygon(50% 0, 100% 100%, 0 100%);
 }

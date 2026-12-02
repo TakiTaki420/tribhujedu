@@ -18,6 +18,7 @@ import {
   CHANNELS,
   NEXT,
 } from "./content.js";
+import { triClip, irisClip, coverRadius, createTriangleField, triangleBurst } from "./triangles.js";
 
 gsap.registerPlugin(ScrollTrigger, SplitText, useGSAP);
 
@@ -147,7 +148,15 @@ function Nav({ open, setOpen }) {
             lenis ? lenis.scrollTo(0, { duration: 1.6 }) : window.scrollTo(0, 0);
           }}
         >
-          <Tri filled />
+          <svg viewBox="0 0 100 90" aria-hidden="true" className="nav__logo">
+            <defs>
+              <clipPath id="nav-fill">
+                <rect x="0" y="0" width="100" height="90" data-nav-fill />
+              </clipPath>
+            </defs>
+            <path d="M50 4 L96 86 H4 Z" fill="none" stroke="currentColor" strokeWidth="8" strokeLinejoin="round" />
+            <path d="M50 4 L96 86 H4 Z" fill="currentColor" clipPath="url(#nav-fill)" />
+          </svg>
           {SITE.name}
         </a>
         <div className="nav__right">
@@ -200,9 +209,15 @@ function Nav({ open, setOpen }) {
 
 function Cursor() {
   return (
-    <div className="cursor is-hidden" data-cursor-el aria-hidden="true">
-      <span />
-    </div>
+    <>
+      <div className="cursor is-hidden" data-cursor-el aria-hidden="true">
+        <svg className="cursor__tri" viewBox="0 0 100 90" data-cursor-tri>
+          <path d="M50 4 L96 86 H4 Z" />
+        </svg>
+        <span />
+      </div>
+      <div className="burst-layer" data-burst aria-hidden="true" />
+    </>
   );
 }
 
@@ -212,9 +227,7 @@ function Cursor() {
 function Hero() {
   return (
     <section className="hero wrap" id="top">
-      <svg className="hero__tri" viewBox="0 0 100 90" aria-hidden="true" data-hero-tri>
-        <path d="M50 4 L96 86 H4 Z" vectorEffect="non-scaling-stroke" />
-      </svg>
+      <canvas className="hero__field" aria-hidden="true" data-hero-tri data-hero-field />
       <div className="hero__grid">
         <h1 className="hero__title" data-hero-title>
           <span className="line-mask">
@@ -608,6 +621,13 @@ export default function App() {
     }
   }, [menuOpen]);
 
+  /* Hero triangle field */
+  useEffect(() => {
+    const c = root.current?.querySelector("[data-hero-field]");
+    if (!c) return;
+    return createTriangleField(c, { reduced: REDUCED });
+  }, []);
+
   useEffect(() => {
     const onKey = (e) => e.key === "Escape" && setMenuOpen(false);
     window.addEventListener("keydown", onKey);
@@ -618,14 +638,26 @@ export default function App() {
     (ctx, contextSafe) => {
       const q = gsap.utils.selector(root);
 
-      /* --- menu timeline --- */
+      /* --- menu timeline: opens as a triangle growing out of the button --- */
+      const menuIris = { p: 0 };
       menuTl.current = gsap
         .timeline({ paused: true })
         .set(q("[data-menu]"), { visibility: "visible" })
         .fromTo(
-          q("[data-menu]"),
-          { clipPath: "inset(0% 0% 100% 0%)" },
-          { clipPath: "inset(0% 0% 0% 0%)", duration: 0.7, ease: "expo.inOut" }
+          menuIris,
+          { p: 0 },
+          {
+            p: 1,
+            duration: 0.9,
+            ease: "expo.inOut",
+            onUpdate: () => {
+              const m = q("[data-menu]")[0];
+              const b = q(".menu-btn__lines")[0].getBoundingClientRect();
+              const cx = b.left + b.width / 2, cy = b.top + b.height / 2;
+              const R = coverRadius(innerWidth, innerHeight, cx, cy);
+              m.style.clipPath = triClip(cx, cy, Math.max(menuIris.p * R, 0.01), 180 - menuIris.p * 180);
+            },
+          }
         )
         .fromTo(
           q(".menu__link"),
@@ -688,6 +720,7 @@ export default function App() {
         });
 
         if (!seen) {
+          const iris = { p: 0 };
           const counter = { v: 0 };
           const countEl = q(".loader__count")[0];
           intro
@@ -707,8 +740,26 @@ export default function App() {
               },
               0
             )
-            .to(q(".loader__inner, .loader__word, .loader__count"), { autoAlpha: 0, y: -24, duration: 0.4, ease: "power2.in" }, 1.45)
-            .to(q(".loader"), { yPercent: -100, duration: 1, ease: "expo.inOut" }, 1.6)
+            .to(q(".loader__word, .loader__count, .loader__inner .bn"), { autoAlpha: 0, y: -24, duration: 0.4, ease: "power2.in" }, 1.45)
+            /* the drawn triangle becomes a window: the site appears through it */
+            .to(q(".loader__tri"), { autoAlpha: 0, scale: 1.4, duration: 0.5, ease: "power2.in" }, 1.55)
+            .fromTo(
+              iris,
+              { p: 0 },
+              {
+                p: 1,
+                duration: 1.5,
+                ease: "expo.inOut",
+                onUpdate: () => {
+                  const L = q(".loader")[0];
+                  const r = L.querySelector(".loader__tri").getBoundingClientRect();
+                  const cx = innerWidth / 2, cy = r.top + r.height * 0.6;
+                  const R = coverRadius(innerWidth, innerHeight, cx, cy);
+                  L.style.clipPath = irisClip(innerWidth, innerHeight, cx, cy, 30 + iris.p * R, iris.p * -120);
+                },
+              },
+              1.55
+            )
             .set(q(".loader"), { display: "none" });
         } else {
           intro.set(q(".loader"), { display: "none" });
@@ -718,7 +769,7 @@ export default function App() {
           .from(
             heroChars,
             { yPercent: 115, duration: 1.2, stagger: 0.022, ease: "expo.out" },
-            seen ? 0.1 : 2.05
+            seen ? 0.1 : 2.2
           )
           .fromTo(
             q(".hero__image"),
@@ -728,7 +779,7 @@ export default function App() {
           )
           .from(q(".hero__image .media__inner"), { scale: 1.35, duration: 1.8, ease: "expo.out" }, "<")
           .from(q("[data-hero-foot] > *"), { autoAlpha: 0, y: 24, duration: 0.9, stagger: 0.08, ease: "expo.out" }, "<0.5")
-          .from(q("[data-hero-tri]"), { autoAlpha: 0, rotate: -12, scale: 0.9, duration: 2, ease: "expo.out" }, "<-0.6")
+          .from(q("[data-hero-tri]"), { autoAlpha: 0, duration: 1.6, ease: "power2.out" }, "<-0.6")
           .from(nav, { autoAlpha: 0, y: -12, duration: 0.8, ease: "expo.out" }, "<0.2");
 
         /* hero leaves */
@@ -743,7 +794,8 @@ export default function App() {
           scrollTrigger: { trigger: ".hero", start: "top top", end: "bottom top", scrub: true },
         });
         gsap.to(q("[data-hero-tri]"), {
-          rotate: 40,
+          yPercent: 20,
+          autoAlpha: 0.3,
           ease: "none",
           scrollTrigger: { trigger: ".hero", start: "top top", end: "bottom top", scrub: true },
         });
@@ -786,6 +838,40 @@ export default function App() {
 
         ScrollTrigger.refresh();
       });
+
+      /* --- logo fills with scroll progress --- */
+      gsap.fromTo(
+        q("[data-nav-fill]"),
+        { attr: { y: 90 } },
+        { attr: { y: 0 }, ease: "none", scrollTrigger: { start: 0, end: "max", scrub: 0.4 } }
+      );
+
+      /* --- dark sections arrive with a triangular roof that flattens --- */
+      q("[data-tone='deep']").forEach((sec) => {
+        const roof = { h: 1 };
+        const paint = () => {
+          const peak = Math.min(innerWidth * 0.22, 320) * roof.h;
+          sec.style.clipPath = roof.h <= 0.001
+            ? "none"
+            : `polygon(0px ${peak}px, 50% 0px, 100% ${peak}px, 100% 100%, 0px 100%)`;
+        };
+        paint();
+        gsap.to(roof, {
+          h: 0,
+          ease: "power2.out",
+          onUpdate: paint,
+          scrollTrigger: { trigger: sec, start: "top bottom", end: "top 25%", scrub: true, refreshPriority: 2 },
+        });
+      });
+
+      /* --- tap / click anywhere: three triangles fly out --- */
+      const burstLayer = q("[data-burst]")[0];
+      const onDown = (e) => {
+        if (e.button > 0) return;
+        const deep = nav.classList.contains("is-on-deep");
+        triangleBurst(gsap, burstLayer, e.clientX, e.clientY, deep ? "var(--emerald-glow)" : "var(--emerald)");
+      };
+      window.addEventListener("pointerdown", onDown);
 
       /* --- fades --- */
       q("[data-fade]").forEach((el) =>
@@ -941,6 +1027,9 @@ export default function App() {
       mm.add("(hover: hover) and (pointer: fine)", () => {
         const cur = q("[data-cursor-el]")[0];
         const label = cur.querySelector("span");
+        const tri = q("[data-cursor-tri]")[0];
+        let lx = 0, ly = 0, ang = 90;
+        gsap.set(tri, { transformOrigin: "50% 64%", rotation: ang });
         const cx = gsap.quickTo(cur, "x", { duration: 0.35, ease: "power3.out" });
         const cy = gsap.quickTo(cur, "y", { duration: 0.35, ease: "power3.out" });
 
@@ -951,6 +1040,15 @@ export default function App() {
         const move = (e) => {
           cx(e.clientX);
           cy(e.clientY);
+          const dx = e.clientX - lx, dy = e.clientY - ly;
+          lx = e.clientX;
+          ly = e.clientY;
+          if (dx * dx + dy * dy > 9) {
+            const target = (Math.atan2(dy, dx) * 180) / Math.PI + 90;
+            ang += ((((target - ang) % 360) + 540) % 360) - 180;
+            gsap.to(tri, { rotation: ang, duration: 0.35, ease: "power3.out", overwrite: true });
+          }
+          cur.classList.toggle("is-deep", nav.classList.contains("is-on-deep"));
           fx(e.clientX + 32);
           fy(e.clientY - 160);
           const t = e.target.closest?.("[data-cursor]");
@@ -987,6 +1085,7 @@ export default function App() {
 
       document.fonts.ready.then(build);
       window.addEventListener("load", () => ScrollTrigger.refresh(), { once: true });
+      return () => window.removeEventListener("pointerdown", onDown);
     },
     { scope: root }
   );
