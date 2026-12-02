@@ -27,11 +27,70 @@ const REDUCED =
   window.matchMedia("(prefers-reduced-motion: reduce)").matches;
 
 let lenis = null;
-const scrollToId = (id) => {
-  const el = document.getElementById(id);
-  if (!el) return;
-  if (lenis) lenis.scrollTo(el, { duration: 1.6 });
-  else el.scrollIntoView({ behavior: REDUCED ? "auto" : "smooth" });
+let closeMenu = () => {};
+let busy = false;
+
+/* Section-to-section transition: a triangle bursts out from where you
+   clicked, the section's name rises, then the triangle opens like a window
+   onto the new section. */
+const scrollToId = (id, e, label) => {
+  const el = id === "top" ? document.body : document.getElementById(id);
+  if (!el || busy) return;
+  const jump = () => {
+    closeMenu();
+    if (lenis) {
+      lenis.start();
+      lenis.scrollTo(id === "top" ? 0 : el, { immediate: true, force: true });
+    } else {
+      window.scrollTo(0, id === "top" ? 0 : el.getBoundingClientRect().top + window.scrollY);
+    }
+    ScrollTrigger.update();
+  };
+  const pt = document.querySelector("[data-pt]");
+  if (REDUCED || !pt) return jump();
+
+  busy = true;
+  const W = innerWidth, H = innerHeight;
+  const ox = e?.clientX ?? W / 2, oy = e?.clientY ?? H / 2;
+  const cx = W / 2, cy = H / 2;
+  const word = pt.querySelector("[data-pt-word]");
+  word.textContent = label || "";
+  const chars = new SplitText(word, { type: "chars" }).chars;
+  const st = { p: 0 };
+  gsap.set(pt, { display: "grid", clipPath: triClip(ox, oy, 0.01) });
+
+  gsap
+    .timeline({
+      onComplete: () => {
+        gsap.set(pt, { display: "none", clipPath: "none" });
+        busy = false;
+      },
+    })
+    /* 1. cover: a triangle grows from the click point */
+    .to(st, {
+      p: 1,
+      duration: 0.75,
+      ease: "expo.in",
+      onUpdate: () => (pt.style.clipPath = triClip(ox, oy, 1 + st.p * coverRadius(W, H, ox, oy), -60 + st.p * 60)),
+    })
+    .from(chars, { yPercent: 110, duration: 0.6, stagger: 0.025, ease: "expo.out" }, 0.45)
+    .from(pt.querySelector(".pt__mark"), { scale: 0.6, autoAlpha: 0, rotation: -120, duration: 0.7, ease: "expo.out" }, 0.4)
+    /* 2. jump while covered */
+    .add(jump, 0.8)
+    /* 3. name leaves, triangle window opens */
+    .to(chars, { yPercent: -110, duration: 0.45, stagger: 0.015, ease: "expo.in" }, 1.25)
+    .to(pt.querySelector(".pt__mark"), { scale: 1.6, autoAlpha: 0, duration: 0.45, ease: "expo.in" }, 1.25)
+    .set(pt, { clipPath: irisClip(W, H, cx, cy, 0.01) }, 1.7)
+    .to(
+      st,
+      {
+        p: 0,
+        duration: 1.1,
+        ease: "expo.inOut",
+        onUpdate: () => (pt.style.clipPath = irisClip(W, H, cx, cy, (1 - st.p) * coverRadius(W, H, cx, cy), (1 - st.p) * -120)),
+      },
+      1.7
+    );
 };
 
 const isPlaceholder = (v) => !v || String(v).trim().startsWith("[");
@@ -144,8 +203,7 @@ function Nav({ open, setOpen }) {
           className="nav__brand"
           onClick={(e) => {
             e.preventDefault();
-            setOpen(false);
-            lenis ? lenis.scrollTo(0, { duration: 1.6 }) : window.scrollTo(0, 0);
+            scrollToId("top", e, SITE.name);
           }}
         >
           <svg viewBox="0 0 100 90" aria-hidden="true" className="nav__logo">
@@ -185,8 +243,7 @@ function Nav({ open, setOpen }) {
                 tabIndex={open ? 0 : -1}
                 onClick={(e) => {
                   e.preventDefault();
-                  setOpen(false);
-                  setTimeout(() => scrollToId(m.id), 350);
+                  scrollToId(m.id, e, m.label);
                 }}
               >
                 {m.label}
@@ -243,7 +300,7 @@ function Hero() {
       </div>
       <div className="hero__foot" data-hero-foot>
         <p className="hero__sub">{HERO.sub}</p>
-        <button className="hero__scroll mono" onClick={() => scrollToId("about")}>
+        <button className="hero__scroll mono" onClick={(e) => scrollToId("about", e, "About")}>
           <i aria-hidden="true" />
           Scroll to see the year
         </button>
@@ -256,7 +313,7 @@ function Manifesto() {
   const [m, e, an] = ABOUT.sides;
   return (
     <section className="manifesto tone-deep" id="about" data-tone="deep" data-about>
-      <div data-field="deep" className="manifesto__pin wrap">
+      <div className="manifesto__pin wrap">
         <h2 className="manifesto__title" data-about-title>
           {ABOUT.title}
         </h2>
@@ -280,7 +337,7 @@ function Manifesto() {
 
 function Numbers() {
   return (
-    <section data-field="light" className="numbers wrap" aria-label="Tribhuj in numbers">
+    <section className="numbers wrap" aria-label="Tribhuj in numbers">
       <div className="numbers__grid">
         {NUMBERS.map((n) => (
           <div className="number" key={n.label} data-fade>
@@ -298,7 +355,7 @@ function Numbers() {
 function Year() {
   return (
     <section className="year tone-deep" id="year" data-tone="deep" data-year>
-      <div data-field="deep" className="year__pin">
+      <div className="year__pin">
         <div className="wrap mono" style={{ display: "flex", justifyContent: "space-between", width: "100%", color: "var(--on-deep-soft)" }}>
           <span>The year so far</span>
           <span>{MILESTONES.length} things</span>
@@ -337,7 +394,7 @@ function Gallery() {
   const cols = [[], [], []];
   GALLERY.forEach((g, i) => cols[i % 3].push(g));
   return (
-    <section data-field="light" className="gallery" id="moments" aria-label="Moments">
+    <section className="gallery" id="moments" aria-label="Moments">
       <h2 className="gallery__statement" data-drift aria-label="Moments">
         Moments, kept.
       </h2>
@@ -359,7 +416,7 @@ function Gallery() {
 function Founders() {
   const [lead, ...co] = FOUNDERS;
   return (
-    <section data-field="light" className="founders wrap" id="founders">
+    <section className="founders wrap" id="founders">
       <Head
         title="Three people. One triangle."
         aside="Tribhuj was started by one person and held up by two more. Every side matters."
@@ -409,7 +466,7 @@ function Founders() {
 function Students() {
   const names = [...ROLL_CALL, ...ROLL_CALL];
   return (
-    <section data-field="deep" className="students tone-deep" id="students" data-tone="deep">
+    <section className="students tone-deep" id="students" data-tone="deep">
       <div className="wrap">
         <Head
           title="The first ones."
@@ -448,7 +505,7 @@ function Students() {
 
 function Channels() {
   return (
-    <section data-field="light" className="channels wrap" id="follow" data-channels>
+    <section className="channels wrap" id="follow" data-channels>
       <Head
         title="Follow along."
         aside="Free lessons, live sessions and announcements go out here first."
@@ -489,7 +546,7 @@ function Channels() {
 
 function Next() {
   return (
-    <section data-field="light" className="next wrap" id="next">
+    <section className="next wrap" id="next">
       <Head
         title="What comes next."
         aside="This site is the start. These are being built now and will live here when they're ready."
@@ -515,7 +572,7 @@ function Next() {
 
 function Footer() {
   return (
-    <footer data-field="deep" className="foot tone-deep" id="contact" data-tone="deep" data-foot>
+    <footer className="foot tone-deep" id="contact" data-tone="deep" data-foot>
       <div className="wrap">
         <div className="foot__cta">
           <h2 data-split>Preparing for IBA? Talk to us.</h2>
@@ -563,7 +620,7 @@ function Footer() {
             <ul>
               {MENU.slice(0, 4).map((m) => (
                 <li key={m.id}>
-                  <a href={`#${m.id}`} onClick={(e) => { e.preventDefault(); scrollToId(m.id); }}>
+                  <a href={`#${m.id}`} onClick={(e) => { e.preventDefault(); scrollToId(m.id, e, m.label); }}>
                     {m.label}
                   </a>
                 </li>
@@ -592,6 +649,8 @@ export default function App() {
   const root = useRef(null);
   const [menuOpen, setMenuOpen] = useState(false);
   const menuTl = useRef(null);
+
+  closeMenu = () => setMenuOpen(false);
 
   /* Smooth scroll */
   useEffect(() => {
@@ -623,21 +682,9 @@ export default function App() {
 
   /* Hero triangle field */
   useEffect(() => {
-    const stops = [];
-    const hero = root.current?.querySelector("[data-hero-field]");
-    if (hero) stops.push(createTriangleField(hero, { reduced: REDUCED }));
-    /* every other section gets its own field, tinted for its background */
-    root.current?.querySelectorAll("[data-field]").forEach((sec) => {
-      const c = document.createElement("canvas");
-      c.className = "field";
-      c.setAttribute("aria-hidden", "true");
-      sec.prepend(c);
-      stops.push(createTriangleField(c, { reduced: REDUCED, tone: sec.dataset.field }));
-    });
-    return () => {
-      stops.forEach((stop) => stop());
-      root.current?.querySelectorAll("canvas.field").forEach((c) => c.remove());
-    };
+    const c = root.current?.querySelector("[data-hero-field]");
+    if (!c) return;
+    return createTriangleField(c, { reduced: REDUCED });
   }, []);
 
   useEffect(() => {
@@ -1106,6 +1153,12 @@ export default function App() {
     <div ref={root}>
       <Loader />
       <Cursor />
+      <div className="pt" data-pt aria-hidden="true">
+        <svg className="pt__mark" viewBox="0 0 100 90">
+          <path d="M50 4 L96 86 H4 Z" />
+        </svg>
+        <span className="pt__word" data-pt-word />
+      </div>
       <Nav open={menuOpen} setOpen={setMenuOpen} />
       <main>
         <Hero />

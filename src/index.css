@@ -58,6 +58,7 @@
   --z-content: 1;
   --z-nav: 50;
   --z-menu: 60;
+  --z-transition: 80;
   --z-cursor: 90;
   --z-loader: 100;
 }
@@ -587,20 +588,11 @@ p {
 .hero {
   isolation: isolate;
 }
-[data-field] {
-  position: relative;
-  isolation: isolate;
-}
-/* Triangle fields always span the full window, even inside centred .wrap boxes */
-.hero__field,
-.field {
+.hero__field {
   position: absolute;
-  top: 0;
-  bottom: 0;
-  left: 50%;
-  width: 100vw;
+  inset: 0;
+  width: 100%;
   height: 100%;
-  margin-left: -50vw;
   z-index: -1;
   pointer-events: none;
 }
@@ -1438,8 +1430,35 @@ p {
   clip-path: polygon(50% 0, 100% 100%, 0 100%);
 }
 
-.field {
-  z-index: -1;
+/* Section-to-section transition */
+.pt {
+  position: fixed;
+  inset: 0;
+  z-index: var(--z-transition);
+  display: none;
+  place-items: center;
+  align-content: center;
+  gap: var(--s-3);
+  background: var(--emerald-deeper);
+  color: var(--on-deep);
   pointer-events: none;
+}
+.pt__mark {
+  width: 56px;
+  height: 50px;
+}
+.pt__mark path {
+  fill: none;
+  stroke: var(--emerald-glow);
+  stroke-width: 5;
+  stroke-linejoin: round;
+}
+.pt__word {
   display: block;
+  overflow: clip;
+  font-size: var(--step-4);
+  font-weight: 800;
+  letter-spacing: -0.045em;
+  line-height: 1;
+  padding-bottom: 0.08em;
 }
