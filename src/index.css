@@ -58,7 +58,6 @@
   --z-content: 1;
   --z-nav: 50;
   --z-menu: 60;
-  --z-transition: 80;
   --z-cursor: 90;
   --z-loader: 100;
 }
@@ -1428,37 +1427,4 @@ p {
   height: 11px;
   background: var(--emerald);
   clip-path: polygon(50% 0, 100% 100%, 0 100%);
-}
-
-/* Section-to-section transition */
-.pt {
-  position: fixed;
-  inset: 0;
-  z-index: var(--z-transition);
-  display: none;
-  place-items: center;
-  align-content: center;
-  gap: var(--s-3);
-  background: var(--emerald-deeper);
-  color: var(--on-deep);
-  pointer-events: none;
-}
-.pt__mark {
-  width: 56px;
-  height: 50px;
-}
-.pt__mark path {
-  fill: none;
-  stroke: var(--emerald-glow);
-  stroke-width: 5;
-  stroke-linejoin: round;
-}
-.pt__word {
-  display: block;
-  overflow: clip;
-  font-size: var(--step-4);
-  font-weight: 800;
-  letter-spacing: -0.045em;
-  line-height: 1;
-  padding-bottom: 0.08em;
 }
