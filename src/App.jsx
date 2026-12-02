@@ -27,70 +27,11 @@ const REDUCED =
   window.matchMedia("(prefers-reduced-motion: reduce)").matches;
 
 let lenis = null;
-let closeMenu = () => {};
-let busy = false;
-
-/* Section-to-section transition: a triangle bursts out from where you
-   clicked, the section's name rises, then the triangle opens like a window
-   onto the new section. */
-const scrollToId = (id, e, label) => {
-  const el = id === "top" ? document.body : document.getElementById(id);
-  if (!el || busy) return;
-  const jump = () => {
-    closeMenu();
-    if (lenis) {
-      lenis.start();
-      lenis.scrollTo(id === "top" ? 0 : el, { immediate: true, force: true });
-    } else {
-      window.scrollTo(0, id === "top" ? 0 : el.getBoundingClientRect().top + window.scrollY);
-    }
-    ScrollTrigger.update();
-  };
-  const pt = document.querySelector("[data-pt]");
-  if (REDUCED || !pt) return jump();
-
-  busy = true;
-  const W = innerWidth, H = innerHeight;
-  const ox = e?.clientX ?? W / 2, oy = e?.clientY ?? H / 2;
-  const cx = W / 2, cy = H / 2;
-  const word = pt.querySelector("[data-pt-word]");
-  word.textContent = label || "";
-  const chars = new SplitText(word, { type: "chars" }).chars;
-  const st = { p: 0 };
-  gsap.set(pt, { display: "grid", clipPath: triClip(ox, oy, 0.01) });
-
-  gsap
-    .timeline({
-      onComplete: () => {
-        gsap.set(pt, { display: "none", clipPath: "none" });
-        busy = false;
-      },
-    })
-    /* 1. cover: a triangle grows from the click point */
-    .to(st, {
-      p: 1,
-      duration: 0.75,
-      ease: "expo.in",
-      onUpdate: () => (pt.style.clipPath = triClip(ox, oy, 1 + st.p * coverRadius(W, H, ox, oy), -60 + st.p * 60)),
-    })
-    .from(chars, { yPercent: 110, duration: 0.6, stagger: 0.025, ease: "expo.out" }, 0.45)
-    .from(pt.querySelector(".pt__mark"), { scale: 0.6, autoAlpha: 0, rotation: -120, duration: 0.7, ease: "expo.out" }, 0.4)
-    /* 2. jump while covered */
-    .add(jump, 0.8)
-    /* 3. name leaves, triangle window opens */
-    .to(chars, { yPercent: -110, duration: 0.45, stagger: 0.015, ease: "expo.in" }, 1.25)
-    .to(pt.querySelector(".pt__mark"), { scale: 1.6, autoAlpha: 0, duration: 0.45, ease: "expo.in" }, 1.25)
-    .set(pt, { clipPath: irisClip(W, H, cx, cy, 0.01) }, 1.7)
-    .to(
-      st,
-      {
-        p: 0,
-        duration: 1.1,
-        ease: "expo.inOut",
-        onUpdate: () => (pt.style.clipPath = irisClip(W, H, cx, cy, (1 - st.p) * coverRadius(W, H, cx, cy), (1 - st.p) * -120)),
-      },
-      1.7
-    );
+const scrollToId = (id) => {
+  const el = document.getElementById(id);
+  if (!el) return;
+  if (lenis) lenis.scrollTo(el, { duration: 1.6 });
+  else el.scrollIntoView({ behavior: REDUCED ? "auto" : "smooth" });
 };
 
 const isPlaceholder = (v) => !v || String(v).trim().startsWith("[");
@@ -203,7 +144,8 @@ function Nav({ open, setOpen }) {
           className="nav__brand"
           onClick={(e) => {
             e.preventDefault();
-            scrollToId("top", e, SITE.name);
+            setOpen(false);
+            lenis ? lenis.scrollTo(0, { duration: 1.6 }) : window.scrollTo(0, 0);
           }}
         >
           <svg viewBox="0 0 100 90" aria-hidden="true" className="nav__logo">
@@ -243,7 +185,8 @@ function Nav({ open, setOpen }) {
                 tabIndex={open ? 0 : -1}
                 onClick={(e) => {
                   e.preventDefault();
-                  scrollToId(m.id, e, m.label);
+                  setOpen(false);
+                  setTimeout(() => scrollToId(m.id), 350);
                 }}
               >
                 {m.label}
@@ -300,7 +243,7 @@ function Hero() {
       </div>
       <div className="hero__foot" data-hero-foot>
         <p className="hero__sub">{HERO.sub}</p>
-        <button className="hero__scroll mono" onClick={(e) => scrollToId("about", e, "About")}>
+        <button className="hero__scroll mono" onClick={() => scrollToId("about")}>
           <i aria-hidden="true" />
           Scroll to see the year
         </button>
@@ -620,7 +563,7 @@ function Footer() {
             <ul>
               {MENU.slice(0, 4).map((m) => (
                 <li key={m.id}>
-                  <a href={`#${m.id}`} onClick={(e) => { e.preventDefault(); scrollToId(m.id, e, m.label); }}>
+                  <a href={`#${m.id}`} onClick={(e) => { e.preventDefault(); scrollToId(m.id); }}>
                     {m.label}
                   </a>
                 </li>
@@ -649,8 +592,6 @@ export default function App() {
   const root = useRef(null);
   const [menuOpen, setMenuOpen] = useState(false);
   const menuTl = useRef(null);
-
-  closeMenu = () => setMenuOpen(false);
 
   /* Smooth scroll */
   useEffect(() => {
@@ -905,21 +846,53 @@ export default function App() {
         { attr: { y: 0 }, ease: "none", scrollTrigger: { start: 0, end: "max", scrub: 0.4 } }
       );
 
-      /* --- dark sections arrive with a triangular roof that flattens --- */
-      q("[data-tone='deep']").forEach((sec) => {
-        const roof = { h: 1 };
-        const paint = () => {
-          const peak = Math.min(innerWidth * 0.22, 320) * roof.h;
-          sec.style.clipPath = roof.h <= 0.001
-            ? "none"
-            : `polygon(0px ${peak}px, 50% 0px, 100% ${peak}px, 100% 100%, 0px 100%)`;
-        };
-        paint();
-        gsap.to(roof, {
-          h: 0,
-          ease: "power2.out",
-          onUpdate: paint,
-          scrollTrigger: { trigger: sec, start: "top bottom", end: "top 25%", scrub: true, refreshPriority: 2 },
+      /* --- section to section: the next section rises with a triangular
+             peak that flattens, while the one you are leaving sinks back
+             like a card into the dark --- */
+      const secs = q("main > section, footer.foot");
+      const paint = (el) => {
+        const roof = el._roof || 0, leave = el._leave || 0;
+        if (roof > 0.001) {
+          const peak = Math.min(innerWidth * 0.2, 280) * roof;
+          el.style.clipPath = `polygon(0px ${peak}px, 50% 0px, 100% ${peak}px, 100% 100%, 0px 100%)`;
+        } else if (leave > 0.001) {
+          el.style.clipPath = `inset(0px round ${Math.round(36 * leave)}px)`;
+        } else {
+          el.style.clipPath = "";
+        }
+        el.style.transform = leave > 0.001 ? `scale(${1 - 0.075 * leave})` : "";
+        el.style.setProperty("--dim", (leave * 0.6).toFixed(3));
+      };
+      const easeRoof = gsap.parseEase("sine.inOut");
+      secs.forEach((sec, i) => {
+        if (i === 0) return;
+        const prev = secs[i - 1];
+        sec._roof = 1;
+        paint(sec);
+        ScrollTrigger.create({
+          trigger: sec,
+          start: "top bottom",
+          end: "top top",
+          refreshPriority: -1, // measure after the pinned sections have added their scroll length
+          onUpdate: (self) => {
+            const p = self.progress;
+            sec._roof = 1 - easeRoof(Math.min(p / 0.95, 1));
+            prev._leave = p;
+            paint(sec);
+            paint(prev);
+          },
+          onLeaveBack: () => {
+            sec._roof = 1;
+            prev._leave = 0;
+            paint(sec);
+            paint(prev);
+          },
+          onLeave: () => {
+            sec._roof = 0;
+            prev._leave = 1;
+            paint(sec);
+            paint(prev);
+          },
         });
       });
 
@@ -1153,12 +1126,6 @@ export default function App() {
     <div ref={root}>
       <Loader />
       <Cursor />
-      <div className="pt" data-pt aria-hidden="true">
-        <svg className="pt__mark" viewBox="0 0 100 90">
-          <path d="M50 4 L96 86 H4 Z" />
-        </svg>
-        <span className="pt__word" data-pt-word />
-      </div>
       <Nav open={menuOpen} setOpen={setMenuOpen} />
       <main>
         <Hero />

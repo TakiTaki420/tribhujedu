@@ -58,7 +58,6 @@
   --z-content: 1;
   --z-nav: 50;
   --z-menu: 60;
-  --z-transition: 80;
   --z-cursor: 90;
   --z-loader: 100;
 }
@@ -84,7 +83,8 @@ html.lenis body {
 }
 body {
   margin: 0;
-  background: var(--paper);
+  /* the dark that sections sink back into as you scroll */
+  background: oklch(0.14 0.03 168);
   color: var(--ink);
   font-family: var(--font-sans);
   font-size: var(--step-0);
@@ -1430,35 +1430,27 @@ p {
   clip-path: polygon(50% 0, 100% 100%, 0 100%);
 }
 
-/* Section-to-section transition */
-.pt {
-  position: fixed;
+/* Section-to-section transition: every section is a full-width card */
+main > section,
+footer.foot {
+  position: relative;
+  background: var(--paper);
+  transform-origin: 50% 100%;
+}
+main > section.tone-deep,
+footer.foot {
+  background: var(--emerald-deep);
+}
+section.wrap {
+  max-width: none;
+  padding-inline: max(var(--gutter), calc((100% - 1680px) / 2 + var(--gutter)));
+}
+main > section::after {
+  content: "";
+  position: absolute;
   inset: 0;
-  z-index: var(--z-transition);
-  display: none;
-  place-items: center;
-  align-content: center;
-  gap: var(--s-3);
-  background: var(--emerald-deeper);
-  color: var(--on-deep);
+  background: oklch(0.14 0.035 168);
+  opacity: var(--dim, 0);
   pointer-events: none;
-}
-.pt__mark {
-  width: 56px;
-  height: 50px;
-}
-.pt__mark path {
-  fill: none;
-  stroke: var(--emerald-glow);
-  stroke-width: 5;
-  stroke-linejoin: round;
-}
-.pt__word {
-  display: block;
-  overflow: clip;
-  font-size: var(--step-4);
-  font-weight: 800;
-  letter-spacing: -0.045em;
-  line-height: 1;
-  padding-bottom: 0.08em;
+  z-index: 5;
 }
