@@ -846,21 +846,53 @@ export default function App() {
         { attr: { y: 0 }, ease: "none", scrollTrigger: { start: 0, end: "max", scrub: 0.4 } }
       );
 
-      /* --- dark sections arrive with a triangular roof that flattens --- */
-      q("[data-tone='deep']").forEach((sec) => {
-        const roof = { h: 1 };
-        const paint = () => {
-          const peak = Math.min(innerWidth * 0.22, 320) * roof.h;
-          sec.style.clipPath = roof.h <= 0.001
-            ? "none"
-            : `polygon(0px ${peak}px, 50% 0px, 100% ${peak}px, 100% 100%, 0px 100%)`;
-        };
-        paint();
-        gsap.to(roof, {
-          h: 0,
-          ease: "power2.out",
-          onUpdate: paint,
-          scrollTrigger: { trigger: sec, start: "top bottom", end: "top 25%", scrub: true, refreshPriority: 2 },
+      /* --- section to section: the next section rises with a triangular
+             peak that flattens, while the one you are leaving sinks back
+             like a card into the dark --- */
+      const secs = q("main > section, footer.foot");
+      const paint = (el) => {
+        const roof = el._roof || 0, leave = el._leave || 0;
+        if (roof > 0.001) {
+          const peak = Math.min(innerWidth * 0.2, 280) * roof;
+          el.style.clipPath = `polygon(0px ${peak}px, 50% 0px, 100% ${peak}px, 100% 100%, 0px 100%)`;
+        } else if (leave > 0.001) {
+          el.style.clipPath = `inset(0px round ${Math.round(36 * leave)}px)`;
+        } else {
+          el.style.clipPath = "";
+        }
+        el.style.transform = leave > 0.001 ? `scale(${1 - 0.075 * leave})` : "";
+        el.style.setProperty("--dim", (leave * 0.6).toFixed(3));
+      };
+      const easeRoof = gsap.parseEase("sine.inOut");
+      secs.forEach((sec, i) => {
+        if (i === 0) return;
+        const prev = secs[i - 1];
+        sec._roof = 1;
+        paint(sec);
+        ScrollTrigger.create({
+          trigger: sec,
+          start: "top bottom",
+          end: "top top",
+          refreshPriority: -1, // measure after the pinned sections have added their scroll length
+          onUpdate: (self) => {
+            const p = self.progress;
+            sec._roof = 1 - easeRoof(Math.min(p / 0.95, 1));
+            prev._leave = p;
+            paint(sec);
+            paint(prev);
+          },
+          onLeaveBack: () => {
+            sec._roof = 1;
+            prev._leave = 0;
+            paint(sec);
+            paint(prev);
+          },
+          onLeave: () => {
+            sec._roof = 0;
+            prev._leave = 1;
+            paint(sec);
+            paint(prev);
+          },
         });
       });
 
