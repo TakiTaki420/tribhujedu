@@ -256,7 +256,7 @@ function Manifesto() {
   const [m, e, an] = ABOUT.sides;
   return (
     <section className="manifesto tone-deep" id="about" data-tone="deep" data-about>
-      <div className="manifesto__pin wrap">
+      <div data-field="deep" className="manifesto__pin wrap">
         <h2 className="manifesto__title" data-about-title>
           {ABOUT.title}
         </h2>
@@ -280,7 +280,7 @@ function Manifesto() {
 
 function Numbers() {
   return (
-    <section className="numbers wrap" aria-label="Tribhuj in numbers">
+    <section data-field="light" className="numbers wrap" aria-label="Tribhuj in numbers">
       <div className="numbers__grid">
         {NUMBERS.map((n) => (
           <div className="number" key={n.label} data-fade>
@@ -298,7 +298,7 @@ function Numbers() {
 function Year() {
   return (
     <section className="year tone-deep" id="year" data-tone="deep" data-year>
-      <div className="year__pin">
+      <div data-field="deep" className="year__pin">
         <div className="wrap mono" style={{ display: "flex", justifyContent: "space-between", width: "100%", color: "var(--on-deep-soft)" }}>
           <span>The year so far</span>
           <span>{MILESTONES.length} things</span>
@@ -337,7 +337,7 @@ function Gallery() {
   const cols = [[], [], []];
   GALLERY.forEach((g, i) => cols[i % 3].push(g));
   return (
-    <section className="gallery" id="moments" aria-label="Moments">
+    <section data-field="light" className="gallery" id="moments" aria-label="Moments">
       <h2 className="gallery__statement" data-drift aria-label="Moments">
         Moments, kept.
       </h2>
@@ -359,7 +359,7 @@ function Gallery() {
 function Founders() {
   const [lead, ...co] = FOUNDERS;
   return (
-    <section className="founders wrap" id="founders">
+    <section data-field="light" className="founders wrap" id="founders">
       <Head
         title="Three people. One triangle."
         aside="Tribhuj was started by one person and held up by two more. Every side matters."
@@ -409,7 +409,7 @@ function Founders() {
 function Students() {
   const names = [...ROLL_CALL, ...ROLL_CALL];
   return (
-    <section className="students tone-deep" id="students" data-tone="deep">
+    <section data-field="deep" className="students tone-deep" id="students" data-tone="deep">
       <div className="wrap">
         <Head
           title="The first ones."
@@ -448,7 +448,7 @@ function Students() {
 
 function Channels() {
   return (
-    <section className="channels wrap" id="follow" data-channels>
+    <section data-field="light" className="channels wrap" id="follow" data-channels>
       <Head
         title="Follow along."
         aside="Free lessons, live sessions and announcements go out here first."
@@ -489,7 +489,7 @@ function Channels() {
 
 function Next() {
   return (
-    <section className="next wrap" id="next">
+    <section data-field="light" className="next wrap" id="next">
       <Head
         title="What comes next."
         aside="This site is the start. These are being built now and will live here when they're ready."
@@ -515,7 +515,7 @@ function Next() {
 
 function Footer() {
   return (
-    <footer className="foot tone-deep" id="contact" data-tone="deep" data-foot>
+    <footer data-field="deep" className="foot tone-deep" id="contact" data-tone="deep" data-foot>
       <div className="wrap">
         <div className="foot__cta">
           <h2 data-split>Preparing for IBA? Talk to us.</h2>
@@ -623,9 +623,21 @@ export default function App() {
 
   /* Hero triangle field */
   useEffect(() => {
-    const c = root.current?.querySelector("[data-hero-field]");
-    if (!c) return;
-    return createTriangleField(c, { reduced: REDUCED });
+    const stops = [];
+    const hero = root.current?.querySelector("[data-hero-field]");
+    if (hero) stops.push(createTriangleField(hero, { reduced: REDUCED }));
+    /* every other section gets its own field, tinted for its background */
+    root.current?.querySelectorAll("[data-field]").forEach((sec) => {
+      const c = document.createElement("canvas");
+      c.className = "field";
+      c.setAttribute("aria-hidden", "true");
+      sec.prepend(c);
+      stops.push(createTriangleField(c, { reduced: REDUCED, tone: sec.dataset.field }));
+    });
+    return () => {
+      stops.forEach((stop) => stop());
+      root.current?.querySelectorAll("canvas.field").forEach((c) => c.remove());
+    };
   }, []);
 
   useEffect(() => {
