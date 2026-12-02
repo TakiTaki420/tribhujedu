@@ -39,13 +39,10 @@ export function coverRadius(w, h, cx, cy) {
 /* --------------------------------------------------------------------------
    Hero field: a grid of small triangles that turn to face the pointer.
    -------------------------------------------------------------------------- */
-export function createTriangleField(canvas, { reduced = false, tone = "light" } = {}) {
+export function createTriangleField(canvas, { reduced = false } = {}) {
   const ctx = canvas.getContext("2d");
-  const deep = tone === "deep";
-  /* resting colour and the colour triangles light up to near the pointer */
-  const INK = deep ? [226, 240, 232] : [18, 44, 35];
-  const REST = deep ? 0.09 : 0.13;
-  const EMERALD = deep ? [132, 226, 178] : [11, 107, 75];
+  const INK = [18, 44, 35];
+  const EMERALD = [11, 107, 75];
   let w = 0, h = 0, dpr = 1, cells = [], raf = 0, visible = true, t0 = performance.now();
   const ptr = { x: -9999, y: -9999, tx: -9999, ty: -9999, active: false, last: 0 };
 
@@ -72,9 +69,7 @@ export function createTriangleField(canvas, { reduced = false, tone = "light" } 
     ctx.clearRect(0, 0, w, h);
 
     /* With no pointer (phones, idle), a slow invisible "visitor" drifts around. */
-    /* follow the real mouse only while it is over this field */
-    const inside = ptr.tx > -40 && ptr.ty > -40 && ptr.tx < w + 40 && ptr.ty < h + 40;
-    const idle = !ptr.active || !inside || time - ptr.last > 2600;
+    const idle = !ptr.active || time - ptr.last > 2600;
     if (idle) {
       const s = (time - t0) / 1000;
       ptr.tx = w * (0.62 + 0.3 * Math.sin(s * 0.33));
@@ -96,7 +91,7 @@ export function createTriangleField(canvas, { reduced = false, tone = "light" } 
       const size = 3.2 + c.k * 6.5;
       const col = c.k > 0.02
         ? `rgba(${EMERALD[0]},${EMERALD[1]},${EMERALD[2]},${0.18 + c.k * 0.75})`
-        : `rgba(${INK[0]},${INK[1]},${INK[2]},${REST})`;
+        : `rgba(${INK[0]},${INK[1]},${INK[2]},0.13)`;
       ctx.beginPath();
       for (let i = 0; i < 3; i++) {
         const a = c.a + (i * 2 * Math.PI) / 3;
