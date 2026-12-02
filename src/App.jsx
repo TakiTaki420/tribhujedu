@@ -286,7 +286,7 @@ function Year() {
   return (
     <section className="year tone-deep" id="year" data-tone="deep" data-year>
       <div className="year__pin">
-        <div className="wrap mono" style={{ display: "flex", justifyContent: "space-between", color: "var(--on-deep-soft)" }}>
+        <div className="wrap mono" style={{ display: "flex", justifyContent: "space-between", width: "100%", color: "var(--on-deep-soft)" }}>
           <span>The year so far</span>
           <span>{MILESTONES.length} things</span>
         </div>
