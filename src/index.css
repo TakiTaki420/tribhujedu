@@ -1,3 +1,10 @@
+@property --bg { syntax: "<color>"; inherits: true; initial-value: #f3f6f2; }
+@property --fg { syntax: "<color>"; inherits: true; initial-value: #10241c; }
+@property --fg-soft { syntax: "<color>"; inherits: true; initial-value: #3e554a; }
+@property --fg-faint { syntax: "<color>"; inherits: true; initial-value: #7f9088; }
+@property --rule { syntax: "<color>"; inherits: true; initial-value: rgb(16 36 28 / 0.14); }
+@property --acc { syntax: "<color>"; inherits: true; initial-value: #0b6b4b; }
+
 /* ==========================================================================
    TRIBHUJ · DESIGN TOKENS
    ========================================================================== */
@@ -17,6 +24,22 @@
   --on-deep: oklch(0.95 0.015 150);
   --on-deep-soft: oklch(0.95 0.015 150 / 0.62);
   --line-deep: oklch(0.95 0.015 150 / 0.16);
+
+  /* Theme colours. The whole page is one theme at a time and fades
+     between light and deep as each section reaches the middle. */
+  --bg: var(--paper);
+  --fg: var(--ink);
+  --fg-soft: var(--ink-soft);
+  --fg-faint: var(--ink-faint);
+  --rule: var(--line);
+  --acc: var(--emerald);
+  transition:
+    --bg 900ms var(--ease-in-out),
+    --fg 900ms var(--ease-in-out),
+    --fg-soft 900ms var(--ease-in-out),
+    --fg-faint 900ms var(--ease-in-out),
+    --rule 900ms var(--ease-in-out),
+    --acc 900ms var(--ease-in-out);
 
   /* Type */
   --font-sans: "Archivo", ui-sans-serif, system-ui, sans-serif;
@@ -62,6 +85,27 @@
   --z-loader: 100;
 }
 
+:root.theme-deep {
+  --bg: var(--emerald-deep);
+  --fg: var(--on-deep);
+  --fg-soft: var(--on-deep-soft);
+  --fg-faint: oklch(0.95 0.015 150 / 0.45);
+  --rule: var(--line-deep);
+  --acc: var(--emerald-glow);
+}
+/* Surfaces that are always dark, whatever the page theme */
+.loader,
+.menu,
+.ph,
+.media .ph__label,
+.media .ph__mark {
+  --bg: var(--emerald-deeper);
+  --fg: var(--on-deep);
+  --fg-soft: var(--on-deep-soft);
+  --rule: var(--line-deep);
+  --acc: var(--emerald-glow);
+}
+
 /* ==========================================================================
    BASE
    ========================================================================== */
@@ -83,8 +127,8 @@ html.lenis body {
 }
 body {
   margin: 0;
-  background: var(--paper);
-  color: var(--ink);
+  background: var(--bg);
+  color: var(--fg);
   font-family: var(--font-sans);
   font-size: var(--step-0);
   line-height: 1.55;
@@ -97,8 +141,8 @@ body.is-loading {
   overflow: hidden;
 }
 ::selection {
-  background: var(--emerald);
-  color: var(--paper);
+  background: var(--acc);
+  color: var(--bg);
 }
 img {
   display: block;
@@ -134,12 +178,12 @@ p {
   text-wrap: pretty;
 }
 :focus-visible {
-  outline: 2px solid var(--emerald);
+  outline: 2px solid var(--acc);
   outline-offset: 4px;
   border-radius: 2px;
 }
 .tone-deep :focus-visible {
-  outline-color: var(--emerald-glow);
+  outline-color: var(--acc);
 }
 
 .wrap {
@@ -173,8 +217,7 @@ p {
   white-space: nowrap;
 }
 .tone-deep {
-  background: var(--emerald-deep);
-  color: var(--on-deep);
+  color: var(--fg);
 }
 /* masks used by split text reveals */
 .line-mask {
@@ -192,7 +235,7 @@ p {
   inset: 0;
   z-index: var(--z-loader);
   background: var(--emerald-deeper);
-  color: var(--on-deep);
+  color: var(--fg);
   display: grid;
   place-items: center;
 }
@@ -207,7 +250,7 @@ p {
 }
 .loader__tri path {
   fill: none;
-  stroke: var(--emerald-glow);
+  stroke: var(--acc);
   stroke-width: 1.5;
 }
 .loader__count {
@@ -224,7 +267,7 @@ p {
   position: absolute;
   left: var(--gutter);
   bottom: var(--gutter);
-  color: var(--on-deep-soft);
+  color: var(--fg-soft);
 }
 
 /* ==========================================================================
@@ -238,13 +281,13 @@ p {
   justify-content: space-between;
   align-items: center;
   padding: var(--s-2) var(--gutter);
-  color: var(--ink);
+  color: var(--fg);
   transition:
     color var(--dur-mid) ease,
     transform 500ms var(--ease-out);
 }
 .nav.is-on-deep {
-  color: var(--on-deep);
+  color: var(--fg);
 }
 .nav.is-hidden {
   transform: translateY(-110%);
@@ -310,7 +353,7 @@ p {
   transform: translateY(-4.25px) rotate(-45deg);
 }
 .menu-open .nav {
-  color: var(--on-deep);
+  color: var(--fg);
   z-index: calc(var(--z-menu) + 1);
   transform: none;
 }
@@ -321,7 +364,7 @@ p {
   inset: 0;
   z-index: var(--z-menu);
   background: var(--emerald-deeper);
-  color: var(--on-deep);
+  color: var(--fg);
   clip-path: inset(0 0 100% 0);
   visibility: hidden;
   display: grid;
@@ -349,11 +392,11 @@ p {
   transition: color var(--dur-fast) ease;
 }
 .menu__link .mono {
-  color: var(--on-deep-soft);
+  color: var(--fg-soft);
 }
 @media (hover: hover) and (pointer: fine) {
   .menu__link:hover {
-    color: var(--emerald-glow);
+    color: var(--acc);
   }
 }
 .menu__foot {
@@ -361,7 +404,7 @@ p {
   flex-wrap: wrap;
   justify-content: space-between;
   gap: var(--s-2);
-  color: var(--on-deep-soft);
+  color: var(--fg-soft);
 }
 
 /* ==========================================================================
@@ -382,7 +425,7 @@ p {
     height: 10px;
     margin: -5px 0 0 -5px;
     border-radius: 50%;
-    background: var(--emerald);
+    background: var(--acc);
     pointer-events: none;
     transition:
       width 350ms var(--ease-out),
@@ -396,10 +439,10 @@ p {
     width: 18px;
     height: 18px;
     margin: -9px 0 0 -9px;
-    color: var(--emerald);
+    color: var(--acc);
   }
   .cursor.is-deep {
-    color: var(--emerald-glow);
+    color: var(--acc);
   }
   .cursor__tri {
     position: absolute;
@@ -413,7 +456,7 @@ p {
     fill: currentColor;
   }
   .cursor.is-label {
-    background: var(--emerald);
+    background: var(--acc);
   }
   .cursor.is-label .cursor__tri {
     opacity: 0;
@@ -423,7 +466,7 @@ p {
     font-size: 11px;
     letter-spacing: 0.06em;
     text-transform: uppercase;
-    color: var(--paper);
+    color: var(--bg);
     opacity: 0;
     transition: opacity var(--dur-fast) ease;
   }
@@ -450,7 +493,7 @@ p {
   background:
     radial-gradient(120% 80% at 20% 0%, oklch(0.4 0.09 160) 0%, transparent 60%),
     linear-gradient(160deg, oklch(0.32 0.07 163), oklch(0.22 0.045 168));
-  color: var(--on-deep);
+  color: var(--fg);
   isolation: isolate;
 }
 .ph::before {
@@ -465,7 +508,7 @@ p {
   z-index: -1;
 }
 .ph__label {
-  color: var(--on-deep);
+  color: var(--fg);
   z-index: 2;
   position: absolute;
   left: var(--s-2);
@@ -489,7 +532,7 @@ p {
   width: 18px;
   height: 18px;
   opacity: 0.55;
-  color: var(--on-deep);
+  color: var(--fg);
   z-index: 2;
 }
 .media {
@@ -533,7 +576,7 @@ p {
   font-weight: 800;
 }
 .hero__title .muted {
-  color: var(--emerald);
+  color: var(--acc);
 }
 .hero__image {
   aspect-ratio: 4 / 5;
@@ -549,27 +592,27 @@ p {
   display: grid;
   gap: var(--s-3);
   padding-top: var(--s-5);
-  border-top: 1px solid var(--line);
+  border-top: 1px solid var(--rule);
   margin-top: var(--s-5);
 }
 .hero__sub {
   max-width: 44ch;
   font-size: var(--step-1);
   line-height: 1.35;
-  color: var(--ink-soft);
+  color: var(--fg-soft);
   letter-spacing: -0.01em;
 }
 .hero__scroll {
   display: flex;
   align-items: center;
   gap: var(--s-2);
-  color: var(--ink-faint);
+  color: var(--fg-faint);
 }
 .hero__scroll i {
   display: block;
   width: 1px;
   height: 36px;
-  background: var(--line);
+  background: var(--rule);
   position: relative;
   overflow: clip;
 }
@@ -577,7 +620,7 @@ p {
   content: "";
   position: absolute;
   inset: 0;
-  background: var(--emerald);
+  background: var(--acc);
   animation: scrollhint 2.2s var(--ease-in-out) infinite;
 }
 @keyframes scrollhint {
@@ -627,7 +670,7 @@ p {
 }
 .tri-side {
   fill: none;
-  stroke: var(--emerald-glow);
+  stroke: var(--acc);
   stroke-width: 3;
   stroke-linecap: round;
 }
@@ -635,7 +678,7 @@ p {
   fill: oklch(0.84 0.115 160 / 0.07);
 }
 .manifesto__tri text {
-  fill: var(--on-deep);
+  fill: var(--fg);
   font-family: var(--font-sans);
   font-weight: 800;
   font-size: 30px;
@@ -646,16 +689,16 @@ p {
   justify-content: space-between;
   align-items: baseline;
   gap: var(--s-3);
-  border-top: 1px solid var(--line-deep);
+  border-top: 1px solid var(--rule);
   padding-top: var(--s-3);
 }
 .manifesto__line {
   font-size: var(--step-1);
-  color: var(--on-deep-soft);
+  color: var(--fg-soft);
 }
 .manifesto__bn {
   font-size: var(--step-1);
-  color: var(--emerald-glow);
+  color: var(--acc);
 }
 @media (min-width: 900px) {
   .manifesto__pin {
@@ -683,18 +726,18 @@ p {
 .numbers__grid {
   display: grid;
   grid-template-columns: repeat(2, 1fr);
-  border-top: 1px solid var(--line);
+  border-top: 1px solid var(--rule);
 }
 .number {
   padding: var(--s-4) var(--s-2) var(--s-4) 0;
-  border-bottom: 1px solid var(--line);
+  border-bottom: 1px solid var(--rule);
   display: grid;
   gap: var(--s-1);
   align-content: space-between;
   min-height: 12rem;
 }
 .number:nth-child(odd) {
-  border-right: 1px solid var(--line);
+  border-right: 1px solid var(--rule);
 }
 .number:nth-child(even) {
   padding-left: var(--s-2);
@@ -707,7 +750,7 @@ p {
   font-variant-numeric: tabular-nums;
 }
 .number__label {
-  color: var(--ink-soft);
+  color: var(--fg-soft);
   max-width: 22ch;
   font-size: var(--step--1);
 }
@@ -716,7 +759,7 @@ p {
     grid-template-columns: repeat(4, 1fr);
   }
   .number {
-    border-right: 1px solid var(--line);
+    border-right: 1px solid var(--rule);
     padding-left: var(--s-3) !important;
     min-height: 18rem;
   }
@@ -744,10 +787,10 @@ p {
 }
 .head__aside {
   max-width: 38ch;
-  color: var(--ink-soft);
+  color: var(--fg-soft);
 }
 .tone-deep .head__aside {
-  color: var(--on-deep-soft);
+  color: var(--fg-soft);
 }
 @media (min-width: 900px) {
   .head {
@@ -788,7 +831,7 @@ p {
   font-size: var(--step-4);
 }
 .year__intro p {
-  color: var(--on-deep-soft);
+  color: var(--fg-soft);
   max-width: 34ch;
 }
 .ms {
@@ -807,7 +850,7 @@ p {
   display: flex;
   justify-content: space-between;
   gap: var(--s-2);
-  color: var(--on-deep-soft);
+  color: var(--fg-soft);
   margin-bottom: var(--s-1);
 }
 .ms__title {
@@ -816,19 +859,19 @@ p {
   margin-bottom: var(--s-1);
 }
 .ms__body {
-  color: var(--on-deep-soft);
+  color: var(--fg-soft);
   max-width: 36ch;
 }
 .year__bar {
   margin: var(--s-4) var(--gutter) 0;
   height: 1px;
-  background: var(--line-deep);
+  background: var(--rule);
   position: relative;
 }
 .year__bar span {
   position: absolute;
   inset: 0;
-  background: var(--emerald-glow);
+  background: var(--acc);
   transform-origin: left;
   transform: scaleX(0);
 }
@@ -978,10 +1021,10 @@ p {
   line-height: 1.35;
   letter-spacing: -0.01em;
   max-width: 30ch;
-  color: var(--ink-soft);
+  color: var(--fg-soft);
 }
 .lead__role {
-  color: var(--emerald);
+  color: var(--acc);
   margin-bottom: var(--s-3);
   display: block;
 }
@@ -990,7 +1033,7 @@ p {
   gap: var(--s-5);
   margin-top: var(--s-5);
   padding-top: var(--s-3);
-  border-top: 1px solid var(--line);
+  border-top: 1px solid var(--rule);
 }
 .lead__ranks b {
   display: block;
@@ -999,7 +1042,7 @@ p {
   line-height: 1;
 }
 .lead__ranks span {
-  color: var(--ink-faint);
+  color: var(--fg-faint);
 }
 .co {
   display: grid;
@@ -1019,7 +1062,7 @@ p {
   margin: var(--s-1) 0 var(--s-2);
 }
 .co__line {
-  color: var(--ink-soft);
+  color: var(--fg-soft);
   font-size: var(--step--1);
 }
 @media (min-width: 900px) {
@@ -1058,7 +1101,7 @@ p {
   display: grid;
   gap: var(--s-3);
   padding-top: var(--s-3);
-  border-top: 1px solid var(--line-deep);
+  border-top: 1px solid var(--rule);
 }
 .quote__text {
   font-size: var(--step-1);
@@ -1082,7 +1125,7 @@ p {
 }
 .quote__who small {
   display: block;
-  color: var(--on-deep-soft);
+  color: var(--fg-soft);
 }
 @media (min-width: 900px) {
   .quotes {
@@ -1094,7 +1137,7 @@ p {
 }
 .roll {
   margin-top: var(--s-9);
-  border-block: 1px solid var(--line-deep);
+  border-block: 1px solid var(--rule);
   padding-block: var(--s-3);
   overflow: clip;
   white-space: nowrap;
@@ -1116,7 +1159,7 @@ p {
 .roll__track svg {
   width: 0.5em;
   height: 0.5em;
-  color: var(--emerald-glow);
+  color: var(--acc);
 }
 
 /* ==========================================================================
@@ -1132,12 +1175,12 @@ p {
   align-items: center;
   gap: var(--s-2);
   padding-block: var(--s-3);
-  border-bottom: 1px solid var(--line);
+  border-bottom: 1px solid var(--rule);
   min-height: 44px;
   position: relative;
 }
 .channels__list {
-  border-top: 1px solid var(--line);
+  border-top: 1px solid var(--rule);
 }
 .channel__name {
   font-size: var(--step-4);
@@ -1149,7 +1192,7 @@ p {
     color var(--dur-mid) ease;
 }
 .channel__meta {
-  color: var(--ink-faint);
+  color: var(--fg-faint);
   text-align: right;
 }
 .channel__arrow {
@@ -1167,7 +1210,7 @@ p {
 @media (hover: hover) and (pointer: fine) {
   .channel:hover .channel__name {
     transform: translateX(0.12em);
-    color: var(--emerald);
+    color: var(--acc);
   }
   .channel:hover .channel__arrow {
     opacity: 1;
@@ -1214,19 +1257,19 @@ p {
 }
 .next__list {
   display: grid;
-  border-top: 1px solid var(--line);
+  border-top: 1px solid var(--rule);
 }
 .next__item {
   display: grid;
   gap: var(--s-2);
   padding-block: var(--s-4);
-  border-bottom: 1px solid var(--line);
+  border-bottom: 1px solid var(--rule);
 }
 .next__title {
   font-size: var(--step-2);
 }
 .next__body {
-  color: var(--ink-soft);
+  color: var(--fg-soft);
   max-width: 44ch;
 }
 .status {
@@ -1235,9 +1278,9 @@ p {
   align-items: center;
   gap: 0.5rem;
   padding: 0.4rem 0.75rem;
-  border: 1px solid var(--line);
+  border: 1px solid var(--rule);
   border-radius: 999px;
-  color: var(--emerald);
+  color: var(--acc);
 }
 .status::before {
   content: "";
@@ -1282,7 +1325,7 @@ p {
   min-height: 56px;
   padding: 0 1.5rem;
   border-radius: 999px;
-  background: var(--emerald-glow);
+  background: var(--acc);
   color: var(--emerald-deeper);
   font-weight: 700;
   letter-spacing: -0.01em;
@@ -1297,7 +1340,7 @@ p {
 }
 @media (hover: hover) and (pointer: fine) {
   .btn:hover {
-    background: var(--on-deep);
+    background: var(--fg);
   }
   .btn:hover svg {
     transform: translateX(3px);
@@ -1308,12 +1351,12 @@ p {
 }
 .btn--ghost {
   background: transparent;
-  color: var(--on-deep);
-  box-shadow: inset 0 0 0 1px var(--line-deep);
+  color: var(--fg);
+  box-shadow: inset 0 0 0 1px var(--rule);
 }
 @media (hover: hover) and (pointer: fine) {
   .btn--ghost:hover {
-    background: var(--line-deep);
+    background: var(--rule);
   }
 }
 .foot__btns {
@@ -1326,7 +1369,7 @@ p {
   grid-template-columns: repeat(2, 1fr);
   gap: var(--s-4);
   padding-block: var(--s-5);
-  border-top: 1px solid var(--line-deep);
+  border-top: 1px solid var(--rule);
 }
 .foot__cols h3 {
   font-family: var(--font-mono);
@@ -1334,7 +1377,7 @@ p {
   letter-spacing: 0.04em;
   text-transform: uppercase;
   font-weight: 500;
-  color: var(--on-deep-soft);
+  color: var(--fg-soft);
   margin-bottom: var(--s-2);
 }
 .foot__cols ul {
@@ -1351,7 +1394,7 @@ p {
 }
 @media (hover: hover) and (pointer: fine) {
   .foot__cols a:hover {
-    color: var(--emerald-glow);
+    color: var(--acc);
   }
 }
 @media (min-width: 900px) {
@@ -1369,7 +1412,7 @@ p {
   white-space: nowrap;
   margin-inline: -0.03em;
   padding-top: 0.04em;
-  color: var(--emerald-glow);
+  color: var(--acc);
   display: flex;
 }
 .foot__word span {
@@ -1381,7 +1424,7 @@ p {
   justify-content: space-between;
   gap: var(--s-2);
   padding-block: var(--s-3);
-  color: var(--on-deep-soft);
+  color: var(--fg-soft);
 }
 
 /* ==========================================================================
@@ -1425,6 +1468,6 @@ p {
   left: 0;
   width: 13px;
   height: 11px;
-  background: var(--emerald);
+  background: var(--acc);
   clip-path: polygon(50% 0, 100% 100%, 0 100%);
 }

@@ -299,7 +299,7 @@ function Year() {
   return (
     <section className="year tone-deep" id="year" data-tone="deep" data-year>
       <div className="year__pin">
-        <div className="wrap mono" style={{ display: "flex", justifyContent: "space-between", width: "100%", color: "var(--on-deep-soft)" }}>
+        <div className="wrap mono" style={{ display: "flex", justifyContent: "space-between", width: "100%", color: "var(--fg-soft)" }}>
           <span>The year so far</span>
           <span>{MILESTONES.length} things</span>
         </div>
@@ -393,7 +393,7 @@ function Founders() {
           <article className="co__item" key={i}>
             <Media image={f.image} className="co__media" />
             <div data-fade>
-              <span className="mono" style={{ color: "var(--emerald)" }}>
+              <span className="mono" style={{ color: "var(--acc)" }}>
                 {f.role}
               </span>
               <h3 className="co__name">{f.name}</h3>
@@ -537,7 +537,7 @@ function Footer() {
               <br />
               Beside Ananda Cinema Hall
             </p>
-            <a href={LINKS.maps} target="_blank" rel="noreferrer" style={{ color: "var(--emerald-glow)" }}>
+            <a href={LINKS.maps} target="_blank" rel="noreferrer" style={{ color: "var(--acc)" }}>
               Open in Google Maps
             </a>
           </div>
@@ -674,6 +674,22 @@ export default function App() {
         end: "max",
         onUpdate: (self) => nav.classList.toggle("is-hidden", self.direction === 1 && !document.documentElement.classList.contains("menu-open")),
       });
+      /* --- colour morph: as each section reaches the middle of the screen,
+             the whole page fades to that section's colours --- */
+      const html = document.documentElement;
+      const setTheme = (deep) => html.classList.toggle("theme-deep", deep);
+      q("main > section, footer.foot").forEach((sec) => {
+        const deep = sec.dataset.tone === "deep";
+        ScrollTrigger.create({
+          trigger: sec,
+          start: "top 55%",
+          end: "bottom 55%",
+          refreshPriority: -1,
+          onEnter: () => setTheme(deep),
+          onEnterBack: () => setTheme(deep),
+        });
+      });
+
       q("[data-tone='deep']").forEach((sec) =>
         ScrollTrigger.create({
           trigger: sec,
@@ -869,7 +885,7 @@ export default function App() {
       const onDown = (e) => {
         if (e.button > 0) return;
         const deep = nav.classList.contains("is-on-deep");
-        triangleBurst(gsap, burstLayer, e.clientX, e.clientY, deep ? "var(--emerald-glow)" : "var(--emerald)");
+        triangleBurst(gsap, burstLayer, e.clientX, e.clientY, "var(--acc)");
       };
       window.addEventListener("pointerdown", onDown);
 
