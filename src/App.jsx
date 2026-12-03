@@ -299,7 +299,7 @@ function Year() {
   return (
     <section className="year tone-deep" id="year" data-tone="deep" data-year>
       <div className="year__pin">
-        <div className="wrap mono" style={{ display: "flex", justifyContent: "space-between", width: "100%", color: "var(--on-deep-soft)" }}>
+        <div className="wrap mono" style={{ display: "flex", justifyContent: "space-between", width: "100%", color: "var(--fg-soft)" }}>
           <span>The year so far</span>
           <span>{MILESTONES.length} things</span>
         </div>
@@ -393,7 +393,7 @@ function Founders() {
           <article className="co__item" key={i}>
             <Media image={f.image} className="co__media" />
             <div data-fade>
-              <span className="mono" style={{ color: "var(--emerald)" }}>
+              <span className="mono" style={{ color: "var(--acc)" }}>
                 {f.role}
               </span>
               <h3 className="co__name">{f.name}</h3>
@@ -537,7 +537,7 @@ function Footer() {
               <br />
               Beside Ananda Cinema Hall
             </p>
-            <a href={LINKS.maps} target="_blank" rel="noreferrer" style={{ color: "var(--emerald-glow)" }}>
+            <a href={LINKS.maps} target="_blank" rel="noreferrer" style={{ color: "var(--acc)" }}>
               Open in Google Maps
             </a>
           </div>
@@ -674,6 +674,22 @@ export default function App() {
         end: "max",
         onUpdate: (self) => nav.classList.toggle("is-hidden", self.direction === 1 && !document.documentElement.classList.contains("menu-open")),
       });
+      /* --- colour morph: as each section reaches the middle of the screen,
+             the whole page fades to that section's colours --- */
+      const html = document.documentElement;
+      const setTheme = (deep) => html.classList.toggle("theme-deep", deep);
+      q("main > section, footer.foot").forEach((sec) => {
+        const deep = sec.dataset.tone === "deep";
+        ScrollTrigger.create({
+          trigger: sec,
+          start: "top 55%",
+          end: "bottom 55%",
+          refreshPriority: -1,
+          onEnter: () => setTheme(deep),
+          onEnterBack: () => setTheme(deep),
+        });
+      });
+
       q("[data-tone='deep']").forEach((sec) =>
         ScrollTrigger.create({
           trigger: sec,
@@ -846,53 +862,21 @@ export default function App() {
         { attr: { y: 0 }, ease: "none", scrollTrigger: { start: 0, end: "max", scrub: 0.4 } }
       );
 
-      /* --- section to section: the next section rises with a triangular
-             peak that flattens, while the one you are leaving sinks back
-             like a card into the dark --- */
-      const secs = q("main > section, footer.foot");
-      const paint = (el) => {
-        const roof = el._roof || 0, leave = el._leave || 0;
-        if (roof > 0.001) {
-          const peak = Math.min(innerWidth * 0.2, 280) * roof;
-          el.style.clipPath = `polygon(0px ${peak}px, 50% 0px, 100% ${peak}px, 100% 100%, 0px 100%)`;
-        } else if (leave > 0.001) {
-          el.style.clipPath = `inset(0px round ${Math.round(36 * leave)}px)`;
-        } else {
-          el.style.clipPath = "";
-        }
-        el.style.transform = leave > 0.001 ? `scale(${1 - 0.075 * leave})` : "";
-        el.style.setProperty("--dim", (leave * 0.6).toFixed(3));
-      };
-      const easeRoof = gsap.parseEase("sine.inOut");
-      secs.forEach((sec, i) => {
-        if (i === 0) return;
-        const prev = secs[i - 1];
-        sec._roof = 1;
-        paint(sec);
-        ScrollTrigger.create({
-          trigger: sec,
-          start: "top bottom",
-          end: "top top",
-          refreshPriority: -1, // measure after the pinned sections have added their scroll length
-          onUpdate: (self) => {
-            const p = self.progress;
-            sec._roof = 1 - easeRoof(Math.min(p / 0.95, 1));
-            prev._leave = p;
-            paint(sec);
-            paint(prev);
-          },
-          onLeaveBack: () => {
-            sec._roof = 1;
-            prev._leave = 0;
-            paint(sec);
-            paint(prev);
-          },
-          onLeave: () => {
-            sec._roof = 0;
-            prev._leave = 1;
-            paint(sec);
-            paint(prev);
-          },
+      /* --- dark sections arrive with a triangular roof that flattens --- */
+      q("[data-tone='deep']").forEach((sec) => {
+        const roof = { h: 1 };
+        const paint = () => {
+          const peak = Math.min(innerWidth * 0.22, 320) * roof.h;
+          sec.style.clipPath = roof.h <= 0.001
+            ? "none"
+            : `polygon(0px ${peak}px, 50% 0px, 100% ${peak}px, 100% 100%, 0px 100%)`;
+        };
+        paint();
+        gsap.to(roof, {
+          h: 0,
+          ease: "power2.out",
+          onUpdate: paint,
+          scrollTrigger: { trigger: sec, start: "top bottom", end: "top 25%", scrub: true, refreshPriority: 2 },
         });
       });
 
@@ -901,7 +885,7 @@ export default function App() {
       const onDown = (e) => {
         if (e.button > 0) return;
         const deep = nav.classList.contains("is-on-deep");
-        triangleBurst(gsap, burstLayer, e.clientX, e.clientY, deep ? "var(--emerald-glow)" : "var(--emerald)");
+        triangleBurst(gsap, burstLayer, e.clientX, e.clientY, "var(--acc)");
       };
       window.addEventListener("pointerdown", onDown);
 
