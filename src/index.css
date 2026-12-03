@@ -83,8 +83,7 @@ html.lenis body {
 }
 body {
   margin: 0;
-  /* the dark that sections sink back into as you scroll */
-  background: oklch(0.14 0.03 168);
+  background: var(--paper);
   color: var(--ink);
   font-family: var(--font-sans);
   font-size: var(--step-0);
@@ -1428,29 +1427,4 @@ p {
   height: 11px;
   background: var(--emerald);
   clip-path: polygon(50% 0, 100% 100%, 0 100%);
-}
-
-/* Section-to-section transition: every section is a full-width card */
-main > section,
-footer.foot {
-  position: relative;
-  background: var(--paper);
-  transform-origin: 50% 100%;
-}
-main > section.tone-deep,
-footer.foot {
-  background: var(--emerald-deep);
-}
-section.wrap {
-  max-width: none;
-  padding-inline: max(var(--gutter), calc((100% - 1680px) / 2 + var(--gutter)));
-}
-main > section::after {
-  content: "";
-  position: absolute;
-  inset: 0;
-  background: oklch(0.14 0.035 168);
-  opacity: var(--dim, 0);
-  pointer-events: none;
-  z-index: 5;
 }
