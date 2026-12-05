@@ -1,15 +1,19 @@
-# bKash: Growth Story (Instagram Reel, ~47s, 1080x1920)
+# bKash: The Story (Instagram Reel, ~50s, 1080x1920)
 
-| Time | Scene | Voiceover | On screen |
+Emotional arc: fear → hope → doubt → storm → triumph → heart → lesson.
+Rahima is a representative character (millions of migrant workers sent money home this way), not a specific real person.
+
+| Time | Chapter | Voiceover | On screen |
 |---|---|---|---|
-| 0:00 | Hook | 82 million users. A $2 billion company. And it started at the corner shop. | 82,000,000 counter → $2B badge → agent shop |
-| 0:05 | 01 The Start | 2011. Most of Bangladesh has no bank account. So BRAC Bank launches bKash: send money from any basic phone, cash out at the local shop. | 2011, people grid, phone → shop money flow |
-| 0:14 | 02 The Backers | Big money notices. The IFC. The Gates Foundation. Then Alibaba's Ant Group. | Timeline: IFC 2013, Gates Foundation 2014, Ant Group 2018 |
-| 0:19 | 03 The Struggle | But it wasn't easy. Phone scams. Strict regulation. Then a state-backed rival, Nagad. | Red warning cards |
-| 0:25 | 04 The Unicorn | Then SoftBank invests $250 million. Bangladesh's first unicorn. | $250M, valuation bars ~$0.9B → ~$2B, unicorn badge |
-| 0:30 | 05 The Numbers | Look at profit. Tk 17 crore in 2022. Over Tk 660 crore by 2025. | Profit bar chart 17 / 98 / 316 / 661 (Tk crore), "~39x in 3 years" |
-| 0:37 | 06 What's Next | 2026 opened 40% higher. At that pace, Tk 900 crore is in sight. | Q1 2026 +40% YoY, dashed 2026* projection ~925 |
-| 0:42 | Takeaway | From the corner shop, to a nation in your pocket. Follow for more. | 82M users · Tk 6,565cr revenue · ~$2B valuation, CTA |
+| 0:00 | 2011 | In 2011, sending money home in Bangladesh meant trusting a stranger... and praying. | Bus carries an envelope of cash from Dhaka to a village; question marks; big red "?" |
+| 0:06 | The Problem | Picture Rahima, sewing shirts in Dhaka. Her mother waits in a village, far away. Some months, the money never comes. | Rahima at her sewing machine, mother at the hut, a heart between them; months ✓ ✕ ✓ ✓ ✕ ✕ |
+| 0:13 | The Idea | Then, a crazy idea. What if a simple phone could carry money? No bank. Just the corner shop. | Lightbulb → basic phone sending coins to the agent shop; crossed-out bank |
+| 0:19 | The Believers | They called it bKash. People laughed. Then the giants believed. The Gates Foundation. Alibaba's Ant Group. | Mocking speech bubbles → investor timeline (IFC 2013, Gates 2014, Ant Group 2018) |
+| 0:25 | The Storm | Then the storms hit. Scammers. Strict rules. A state-backed rival. But bKash didn't break. | Rain, lightning, red warning cards → line chart dips then rockets: "DIDN'T BREAK." |
+| 0:31 | The Breakthrough | SoftBank's bet made it Bangladesh's first unicorn. | $250M (2021), valuation ~$0.9B → ~$2B, unicorn badge |
+| 0:34 | Today | Today, 82 million people carry it in their pocket. And it's still climbing. | 82,000,000 counter, profit 17 / 98 / 316 / 661 (Tk crore), 2026* ~925, Q1 2026 +40% YoY |
+| 0:39 | Why It Matters | Somewhere in a village, a mother's phone buzzes. The money is home. In seconds. | Mother's phone buzzes: "৳5,000 from Rahima", hearts, check mark |
+| 0:44 | The Lesson | Big dreams don't need big beginnings. Sometimes, they start at the corner shop. | Big type, glowing corner shop, stats row, "Follow for more" |
 
-Projection note: 2026* = 2025 profit x 1.4 (Q1 2026 growth rate). Illustrative, not a forecast.
-Sources: bKash about page; The Daily Star (2024 profit); TBS News (Q1 2026, SoftBank valuation); Bonik Barta (2025 revenue/profit); Wikipedia (history).
+2026* = 2025 profit x 1.4 (Q1 2026 growth rate). Illustrative, not a forecast.
+Sources: bKash about page; The Daily Star; TBS News; Bonik Barta; Wikipedia.
